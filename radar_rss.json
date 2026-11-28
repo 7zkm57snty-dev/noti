@@ -1,6 +1,24 @@
 {
-  "ultima_actualizacion": "2026-11-28T21:54:44.020324+00:00",
+  "ultima_actualizacion": "2026-11-28T22:53:39.866641+00:00",
   "titulares_rss": [
+    {
+      "id": "0c2c5fc5427ea74b",
+      "titulo": "Palmeiras vence a Estudiantes y conquista su cuarta Copa Libertadores",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/palmeiras-vence-a-estudiantes-y-conquista-su-cuarta-copa-libertadores/a-80088539?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-28T22:32:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "50b71e7a1752048c",
+      "titulo": "Palmeiras se corona campeón de la Copa Libertadores gracias a un destello de Jhon Arias",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/palmeiras-campeon-copa-libertadores-asistencia-jhon-arias-418624",
+      "fecha": "2026-11-28T21:54:43+00:00",
+      "imagen": ""
+    },
     {
       "id": "cf51fe7659e8807c",
       "titulo": "Familia de colombiana detenida por el ICE recauda fondos para pagar millonaria multa: está en juego su expulsión de Estados Unidos",
@@ -11,21 +29,21 @@
       "imagen": ""
     },
     {
+      "id": "13dd145d5b430173",
+      "titulo": "Juez rechazó solicitud de Helicol para reabrir proceso penal contra Ricardo Roa por contratos de Ecopetrol",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/juez-rechazo-solicitud-helicol-reabrir-proceso-penal-ricardo-roa-contratos-ecopetrol-PC44200258",
+      "fecha": "2026-11-28T21:47:58+00:00",
+      "imagen": ""
+    },
+    {
       "id": "e5a54306e72d2df4",
       "titulo": "Todo listo para Expopet Medellín 2026 en Plaza Mayor: horarios, boletería, esterilizaciones gratis y jornadas de adopción",
       "categoria": "Colombia",
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/medellin/todo-listo-para-expopet-medellin-2026-en-plaza-mayor-horarios-boleteria-esterilizaciones-gratis-y-jornadas-de-adopcion-3605230",
       "fecha": "2026-11-28T21:43:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "13dd145d5b430173",
-      "titulo": "Juez rechazó solicitud de Helicol para reabrir proceso penal contra Ricardo Roa por contratos de Ecopetrol",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/juez-rechazo-solicitud-helicol-reabrir-proceso-penal-ricardo-roa-contratos-ecopetrol-PC44200258",
-      "fecha": "2026-11-28T21:43:06+00:00",
       "imagen": ""
     },
     {
@@ -62,15 +80,6 @@
       "fuente": "Portafolio",
       "url": "https://www.portafolio.co/economia/gobierno/embalses-en-colombia-bajan-al-75-98-minminas-anuncia-nuevas-medidas-de-ahorro-de-energia-507325",
       "fecha": "2026-11-28T21:11:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7560d64f74706c0d",
-      "titulo": "Colombia prevé firmar acuerdo con Estados Unidos para reducir aranceles",
-      "categoria": "Internacional",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/colombia-preve-firmar-acuerdo-con-estados-unidos-para-reducir-aranceles/",
-      "fecha": "2026-11-28T21:00:52+00:00",
       "imagen": ""
     },
     {
@@ -146,15 +155,6 @@
       "imagen": ""
     },
     {
-      "id": "b7f7562912db0bf4",
-      "titulo": "Minvivienda abre convocatoria para ofrecer viviendas a damnificados por el terremoto",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/minvivienda-abre-convocatoria-para-ofrecer-viviendas-a-damnificados-por-el-terremoto/",
-      "fecha": "2026-11-28T20:00:28+00:00",
-      "imagen": ""
-    },
-    {
       "id": "25b5b9a8333546f2",
       "titulo": "No es tu imaginación, las turbulencias en los aviones son cada día más habituales",
       "categoria": "Colombia",
@@ -191,15 +191,6 @@
       "imagen": ""
     },
     {
-      "id": "b998fd60d191f6fe",
-      "titulo": "Arriendos en Colombia podrían aumentar hasta un 7 % en 2027",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/arriendos-en-colombia-podrian-aumentar-hasta-un-7-en-2027/",
-      "fecha": "2026-11-28T19:16:11+00:00",
-      "imagen": ""
-    },
-    {
       "id": "0a94eee95f4e3016",
       "titulo": "Rusia dice que no está al tanto de que Venezuela o Irak planeen abandonar la Opep",
       "categoria": "Internacional",
@@ -219,7 +210,7 @@
     },
     {
       "id": "901311fc278628b2",
-      "titulo": "ONU expresa preocupación por visita de la Supersociedades a La Silla Vacía",
+      "titulo": "ONU expresa preocupación por visita de la Supersociedades a La Silla",
       "categoria": "Internacional",
       "fuente": "La Silla Vacía",
       "url": "https://www.lasillavacia.com/en-vivo/onu-expresa-preocupacion-por-visita-de-la-supersociedades-a-la-silla-vacia/",
@@ -540,6 +531,15 @@
       "url": "https://www.eltiempo.com/colombia/medellin/video-medellin-encendio-su-navidad-con-pabellones-interactivos-pesebres-silleteros-y-28-puntos-iluminados-3605170",
       "fecha": "2026-11-28T16:14:27+00:00",
       "imagen": ""
+    },
+    {
+      "id": "54807e90d7cbc6a3",
+      "titulo": "Tragedia de Chapecoense, 10 años después: cómo ocurrió el accidente y que pasó con los seis sobrevivientes",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/chapecoense-2016-como-ocurrio-la-tragedia-que-marco-al-futbol-418602",
+      "fecha": "2026-11-28T16:11:18+00:00",
+      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -596,7 +596,7 @@
       "nombre": "DW Español",
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "estado": "correcto",
-      "titulares": 21
+      "titulares": 22
     },
     {
       "nombre": "Xataka",
@@ -656,8 +656,9 @@
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "correcto",
-      "titulares": 35
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "El feed no contiene entradas."
     },
     {
       "nombre": "Chocó 7 días",
