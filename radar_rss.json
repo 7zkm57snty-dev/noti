@@ -1,22 +1,157 @@
 {
-  "ultima_actualizacion": "2026-11-29T20:02:33.402560+00:00",
+  "ultima_actualizacion": "2026-11-29T20:58:08.825733+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
-      "titulo": "Cierran las urnas en la mayor parte de España y empieza el conteo en unas elecciones en las que se está registrando una participación récord",
+      "titulo": "Resultados de las elecciones de España: los partidos de derecha lideran el conteo en unos comicios en los que se ha registrado una participación récord",
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T20:02:33.402560+00:00",
+      "fecha": "2026-11-29T20:58:08.825733+00:00",
       "imagen": ""
     },
     {
       "id": "25670f7c892bc9a0",
-      "titulo": "Resultados de las elecciones generales 29N, en directo | Comienzan a conocerse los datos del escrutinio",
+      "titulo": "Resultados de las elecciones generales 29N, en directo | Con el 40% del voto el PP y Vox sumarían 185 escaños",
       "categoria": "Colombia",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-      "fecha": "2026-11-29T20:01:07+00:00",
+      "fecha": "2026-11-29T20:51:20+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e3edcc812e09ac20",
+      "titulo": "¿Quién es Alberto Núñez Feijóo, líder del PP que ganaría las elecciones en España? Trayectoria y familia",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/alberto-nunez-feijoo-quien-es-el-lider-que-podria-gobernar-espana-418680",
+      "fecha": "2026-11-29T20:45:56+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9a129a663d056d1a",
+      "titulo": "Guaviare: Carreteras, inclusión y deforestación",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/opinion/guaviare-carreteras-inclusion-y-deforestacion/",
+      "fecha": "2026-11-29T20:41:12+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d84edf53deb166a6",
+      "titulo": "Resultados de las elecciones en España: con más del 45% escrutado, el conservador PP y la extrema derecha de Vox se encaminan a la victoria",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-29T20:40:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e453441b5b4e9e7f",
+      "titulo": "La capital de Albania vive segundo día de protestas y choques con la policía",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/la-capital-de-albania-vive-segundo-día-de-protestas-y-choques-con-la-policía/a-80093293?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-29T20:33:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7614b9f8e3ca6803",
+      "titulo": "Fuertes lluvias por fenómeno de El Niño obligan a reubicar centros electorales en Ecuador",
+      "categoria": "Deportes",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/fuertes-lluvias-por-fenomeno-de-el-nino-obligan-a-reubicar-centros-electorales-en-ecuador-4536405",
+      "fecha": "2026-11-29T20:16:58+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f9e82369c98d72ec",
+      "titulo": "Los \"Usaid Files\" revela más de US$19 millones para Colombia en influencia mediática",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/usaid-files-revela-us-19-millones-para-colombia-en-influencia-mediatica-4536372",
+      "fecha": "2026-11-29T20:15:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cd4ccbf6f698c7c2",
+      "titulo": "Barranquilla alista el alumbrado navideño del Gran Malecón y el Malecón de Rebolo, con ocho árboles luminosos de 14 metros de altura",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-alista-el-alumbrado-navideno-del-gran-malecon-y-el-malecon-de-rebolo-con-ocho-arboles-luminosos-de-14-metros-de-altura-3605367",
+      "fecha": "2026-11-29T20:11:57+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "387d7df438eccf89",
+      "titulo": "'El tren se convierte en ferroducto': Transferport propone expandir La Dorada–Chiriguaná y financiarla con la carga",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/el-tren-se-convierte-en-ferroducto-transferport-propone-expandir-la-dorada-chiriguana-y-financiarla-con-la-carga-507216",
+      "fecha": "2026-11-29T20:11:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8a76e8c873a48779",
+      "titulo": "¿Quién gana? Siga la tendencia del escrutinio en tiempo real",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/quien-gana-siga-la-tendencia-del-escrutinio-en-tiempo-real.html",
+      "fecha": "2026-11-29T20:10:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "108e7aee02d84269",
+      "titulo": "Subida de 23% en salario mínimo tensa posiciones entre empresarios y trabajadores de cara a la negociación de 2027",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/subida-de-23-en-salario-minimo-tensa-posiciones-entre-empresarios-y-trabajadores-de-cara-a-la-negociacion-de-507294",
+      "fecha": "2026-11-29T20:08:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6ee87572490f9682",
+      "titulo": "'Nada es imposible': ministro de Comercio busca en Panamá que Isuzu vuelva a ensamblar carros en Colombia",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/nada-es-imposible-ministro-de-comercio-busca-en-panama-que-isuzu-vuelva-a-ensamblar-carros-en-colombia-507335",
+      "fecha": "2026-11-29T20:07:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cf6bdc592726239b",
+      "titulo": "Los resultados de las elecciones generales del 29-N, municipio a municipio",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-resultados-de-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+      "fecha": "2026-11-29T20:06:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cf462badd6685b08",
+      "titulo": "Escrutinio en tiempo real | ¿Cuáles son los escaños más disputados? Consulta qué queda por asignar en cada provincia",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/escrutinio-en-tiempo-real-cuales-son-los-escanos-mas-disputados-consulta-que-queda-por-asignar-en-cada-provincia.html",
+      "fecha": "2026-11-29T20:04:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f44fab64ada18529",
+      "titulo": "Elecciones generales de España 2026: este sería el ganador tras el cierre de las urnas, según último sondeo",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/elecciones-generales-espana-2026-ganador-cierre-urnas-418679",
+      "fecha": "2026-11-29T20:01:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3c04b41fb881a135",
+      "titulo": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilómetros para transportar hidrógeno",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/energia/espana-francia-avanzan-ingenieria-gasoducto-submarino-380-kilometros-para-transportar-hidrogeno",
+      "fecha": "2026-11-29T20:00:29+00:00",
       "imagen": ""
     },
     {
@@ -29,12 +164,30 @@
       "imagen": ""
     },
     {
+      "id": "89f6102af6118e9f",
+      "titulo": "Open source AI para ciencia: avances clave",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tecnologia/open-source-ai-ciencia-avances/",
+      "fecha": "2026-11-29T20:00:00+00:00",
+      "imagen": ""
+    },
+    {
       "id": "b7a62de9a6c29168",
       "titulo": "Los activos brasileños suben luego del nombramiento del ministro de Hacienda",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/globoeconomia/los-activos-brasilenos-suben-luego-del-nombramiento-del-ministro-de-hacienda-4536367",
       "fecha": "2026-11-29T19:55:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d569bc2840a78b1f",
+      "titulo": "Black Days 2026: Makro adelanta las compras de Navidad con descuentos en despensa, tecnología y juguetes",
+      "categoria": "Tecnología",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/black-days-2026-makro-adelanta-las-compras-de-navidad-con-descuentos-en-despensa-tecnologia-y-juguetes-507349",
+      "fecha": "2026-11-29T19:52:30+00:00",
       "imagen": ""
     },
     {
@@ -53,15 +206,6 @@
       "fuente": "La República",
       "url": "https://www.larepublica.co/globoeconomia/plra-lleva-propuesta-de-10-ejes-a-las-negociaciones-opositoras-para-las-elecciones-de-2028-4536382",
       "fecha": "2026-11-29T19:39:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d84edf53deb166a6",
-      "titulo": "Elecciones en España: participación histórica en unos comicios en los que los conservadores buscan desbancar al gobierno socialista",
-      "categoria": "Colombia",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T19:38:35+00:00",
       "imagen": ""
     },
     {
@@ -134,6 +278,15 @@
       "fuente": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/noticias/ocde-propone-elevar-la-edad-de-pension-a-65-anos-en-colombia-gobierno-responde/",
       "fecha": "2026-11-29T19:00:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ba330d747b576e6b",
+      "titulo": "Modelos de IA en medicina",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tecnologia/modelos-de-ia-en-medicina/",
+      "fecha": "2026-11-29T19:00:00+00:00",
       "imagen": ""
     },
     {
@@ -387,159 +540,6 @@
       "url": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
       "fecha": "2026-11-29T17:10:50+00:00",
       "imagen": ""
-    },
-    {
-      "id": "405a85696e7ce3d9",
-      "titulo": "Video | Adiós al emblemático edificio Invico de Pereira: así fue la primera implosión tras el terremoto",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/video-caida-edificio-invico-pereira-implosion-terremoto-BD44211303",
-      "fecha": "2026-11-29T17:09:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bd51aa28cd708721",
-      "titulo": "China convierte la IA en material escolar: ya reparte tokens gratis en la universidad",
-      "categoria": "Internacional",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/china-convierte-ia-material-escolar-reparte-tokens-gratis-universidad",
-      "fecha": "2026-11-29T17:00:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0a1cce8a629f4c24",
-      "titulo": "Colombia: primera en educar mujeres, puesto 72 en emplearlas",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-las-mujeres/colombia-primera-en-educar-mujeres-puesto-72-en-emplearlas/",
-      "fecha": "2026-11-29T17:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4c71d60860dc77a4",
-      "titulo": "La gramática de la guerra: dirigir armas no exige parecerse a ellas",
-      "categoria": "Internacional",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-paz/la-gramatica-de-la-guerra-dirigir-armas-no-exige-parecerse-a-ellas/",
-      "fecha": "2026-11-29T17:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "39ecb1218d072a72",
-      "titulo": "El misterio de La Moraleja sigue sin resolverse: en busca de los votos de izquierdas en el barrio más rico de España",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/madrid/2026-11-29/el-misterio-de-la-moraleja-sigue-sin-resolverse-en-busca-de-los-votos-de-izquierdas-en-el-barrio-mas-rico-de-espana.html",
-      "fecha": "2026-11-29T16:58:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bc45f2b29956b8ab",
-      "titulo": "Así cayó el edificio Invico de Pereira, primer gran infraestructura implosionada tras el terremoto del 10 de agosto",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/asi-cayo-el-edificio-invico-de-pereira-primer-gran-infraestructura-implosionada-tras-el-terremoto-del-10-de-agosto-3605336",
-      "fecha": "2026-11-29T16:57:04+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e6d0411dd224369b",
-      "titulo": "Movilidad eléctrica: UTE y Ducsa ampliarán la red de carga en estaciones Ancap",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/movilidad-electrica-ute-y-ducsa-ampliaran-la-red-de-carga-en-estaciones-ancap-4536356",
-      "fecha": "2026-11-29T16:53:37+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b77a300aad54b61a",
-      "titulo": "Editoriales rodean a La Silla y cuestionan la visita de Supersociedades",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/editoriales-rodean-a-la-silla-y-cuestionan-la-visita-de-supersociedades/",
-      "fecha": "2026-11-29T16:47:07+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "92aa904e843b7b27",
-      "titulo": "Bahía Solano: entregan remodelación del centro de salud de El Valle",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/bahia-solano-entregan-remodelacion-del-centro-de-salud-de-el-valle/",
-      "fecha": "2026-11-29T16:40:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e5b7f213f8b06a05",
-      "titulo": "Hisense quiere llevar sus televisores RGB MiniLED más allá del RGB: \"En el futuro podríamos trabajar con cinco o seis colores\"",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/televisores/hisense-quiere-llevar-sus-televisores-rgb-miniled-alla-rgb-futuro-podriamos-trabajar-cinco-seis-colores",
-      "fecha": "2026-11-29T16:30:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a7e07f693aa2f557",
-      "titulo": "Graba hasta 4K a 60fps y tiene un preciazo: así es la GoPro reacondicionada que tiene control por voz",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/seleccion/graba-4k-a-60fps-tiene-preciazo-asi-gopro-reacondicionada-que-tiene-control-voz",
-      "fecha": "2026-11-29T16:30:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "de79993b796eff1e",
-      "titulo": "Dos jóvenes denuncian que habrían sido escopolaminadas durante un recorrido en TransMilenio",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/transmilenio-escopolamina-f60-denuncia-mujeres-418663",
-      "fecha": "2026-11-29T16:26:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "44110cb781cf3107",
-      "titulo": "La Opep+ mantendrá las cuotas sin cambios mientras continúa la disputa sobre auditoría",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/la-opep-mantendra-las-cuotas-sin-cambios-mientras-continua-la-disputa-sobre-auditoria-4536339",
-      "fecha": "2026-11-29T16:23:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9bdcf47dafd77857",
-      "titulo": "¿Qué es el salario solidario que propone Abelardo de la Espriella?",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/que-es-el-salario-solidario-propone-abelardo-de-la-espriella-FC44209837",
-      "fecha": "2026-11-29T16:20:11+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a958bb1b238073e8",
-      "titulo": "Indios cubren déficit de mano de obra en Alemania, pero enfrentan riesgos",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/indios-cubren-déficit-de-mano-de-obra-en-alemania-pero-enfrentan-riesgos/a-80090700?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-11-29T16:19:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "77172ae6473baa78",
-      "titulo": "El Gobierno anunció emisión de US$2.000 millones de Ecopetrol, con demanda récord",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/el-gobierno-anuncio-emision-de-us-2-000-millones-de-ecopetrol-con-demanda-record-4536347",
-      "fecha": "2026-11-29T16:14:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1c11736297cf6cf3",
-      "titulo": "Tras US$60 millones que dejó la Sudamericana en Barranquilla, Alejandro Char gestiona la final de la Libertadores",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/tras-us-60-millones-que-dejo-la-sudamericana-en-barranquilla-alejandro-char-gestiona-la-final-de-la-libertadores-507334",
-      "fecha": "2026-11-29T16:13:14+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -632,7 +632,7 @@
       "nombre": "La FM Internacional",
       "url": "https://www.lafm.com.co/rss/internacional.xml",
       "estado": "correcto",
-      "titulares": 19
+      "titulares": 20
     },
     {
       "nombre": "La FM Actualidad",
@@ -651,7 +651,7 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 32
+      "titulares": 29
     },
     {
       "nombre": "El Diario — Pereira",
