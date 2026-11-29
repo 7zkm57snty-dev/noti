@@ -1,6 +1,78 @@
 {
-  "ultima_actualizacion": "2026-11-29T11:33:30.885131+00:00",
+  "ultima_actualizacion": "2026-11-29T12:35:39.474515+00:00",
   "titulares_rss": [
+    {
+      "id": "77a21ead233e2157",
+      "titulo": "Todo lo que sabemos sobre 'GTA Online 2', el modo multijugador de 'GTA VI'",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/videojuegos/todo-que-sabemos-gta-online-modo-multijugador-gta-vi",
+      "fecha": "2026-11-29T12:30:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0784343a950997b3",
+      "titulo": "Video | Así fue el parto que atendieron policías en un peaje del Huila: una patrullera recibió a la bebé en sus manos",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/video-asi-fue-el-parto-que-atendieron-policias-en-un-peaje-del-huila-una-patrullera-recibio-a-la-bebe-en-sus-manos-3605305",
+      "fecha": "2026-11-29T12:10:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "93c3cb34a0bc4522",
+      "titulo": "38 millones de votantes están llamados a decidir el futuro de España",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/38-millones-de-votantes-están-llamados-a-decidir-el-futuro-de-españa/live-80089302?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-29T12:09:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "530c66e0e84e514d",
+      "titulo": "Importaciones de azúcar desde Bolivia, catastro y parafiscales: las alertas del sector cañero a 100 días del Gobierno De La Espriella",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/importaciones-de-azucar-desde-bolivia-catastro-y-parafiscales-las-alertas-del-sector-canero-a-100-dias-del-gobierno-de-la-espriella-3605210",
+      "fecha": "2026-11-29T12:01:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "44ab3c3639018821",
+      "titulo": "En su loca carrera hacia los 100 millones de turistas, España se ha encontrado con un peaje: hoteles más caros que nunca",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/su-loca-carrera-100-millones-turistas-espana-se-ha-encontrado-peaje-hoteles-caros-que-nunca",
+      "fecha": "2026-11-29T12:00:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "62d687a19194c076",
+      "titulo": "\"Espero que otras mujeres se sientan más empoderadas para defenderse\": las complicaciones del parto que nunca desaparecen",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-29T11:56:15+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a3ab9a35bf0f713f",
+      "titulo": "Los detalles inéditos de la quirúrgica operación de rescate del Éxito en Cartagena: así fue minuto a minuto el drama de las familias de secuestrados",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-detalles-ineditos-de-la-quirurgica-operacion-de-rescate-del-exito-en-cartagena-asi-fue-minuto-a-minuto-el-drama-de-las-familias-de-secuestrados-3605219",
+      "fecha": "2026-11-29T11:52:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2b38ca99d50872ac",
+      "titulo": "Movistar Plus ha preparado un aluvión de estrenos para diciembre. Prepárate para un maratón de cine y series",
+      "categoria": "Tendencias",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/internet-y-television/movistar-plus-ha-preparado-aluvion-estrenos-para-diciembre-preparate-para-maraton-cine-series",
+      "fecha": "2026-11-29T11:30:22+00:00",
+      "imagen": ""
+    },
     {
       "id": "33ab4d157b4bc16f",
       "titulo": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
@@ -26,15 +98,6 @@
       "fuente": "DW Español",
       "url": "https://www.dw.com/es/irak-condena-a-cadena-perpetua-a-7-franceses-por-pertenecer-a-estado-islámico/a-80089912?maca=spa-rss-sp-all-1122-rdf",
       "fecha": "2026-11-29T10:59:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "93c3cb34a0bc4522",
-      "titulo": "38 millones de votantes están llamados a decidir el futuro de España",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/38-millones-de-votantes-están-llamados-a-decidir-el-futuro-de-españa/live-80089302?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-11-29T10:35:00+00:00",
       "imagen": ""
     },
     {
@@ -138,7 +201,7 @@
     },
     {
       "id": "7ab1e77178703acf",
-      "titulo": "Aragón montará un gimnasio para robots en 2027: allí aprenderán el trabajo de los operarios de fábrica",
+      "titulo": "Aragón montará un gimnasio para robots en 2027: allí aprenderán el oficio de los operarios de fábrica",
       "categoria": "Colombia",
       "fuente": "Xataka",
       "url": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
@@ -305,15 +368,6 @@
       "fuente": "La República",
       "url": "https://www.larepublica.co/consumo/cuanto-cuesta-armar-un-simulador-de-formula-1-estos-son-los-precios-de-los-cockpits-y-volantes-4536169",
       "fecha": "2026-11-29T05:01:07+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a3ab9a35bf0f713f",
-      "titulo": "Los detalles inéditos de la quirúrgica operación de rescate del Éxito en Cartagena: así fue minuto a minuto el drama de las familias de secuestrados",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-detalles-ineditos-de-la-quirurgica-operacion-de-rescate-del-exito-en-cartagena-asi-fue-minuto-a-minuto-el-drama-de-las-familias-de-secuestrados-3605219",
-      "fecha": "2026-11-29T05:01:00+00:00",
       "imagen": ""
     },
     {
@@ -486,60 +540,6 @@
       "url": "https://elpais.com/ideas/2026-11-29/la-tormenta-que-viene.html",
       "fecha": "2026-11-29T04:30:00+00:00",
       "imagen": ""
-    },
-    {
-      "id": "6fcbc01a36a4703f",
-      "titulo": "La prioridad nacional se impone en el relato",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/ideas/2026-11-29/la-prioridad-nacional-se-impone-en-el-relato.html",
-      "fecha": "2026-11-29T04:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a666a464b67235f3",
-      "titulo": "La escalada de violencia en Colombia refuerza las críticas a la estrategia militar de De la Espriella: “Las guerras no se ganan en los micrófonos”",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-11-29/la-escalada-de-violencia-en-colombia-refuerza-las-criticas-a-la-estrategia-militar-de-de-la-espriella-las-guerras-no-se-ganan-en-los-microfonos.html",
-      "fecha": "2026-11-29T04:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "67acb2fc280ed7b1",
-      "titulo": "La Generación del Sí: los jóvenes que elevan desde hace 10 años la bandera de la paz",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-11-29/la-generacion-del-si-los-jovenes-que-elevan-desde-hace-10-anos-la-bandera-de-la-paz.html",
-      "fecha": "2026-11-29T04:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "480a360434ee0445",
-      "titulo": "Sofía Jaramillo: “El mensaje intimidatorio de De la Espriella ha llegado a todos los periodistas y medios de comunicación”",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-11-29/sofia-jaramillo-el-mensaje-intimidatorio-de-de-la-espriella-ha-llegado-a-todos-los-periodistas-y-medios-de-comunicacion.html",
-      "fecha": "2026-11-29T04:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c9fcff0f9e82a004",
-      "titulo": "Las elecciones en España y su impacto internacional",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-11-29/las-elecciones-en-espana-y-su-impacto-internacional.html",
-      "fecha": "2026-11-29T04:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "afefeed0ec301a02",
-      "titulo": "La caída de la matrícula y la crisis económica disparan el cierre de colegios en Argentina",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/argentina/2026-11-29/la-caida-de-la-matricula-y-la-crisis-economica-disparan-el-cierre-de-colegios-en-argentina.html",
-      "fecha": "2026-11-29T04:30:00+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 9
+      "titulares": 10
     },
     {
       "nombre": "El Espectador",
@@ -662,8 +662,9 @@
     {
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
-      "estado": "correcto",
-      "titulares": 10
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "415 Client Error: Unsupported Media Type for url: https://choco7dias.com/feed/"
     },
     {
       "nombre": "La Patria — Caldas",
