@@ -1,6 +1,33 @@
 {
-  "ultima_actualizacion": "2026-11-29T07:24:35.031319+00:00",
+  "ultima_actualizacion": "2026-11-29T08:34:08.190934+00:00",
   "titulares_rss": [
+    {
+      "id": "7ab1e77178703acf",
+      "titulo": "Aragón montará un gimnasio para robots en 2027 donde aprenderán el oficio de los operarios de las fábricas",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
+      "fecha": "2026-11-29T08:26:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0380d67be441f582",
+      "titulo": "Una orca apareció en Escocia y sus dientes decían que tenía 50 años. Las bombas nucleares de la Guerra Fría demostraron que nos faltaban 15",
+      "categoria": "Internacional",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/orca-aparecio-escocia-sus-dientes-decian-que-tenia-50-anos-bombas-nucleares-guerra-fria-demostraron-que-nos-faltaban-15",
+      "fecha": "2026-11-29T08:00:28+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "155e7db279b24607",
+      "titulo": "Muere Mike Love, cofundador y cantante de The Beach Boys, a los 85 años",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-29T07:31:01+00:00",
+      "imagen": ""
+    },
     {
       "id": "64f49b4cdca318c4",
       "titulo": "He viajado a Toulouse para conocer un avión que quiere volar sin una gota de combustible: funciona con hidrógeno",
@@ -53,15 +80,6 @@
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/asi-era-la-emisora-clandestina-de-las-disidencias-de-ivan-mordisco-que-el-ejercito-encontro-en-el-cauca-estaba-avaluada-en-75-millones-3605297",
       "fecha": "2026-11-29T05:51:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fd83c5133ef22d8b",
-      "titulo": "Entre montañas, veredas y fuentes de agua, los carabineros cuidan a Risaralda",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/medio-ambiente/entre-montanas-veredas-y-fuentes-de-agua-los-carabineros-cuidan-a-risaralda/",
-      "fecha": "2026-11-29T05:03:20+00:00",
       "imagen": ""
     },
     {
@@ -128,20 +146,20 @@
       "imagen": ""
     },
     {
-      "id": "de45084ae6016ad7",
-      "titulo": "La última estocada de Petro",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/francisco-barbosa-3943941/la-ultima-estocada-de-petro-4536097",
-      "fecha": "2026-11-29T05:01:10+00:00",
-      "imagen": ""
-    },
-    {
       "id": "751e9b41bed53a56",
       "titulo": "Ferrari, Mercedes y Mclaren lideran el ranking de valor entre escuderías de F1",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/globoeconomia/ferrari-mercedes-y-mclaren-lideran-el-ranking-de-valor-entre-escuderias-de-f1-4536143",
+      "fecha": "2026-11-29T05:01:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "de45084ae6016ad7",
+      "titulo": "La última estocada de Petro",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/francisco-barbosa-3943941/la-ultima-estocada-de-petro-4536097",
       "fecha": "2026-11-29T05:01:10+00:00",
       "imagen": ""
     },
@@ -161,15 +179,6 @@
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-detalles-ineditos-de-la-quirurgica-operacion-de-rescate-del-exito-en-cartagena-asi-fue-minuto-a-minuto-el-drama-de-las-familias-de-secuestrados-3605219",
       "fecha": "2026-11-29T05:01:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ef8e6c01e11c3c50",
-      "titulo": "Corrupción sin fin",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/corrupcion-sin-fin/",
-      "fecha": "2026-11-29T05:00:49+00:00",
       "imagen": ""
     },
     {
@@ -531,15 +540,6 @@
       "url": "https://www.lasillavacia.com/en-vivo/minminas-reconoce-riesgo-de-racionamiento-y-anuncia-marcador-diario/",
       "fecha": "2026-11-28T23:46:18+00:00",
       "imagen": ""
-    },
-    {
-      "id": "0adc34c2ffe30d22",
-      "titulo": "Un fuerte sismo de magnitud 5,0 sacude hoy el área metropolitana de Los Ángeles",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/un-fuerte-sismo-de-magnitud-5-0-sacude-hoy-el-area-metropolitana-de-los-angeles-4536216",
-      "fecha": "2026-11-28T23:30:53+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -590,7 +590,7 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 27
+      "titulares": 28
     },
     {
       "nombre": "DW Español",
@@ -656,14 +656,16 @@
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "correcto",
-      "titulares": 35
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "El feed no contiene entradas."
     },
     {
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
-      "estado": "correcto",
-      "titulares": 10
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "415 Client Error: Unsupported Media Type for url: https://choco7dias.com/feed/"
     },
     {
       "nombre": "La Patria — Caldas",
