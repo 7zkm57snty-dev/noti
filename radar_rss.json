@@ -1,6 +1,24 @@
 {
-  "ultima_actualizacion": "2026-11-28T23:51:52.109453+00:00",
+  "ultima_actualizacion": "2026-11-29T01:22:34.638617+00:00",
   "titulares_rss": [
+    {
+      "id": "72a2c3060e3641bd",
+      "titulo": "Deportes Quindío vuelve a primera división tras 5 años: así fue el histórico ascenso",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/deportes-quindio-ascenso-primera-division-resumen-marcador-418629",
+      "fecha": "2026-11-28T23:52:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fc6815c46b2586c6",
+      "titulo": "Palmeiras se corona campeón de la Copa Libertadores tras ganar la final a Estudiantes",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america/2026-11-28/palmeiras-se-corona-campeon-de-la-copa-libertadores-tras-ganar-la-final-a-estudiantes.html",
+      "fecha": "2026-11-28T23:48:07+00:00",
+      "imagen": ""
+    },
     {
       "id": "21827a2db97ab47e",
       "titulo": "MinMinas reconoce riesgo de racionamiento y anuncia marcador diario",
@@ -17,6 +35,15 @@
       "fuente": "La República",
       "url": "https://www.larepublica.co/globoeconomia/un-fuerte-sismo-de-magnitud-5-0-sacude-hoy-el-area-metropolitana-de-los-angeles-4536216",
       "fecha": "2026-11-28T23:30:53+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "566f2987965e3be1",
+      "titulo": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
+      "fecha": "2026-11-28T23:14:38+00:00",
       "imagen": ""
     },
     {
@@ -245,6 +272,15 @@
       "imagen": ""
     },
     {
+      "id": "545a39fcf4357c75",
+      "titulo": "¿Sobrevivirá el periodismo a los cambios y la intimidación?",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/opinion/sobrevivira-el-periodismo-a-los-cambios-y-la-intimidacion/",
+      "fecha": "2026-11-28T20:00:00+00:00",
+      "imagen": ""
+    },
+    {
       "id": "884276909c335b9b",
       "titulo": "Peajes de Chusacá y Chinauta subirán desde diciembre: conozca las nuevas tarifas",
       "categoria": "Internacional",
@@ -368,6 +404,15 @@
       "fuente": "DW Español",
       "url": "https://www.dw.com/es/manifestantes-atacan-edificios-del-gobierno-en-nuevas-protestas-en-albania/a-80087223?maca=spa-rss-sp-all-1122-rdf",
       "fecha": "2026-11-28T18:28:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "649e58fc82779276",
+      "titulo": "“Leí con extrañeza el mensaje”: Lafaurie tras reclamo de De la Espriella",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/lei-con-extraneza-el-mensaje-lafaurie-tras-reclamo-de-de-la-espriella/",
+      "fecha": "2026-11-28T18:14:20+00:00",
       "imagen": ""
     },
     {
@@ -495,51 +540,6 @@
       "url": "https://www.eltiempo.com/colombia/barranquilla/tren-del-caribe-tras-12-anos-de-estudios-verano-dice-que-los-gobernadores-tienen-listos-sus-avances-para-entregarlos-a-abelardo-de-la-espriella-3605176",
       "fecha": "2026-11-28T17:14:53+00:00",
       "imagen": ""
-    },
-    {
-      "id": "d3415e3becf9ceb6",
-      "titulo": "IRONMAN 70.3: horario y dónde ver la competencia este domingo 29 de noviembre",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/ironman70-hora-fecha-canaltv-competencia-cartagena-418604",
-      "fecha": "2026-11-28T17:14:47+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "210f1857703ee5b3",
-      "titulo": "BUNDESLIGA: escuche el partido VfB Stuttgart vs. Eintracht Frankfurt",
-      "categoria": "Deportes",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/bundesliga-escuche-el-partido-vfb-stuttgart-vs-eintracht-frankfurt/a-80086944?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-11-28T17:13:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7dab94aceeccf254",
-      "titulo": "Ejército desmanteló central de comunicaciones del Clan del Golfo en Anorí, Antioquia: alias Pinky logró huir",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/ejercito-desmantelo-central-de-comunicaciones-clan-del-golfo-anori-OI44194280",
-      "fecha": "2026-11-28T17:06:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e27714f8e3d78147",
-      "titulo": "Damnificados del terremoto del 10 de agosto podrán elegir vivienda nueva antes de terminar el año: así funcionará el proceso",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/damnificados-del-terremoto-del-10-de-agosto-podran-elegir-vivienda-nueva-antes-de-terminar-el-ano-asi-funcionara-el-proceso-3605179",
-      "fecha": "2026-11-28T17:06:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5cb939e5dcd3e2b4",
-      "titulo": "Nueva York celebra 100 años del tradicional desfile de Acción de Gracias de Macy’s con carrozas",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/nueva-york-celebra-los-100-anos-del-tradicional-desfile-de-accion-de-gracias-de-macy-s-4536132",
-      "fecha": "2026-11-28T17:03:13+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -596,7 +596,7 @@
       "nombre": "DW Español",
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "estado": "correcto",
-      "titulares": 22
+      "titulares": 16
     },
     {
       "nombre": "Xataka",
