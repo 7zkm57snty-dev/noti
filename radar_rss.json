@@ -1,13 +1,40 @@
 {
-  "ultima_actualizacion": "2026-11-29T03:38:14.150870+00:00",
+  "ultima_actualizacion": "2026-11-29T04:45:39.154833+00:00",
   "titulares_rss": [
+    {
+      "id": "e8c24fa0f2b479e8",
+      "titulo": "Muelle 1888 se resiste a naufragar: el centro gastronómico de Puerto Colombia que sigue siendo la ilusión turística del Atlántico",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/muelle-1888-se-resiste-a-naufragar-el-centro-gastronomico-de-puerto-colombia-que-sigue-siendo-la-ilusion-turistica-del-atlantico-3600311",
+      "fecha": "2026-11-29T03:56:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "567f3b6fa1161960",
+      "titulo": "Alcalde de Cartagena reveló detalles del rescate de rehenes en el Éxito: 'Los asaltantes posiblemente llevaban una doble vida'",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/alcalde-de-cartagena-revelo-detalles-del-rescate-de-rehenes-en-el-exito-los-asaltantes-posiblemente-llevaban-una-doble-vida-3605221",
+      "fecha": "2026-11-29T03:55:07+00:00",
+      "imagen": ""
+    },
     {
       "id": "b6517c15879fbb7d",
       "titulo": "Video: así fue el momento exacto del grave accidente en la vía Tuluá-Andalucía, Valle del Cauca, que dejó tres personas atrapadas",
       "categoria": "Valle del Cauca",
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/video-asi-fue-el-momento-exacto-del-grave-accidente-en-la-via-tulua-andalucia-valle-del-cauca-que-dejo-tres-personas-atrapadas-3605282",
-      "fecha": "2026-11-29T03:25:21+00:00",
+      "fecha": "2026-11-29T03:44:47+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "833666c681c439e9",
+      "titulo": "El Gobierno de China advierte que \"reunificación\" con Taiwán es \"inevitable\" tras los comicios locales",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/el-gobierno-de-china-advierte-que-reunificación-con-taiwán-es-inevitable-tras-los-comicios-locales/a-80088947?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-29T03:39:00+00:00",
       "imagen": ""
     },
     {
@@ -488,15 +515,6 @@
       "imagen": ""
     },
     {
-      "id": "ba9e6e5331da332e",
-      "titulo": "Terremoto: estos son los cierres viales en Pereira por la inminente implosión del edificio Invico",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/terremoto-estos-son-los-cierres-viales-en-pereira-por-la-inminente-implosion-del-edificio-invico-3605169",
-      "fecha": "2026-11-28T17:43:23+00:00",
-      "imagen": ""
-    },
-    {
       "id": "883d887a81a8f7ba",
       "titulo": "Exdirector del Dane Juan Daniel Oviedo niega que hayan bajado a la mitad las personas que ganan un salario mínimo",
       "categoria": "Economía",
@@ -521,24 +539,6 @@
       "fuente": "La Silla Vacía",
       "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-paz/el-estado-necesita-una-estrategia-de-seguridad-no-solo-una-ofensiva/",
       "fecha": "2026-11-28T17:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1aa7a9ad7451c40d",
-      "titulo": "Exclusivo | Cuadros, tapetes y enseres deteriorados: las herencias de Duque y Petro en Palacio cuyo arreglo costó $325 millones",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/casa-narino-inventarios-sin-actas-restauraciones-petrpo-duque-IJ44189067",
-      "fecha": "2026-11-28T17:24:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4e8936bf50ab44e1",
-      "titulo": "Netanyahu propuso a Eisenkot ser el primer ministro de Israel en un Gobierno rotatorio",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/netanyahu-propuso-a-eisenkot-que-sea-el-primer-ministro-de-israel-en-un-gobierno-rotatorio-4536135",
-      "fecha": "2026-11-28T17:21:27+00:00",
       "imagen": ""
     }
   ],
@@ -608,7 +608,7 @@
       "nombre": "El País Colombia",
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america-colombia/portada",
       "estado": "correcto",
-      "titulares": 34
+      "titulares": 33
     },
     {
       "nombre": "Diario Occidente",
@@ -662,8 +662,9 @@
     {
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
-      "estado": "correcto",
-      "titulares": 10
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "415 Client Error: Unsupported Media Type for url: https://choco7dias.com/feed/"
     },
     {
       "nombre": "La Patria — Caldas",
