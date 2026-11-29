@@ -1,22 +1,94 @@
 {
-  "ultima_actualizacion": "2026-11-29T20:58:08.825733+00:00",
+  "ultima_actualizacion": "2026-11-29T21:56:46.492008+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
-      "titulo": "Resultados de las elecciones de España: los partidos de derecha lideran el conteo en unos comicios en los que se ha registrado una participación récord",
+      "titulo": "Resultados de las elecciones de España: el conservador PP gana los comicios y Feijóo podrá gobernar con el partido de extrema derecha Vox",
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T20:58:08.825733+00:00",
+      "fecha": "2026-11-29T21:56:46.492008+00:00",
       "imagen": ""
     },
     {
       "id": "25670f7c892bc9a0",
-      "titulo": "Resultados de las elecciones generales 29N, en directo | Con el 40% del voto el PP y Vox sumarían 185 escaños",
+      "titulo": "Resultados de las elecciones generales 29N, en directo | El PP gana las elecciones y Feijóo podrá gobernar con mayoría con el apoyo de Vox",
       "categoria": "Colombia",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-      "fecha": "2026-11-29T20:51:20+00:00",
+      "fecha": "2026-11-29T21:53:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "06970c93e29a0664",
+      "titulo": "Alberto Núñez Feijóo ganó las elecciones en España: PP derrota al PSOE de Pedro Sánchez",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/alberto-nunez-feijoo-gano-elecciones-espana-partido-popular-418682",
+      "fecha": "2026-11-29T21:51:20+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f96ad8ac15a09dd4",
+      "titulo": "¿España un país de derechas?",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/opinion/2026-11-29/espana-un-pais-de-derechas.html",
+      "fecha": "2026-11-29T21:35:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d84edf53deb166a6",
+      "titulo": "Elecciones en España: con más del 80% escrutado, el conservador PP y la extrema derecha de Vox superarían la mayoría absoluta",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-29T21:19:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "108e7aee02d84269",
+      "titulo": "Subida de 23% en salario mínimo tensa posiciones entre empresarios y trabajadores de cara a la negociación de 2027",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/subida-de-23-en-salario-minimo-tensa-posiciones-entre-empresarios-y-trabajadores-de-cara-a-la-negociacion-de-507294",
+      "fecha": "2026-11-29T21:19:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b5d2dd35c4f68412",
+      "titulo": "Delegación de la Asamblea Nacional analiza la deuda externa y el plan Venezuela Renace",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/delegacion-de-la-asamblea-nacional-analiza-la-deuda-externa-y-el-plan-venezuela-renace-4536416",
+      "fecha": "2026-11-29T21:18:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "db999135f90c17b6",
+      "titulo": "Movilidad en Cali: la avenida Cañasgordas entra en su recta final con el 79 % de avance y nuevos tramos ya en servicio",
+      "categoria": "Cali",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/movilidad-en-cali-la-avenida-canasgordas-entra-en-su-recta-final-con-el-79-de-avance-y-nuevos-tramos-ya-en-servicio-3605368",
+      "fecha": "2026-11-29T21:16:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "19dce70aaa553889",
+      "titulo": "Jorge Lemus, exdirector de la DNI, admite que existió la Operación Grecia en elecciones",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/jorge-lemus-exdirector-de-la-dni-admite-que-existio-la-operacion-grecia-en-elecciones/",
+      "fecha": "2026-11-29T21:10:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f57b7fedc80c2d9a",
+      "titulo": "Noruega invertirá más de 100 millones de dólares en Colombia",
+      "categoria": "Economía",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/noruega-invertira-mas-de-100-millones-de-dolares-en-colombia/",
+      "fecha": "2026-11-29T21:00:39+00:00",
       "imagen": ""
     },
     {
@@ -35,15 +107,6 @@
       "fuente": "La Silla Vacía",
       "url": "https://www.lasillavacia.com/opinion/guaviare-carreteras-inclusion-y-deforestacion/",
       "fecha": "2026-11-29T20:41:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d84edf53deb166a6",
-      "titulo": "Resultados de las elecciones en España: con más del 45% escrutado, el conservador PP y la extrema derecha de Vox se encaminan a la victoria",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T20:40:22+00:00",
       "imagen": ""
     },
     {
@@ -98,15 +161,6 @@
       "fuente": "El País Colombia",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/quien-gana-siga-la-tendencia-del-escrutinio-en-tiempo-real.html",
       "fecha": "2026-11-29T20:10:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "108e7aee02d84269",
-      "titulo": "Subida de 23% en salario mínimo tensa posiciones entre empresarios y trabajadores de cara a la negociación de 2027",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/subida-de-23-en-salario-minimo-tensa-posiciones-entre-empresarios-y-trabajadores-de-cara-a-la-negociacion-de-507294",
-      "fecha": "2026-11-29T20:08:03+00:00",
       "imagen": ""
     },
     {
@@ -242,15 +296,6 @@
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/cali/cuando-el-sur-y-el-suroccidente-colombiano-se-quedaron-sin-luz-la-historia-detras-de-las-explosiones-que-apagaron-cinco-departamentos-3605325",
       "fecha": "2026-11-29T19:26:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fa3322f5433ef4c9",
-      "titulo": "El PP gana las elecciones generales según el sondeo de las televisiones públicas",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-gana-las-elecciones-generales-segun-el-sondeo-de-las-televisiones-publicas.html",
-      "fecha": "2026-11-29T19:19:30+00:00",
       "imagen": ""
     },
     {
@@ -495,51 +540,6 @@
       "url": "https://www.eldiario.com.co/noticias/implosion-de-invico-duro-tres-segundos/",
       "fecha": "2026-11-29T17:28:04+00:00",
       "imagen": ""
-    },
-    {
-      "id": "5a5dfcbfe07e751b",
-      "titulo": "Impuestos saludables en Colombia han recaudado $8,17 billones en tres años, pero ¿qué tanto cambió el consumo?",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/impuestos/impuestos-saludables-en-colombia-han-recaudado-8-17-billones-en-tres-anos-pero-que-tanto-cambio-el-consumo-507342",
-      "fecha": "2026-11-29T17:26:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bf81e96c7008cacd",
-      "titulo": "La historia de cómo el alcalde de Sogamoso terminó casi amarrado en sala de juntas del Fenoge: ¿Cuál es el proyecto que está peleando?",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/la-historia-de-como-el-alcalde-de-sogamoso-termino-casi-amarrado-en-sala-de-juntas-del-fenoge-cual-es-el-proyecto-que-esta-peleando-3605347",
-      "fecha": "2026-11-29T17:22:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9407ff6542e04ab0",
-      "titulo": "Gobierno plantea agilizar la titulación de tierras y flexibilizar los requisitos para los campesinos",
-      "categoria": "Colombia",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/gobierno-propone-nuevos-requisitos-acceso-tierras-gratuitas-colombia-418668",
-      "fecha": "2026-11-29T17:20:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "526fb032a1d731ab",
-      "titulo": "Implosión del edificio Invico en Pereira: así fue el adiós a un ícono de más de 50 años",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/implosion-del-edificio-invico-en-pereira-asi-fue-el-adios-a-un-icono-de-mas-de-50-anos-507343",
-      "fecha": "2026-11-29T17:12:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fa45edb29495028c",
-      "titulo": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo sobre un Gobierno de unidad en Israel",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
-      "fecha": "2026-11-29T17:10:50+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 8
+      "titulares": 7
     },
     {
       "nombre": "El Espectador",
@@ -651,7 +651,7 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 29
+      "titulares": 28
     },
     {
       "nombre": "El Diario — Pereira",
