@@ -1,6 +1,24 @@
 {
-  "ultima_actualizacion": "2026-11-29T02:37:19.231656+00:00",
+  "ultima_actualizacion": "2026-11-29T03:38:14.150870+00:00",
   "titulares_rss": [
+    {
+      "id": "b6517c15879fbb7d",
+      "titulo": "Video: así fue el momento exacto del grave accidente en la vía Tuluá-Andalucía, Valle del Cauca, que dejó tres personas atrapadas",
+      "categoria": "Valle del Cauca",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/video-asi-fue-el-momento-exacto-del-grave-accidente-en-la-via-tulua-andalucia-valle-del-cauca-que-dejo-tres-personas-atrapadas-3605282",
+      "fecha": "2026-11-29T03:25:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0674020d4e9d65e0",
+      "titulo": "Gobierno responde a cuestionamientos sobre seguridad de Petro, donación de China y muerte de un soldado",
+      "categoria": "Internacional",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/gobierno-nacional-le-respondio-a-gustavo-petro-HC44207550",
+      "fecha": "2026-11-29T03:17:56+00:00",
+      "imagen": ""
+    },
     {
       "id": "d443e2e6e4ac16c1",
       "titulo": "¿Quién ganaría las elecciones generales en España? Esto revela la última encuesta sobre la intención de voto",
@@ -116,15 +134,6 @@
       "fuente": "La FM Deportes",
       "url": "https://www.lafm.com.co/deportes/palmeiras-campeon-copa-libertadores-asistencia-jhon-arias-418624",
       "fecha": "2026-11-28T21:54:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cf51fe7659e8807c",
-      "titulo": "Familia de colombiana detenida por el ICE recauda fondos para pagar millonaria multa: está en juego su expulsión de Estados Unidos",
-      "categoria": "Internacional",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/familia-de-colombiana-detenida-por-el-ice-recauda-fondos-para-pagar-millonaria-multa-esta-en-juego-su-expulsion-de-estados-unidos-3605164",
-      "fecha": "2026-11-28T21:48:05+00:00",
       "imagen": ""
     },
     {
@@ -531,15 +540,6 @@
       "url": "https://www.larepublica.co/globoeconomia/netanyahu-propuso-a-eisenkot-que-sea-el-primer-ministro-de-israel-en-un-gobierno-rotatorio-4536135",
       "fecha": "2026-11-28T17:21:27+00:00",
       "imagen": ""
-    },
-    {
-      "id": "6834fe627187dadf",
-      "titulo": "Consejo de Estado frena la cruzada estigmatizante de De la Espriella",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/opinion/consejo-de-estado-frena-la-cruzada-estigmatizante-de-de-la-espriella/",
-      "fecha": "2026-11-28T17:18:19+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -590,7 +590,7 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 28
+      "titulares": 27
     },
     {
       "nombre": "DW Español",
