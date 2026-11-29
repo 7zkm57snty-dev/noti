@@ -1,13 +1,130 @@
 {
-  "ultima_actualizacion": "2026-11-29T19:03:12.031639+00:00",
+  "ultima_actualizacion": "2026-11-29T20:02:33.402560+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
-      "titulo": "España vota en unas elecciones en las que se está registrando la mayor participación de la historia en democracia",
+      "titulo": "Cierran las urnas en la mayor parte de España y empieza el conteo en unas elecciones en las que se está registrando una participación récord",
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T19:03:12.031639+00:00",
+      "fecha": "2026-11-29T20:02:33.402560+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "25670f7c892bc9a0",
+      "titulo": "Resultados de las elecciones generales 29N, en directo | Comienzan a conocerse los datos del escrutinio",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+      "fecha": "2026-11-29T20:01:07+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9d7d464f64a7832d",
+      "titulo": "Colombia busca producir combustible para aviones a partir de caña de azúcar",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/colombia-busca-producir-combustible-para-aviones-a-partir-de-cana-de-azucar/",
+      "fecha": "2026-11-29T20:00:28+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b7a62de9a6c29168",
+      "titulo": "Los activos brasileños suben luego del nombramiento del ministro de Hacienda",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/los-activos-brasilenos-suben-luego-del-nombramiento-del-ministro-de-hacienda-4536367",
+      "fecha": "2026-11-29T19:55:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fe3be6985b06c2ec",
+      "titulo": "El Ministro del Trabajo chileno anunció paquete de medidas para reactivar el empleo",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-ministro-del-trabajo-chileno-anuncio-paquete-de-medidas-para-reactivar-el-empleo-4536399",
+      "fecha": "2026-11-29T19:48:45+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4738083bc6b6c2e6",
+      "titulo": "Plra lleva propuesta de 10 ejes a las negociaciones opositoras para las elecciones de 2028",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/plra-lleva-propuesta-de-10-ejes-a-las-negociaciones-opositoras-para-las-elecciones-de-2028-4536382",
+      "fecha": "2026-11-29T19:39:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d84edf53deb166a6",
+      "titulo": "Elecciones en España: participación histórica en unos comicios en los que los conservadores buscan desbancar al gobierno socialista",
+      "categoria": "Colombia",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-29T19:38:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b3c07a180390a966",
+      "titulo": "PAPEL SALMON NOVIEMBRE 28 - 2026",
+      "categoria": "Colombia",
+      "fuente": "La Patria — Caldas",
+      "url": "https://www.lapatria.com/publicacion/papel-salmon-noviembre-28-2026-0",
+      "fecha": "2026-11-29T19:32:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "87d427afbb4319ac",
+      "titulo": "México requiere proyectos concretos y presupuesto para adaptarse al cambio climático",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/mexico-requiere-proyectos-concretos-y-presupuesto-para-adaptarse-al-cambio-climatico-4536383",
+      "fecha": "2026-11-29T19:31:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "32137813c6867804",
+      "titulo": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
+      "fecha": "2026-11-29T19:30:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f2b4bd00e7de977c",
+      "titulo": "Cuando el sur y el suroccidente colombianos se quedaron sin luz: la historia detrás de las explosiones que apagaron cinco departamentos",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/cuando-el-sur-y-el-suroccidente-colombiano-se-quedaron-sin-luz-la-historia-detras-de-las-explosiones-que-apagaron-cinco-departamentos-3605325",
+      "fecha": "2026-11-29T19:26:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fa3322f5433ef4c9",
+      "titulo": "El PP gana las elecciones generales según el sondeo de las televisiones públicas",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-gana-las-elecciones-generales-segun-el-sondeo-de-las-televisiones-publicas.html",
+      "fecha": "2026-11-29T19:19:30+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f5f4cd0b175bb7bc",
+      "titulo": "Cartografía de la educación y la guerra en Colombia",
+      "categoria": "Internacional",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-educacion/cartografia-de-la-educacion-y-la-guerra-en-colombia/",
+      "fecha": "2026-11-29T19:07:52+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7581ae894a609e47",
+      "titulo": "Hace 2.800 años, los jinetes nómadas de la estepa siberiana ya consumían cannabis: la prueba estaba en su pelo",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/hace-2-800-anos-jinetes-nomadas-estepa-siberiana-consumian-cannabis-prueba-estaba-su-pelo",
+      "fecha": "2026-11-29T19:02:19+00:00",
       "imagen": ""
     },
     {
@@ -17,15 +134,6 @@
       "fuente": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/noticias/ocde-propone-elevar-la-edad-de-pension-a-65-anos-en-colombia-gobierno-responde/",
       "fecha": "2026-11-29T19:00:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "25670f7c892bc9a0",
-      "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-      "fecha": "2026-11-29T18:59:10+00:00",
       "imagen": ""
     },
     {
@@ -47,6 +155,24 @@
       "imagen": ""
     },
     {
+      "id": "6065a422f933a2e6",
+      "titulo": "Entre lágrimas y reclamos de justicia, Jericó despidió al empresario mexicano Juan Pablo Olivares, asesinado en Antioquia",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/entre-lagrimas-y-reclamos-de-justicia-jerico-despidio-al-empresario-mexicano-juan-pablo-olivares-asesinado-en-antioquia-3605360",
+      "fecha": "2026-11-29T18:52:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "239e64bfb43537ed",
+      "titulo": "EN VIVO: sigue con BBC Mundo el análisis de los resultados de las elecciones en España",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-29T18:52:17+00:00",
+      "imagen": ""
+    },
+    {
       "id": "7dffac618e170b54",
       "titulo": "Preocupa la fuga de menores en centros de infractores de Cali: 2 casos se han presentado durante noviembre",
       "categoria": "Cali",
@@ -62,6 +188,15 @@
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/invico-el-edificio-que-marco-la-historia-de-pereira-y-que-tuvo-que-ser-demolido-tras-el-terremoto-por-que-no-pudo-salvarse-3605359",
       "fecha": "2026-11-29T18:37:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "65a6292bae83b292",
+      "titulo": "Golpe a la venta ilegal de pólvora en Bogotá: decomisan 650 kilos en Los Mártires",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/golpe-venta-ilegal-polvora-bogota-decomisan-kilos-martires-418674",
+      "fecha": "2026-11-29T18:31:45+00:00",
       "imagen": ""
     },
     {
@@ -134,15 +269,6 @@
       "fuente": "Xataka",
       "url": "https://www.xataka.com/medicina-y-salud/comer-viendo-youtube-netflix-tiene-efecto-secundario-inesperado-no-hace-que-comas-acto-sabotea-tu-cena",
       "fecha": "2026-11-29T18:00:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "33795c1e4d9008ea",
-      "titulo": "Las elecciones generales del 29N, en directo |La participación alcanza récord a las 18h",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-noche-de-las-elecciones-generales-del-29n-en-directo-programa-especial-de-video.html",
-      "fecha": "2026-11-29T17:55:29+00:00",
       "imagen": ""
     },
     {
@@ -269,15 +395,6 @@
       "fuente": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/colombia/video-caida-edificio-invico-pereira-implosion-terremoto-BD44211303",
       "fecha": "2026-11-29T17:09:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f2b4bd00e7de977c",
-      "titulo": "Cuando el sur y el suroccidente colombianos se quedaron sin luz: la historia detrás de las explosiones que apagaron cinco departamentos",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/cuando-el-sur-y-el-suroccidente-colombiano-se-quedaron-sin-luz-la-historia-detras-de-las-explosiones-que-apagaron-cinco-departamentos-3605325",
-      "fecha": "2026-11-29T17:01:32+00:00",
       "imagen": ""
     },
     {
@@ -423,123 +540,6 @@
       "url": "https://www.portafolio.co/economia/regiones/tras-us-60-millones-que-dejo-la-sudamericana-en-barranquilla-alejandro-char-gestiona-la-final-de-la-libertadores-507334",
       "fecha": "2026-11-29T16:13:14+00:00",
       "imagen": ""
-    },
-    {
-      "id": "a894807c00d178fc",
-      "titulo": "Malas noticias para Galicia: los pescadores del suroeste de Inglaterra han sacado en 2025 al menos 65 toneladas de puelpo más de lo habitual",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/malas-noticias-para-galicia-pescadores-suroeste-inglaterra-han-sacado-2025-al-65-toneladas-puelpo-habitual",
-      "fecha": "2026-11-29T16:02:18+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "29b25781bd05a6d1",
-      "titulo": "Más allá de la entrega: cómo evaluar y enseñar en la era de la IA",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-educacion/mas-alla-de-la-entrega-como-evaluar-y-ensenar-en-la-era-de-la-ia/",
-      "fecha": "2026-11-29T16:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "dd04da42f51a0cb2",
-      "titulo": "Gobierno destaca reducción del costo de la deuda de Ecopetrol tras emisión internacional de bonos",
-      "categoria": "Internacional",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/ecopetrol-gobierno-explica-emision-bonos-deuda-418662",
-      "fecha": "2026-11-29T15:47:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cd43e3f218d73127",
-      "titulo": "Usuarios de Afinia quedarían sin luz el 7 de diciembre a causa de la crisis financiera",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/usuarios-de-afinia-quedarian-sin-luz-el-7-de-diciembre-por-la-crisis-financiera-4536296",
-      "fecha": "2026-11-29T15:46:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec641ea739b0b356",
-      "titulo": "Fondo público de Noruega invertirá más de US$100 millones en Colombia",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/fondo-publico-de-noruega-invertira-mas-de-us-100-millones-en-colombia-4536335",
-      "fecha": "2026-11-29T15:44:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8719cb0fac8792ba",
-      "titulo": "Capturan en Tuluá a líder de ciclismo extremo señalado de abusar de niños de 11 y 13 años",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/capturan-en-tulua-a-lider-de-ciclismo-extremo-senalado-de-abusar-de-ninos-de-11-y-13-anos-3605329",
-      "fecha": "2026-11-29T15:32:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d4cd7a7cae1af3b0",
-      "titulo": "Eisenkot y Netanyahu detienen acuerdo de Gobierno de unidad en Israel por discrepancias",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/eisenkot-y-netanyahu-detienen-acuerdo-de-gobierno-de-unidad-en-israel-por-discrepancias-4536334",
-      "fecha": "2026-11-29T15:30:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a858aa30eac60af4",
-      "titulo": "He apuntado la canción con la que me desperté cada día durante un mes y esto es lo que he aprendido sobre los gusanos de oído",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/he-apuntado-cancion-que-me-desperte-cada-dia-durante-mes-esto-que-he-aprendido-gusanos-oido",
-      "fecha": "2026-11-29T15:30:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d410fe9c31c51558",
-      "titulo": "Deportes Quindío vuelve a la primera división: alcalde de Armenia revela el reto para mantenerse en la A",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/deportes-quindio-regresa-a-primera-division-y-enfrenta-el-reto-de-mantenerse-418650",
-      "fecha": "2026-11-29T15:29:59+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b6d3fab521b7af14",
-      "titulo": "Ecopetrol emite bonos por US$2.000 millones y recibe demanda récord de casi US$7.000 millones",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/gobierno/ecopetrol-emite-bonos-por-us-2-000-millones-y-recibe-demanda-record-de-casi-us-7-000-millones-507333",
-      "fecha": "2026-11-29T15:23:39+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b5610c0bbe8cb9e4",
-      "titulo": "Operaban en la sombra, con nombres falsos y dejaron una familia marcada por el duelo: así cayó la pareja de falsos médicos en Medellín",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/operaban-en-la-sombra-con-nombres-falsos-y-dejaron-una-familia-marcada-por-el-duelo-asi-cayo-la-pareja-de-falsos-medicos-en-medellin-3605322",
-      "fecha": "2026-11-29T15:17:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2b0eadeb9b81689c",
-      "titulo": "Diez números para seguir el escrutinio de las elecciones de este 29-N",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/diez-numeros-para-seguir-el-escrutinio-de-las-elecciones-de-este-29-n.html",
-      "fecha": "2026-11-29T15:14:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d2cf10d6962c9829",
-      "titulo": "Comience el domingo 29 de noviembre de 2026 con estas columnas de opinión",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/comience-el-domingo-29-de-noviembre-de-2026-con-estas-columnas-de-opinion/",
-      "fecha": "2026-11-29T15:13:14+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -651,7 +651,7 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 35
+      "titulares": 32
     },
     {
       "nombre": "El Diario — Pereira",
