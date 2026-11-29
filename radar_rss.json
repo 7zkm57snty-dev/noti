@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-11-29T17:54:53.279462+00:00",
+  "ultima_actualizacion": "2026-11-29T19:03:12.031639+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
@@ -7,7 +7,70 @@
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T17:54:53.279462+00:00",
+      "fecha": "2026-11-29T19:03:12.031639+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0c4939117f9349cd",
+      "titulo": "Ocde propone elevar la edad de pensión a 65 años en Colombia: Gobierno responde",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/ocde-propone-elevar-la-edad-de-pension-a-65-anos-en-colombia-gobierno-responde/",
+      "fecha": "2026-11-29T19:00:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "25670f7c892bc9a0",
+      "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+      "fecha": "2026-11-29T18:59:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8864f3905a70d0ab",
+      "titulo": "Daniel Maiorano fue extraditado desde España y procesado con prisión por crímenes de la dictadura",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/daniel-maiorano-fue-extraditado-desde-espana-y-procesado-por-crimenes-de-la-dictadura-4536370",
+      "fecha": "2026-11-29T18:55:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5022ca36fc197026",
+      "titulo": "Arsenal y Manchester City empatan un partido repleto de polémicas: así quedó la tabla de Premier League",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/arsenal-mancity-empate-polemicas-premier-league-418677",
+      "fecha": "2026-11-29T18:53:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7dffac618e170b54",
+      "titulo": "Preocupa la fuga de menores en centros de infractores de Cali: 2 casos se han presentado durante noviembre",
+      "categoria": "Cali",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/preocupa-fuga-menores-centros-infractores-cali-dos-casos-se-han-presentado-durante-noviembre-418667",
+      "fecha": "2026-11-29T18:46:13+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d73ed479a97d1531",
+      "titulo": "Invico, el edificio que marcó la historia de Pereira y que tuvo que ser demolido tras el terremoto: ¿por qué no pudo salvarse?",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/invico-el-edificio-que-marco-la-historia-de-pereira-y-que-tuvo-que-ser-demolido-tras-el-terremoto-por-que-no-pudo-salvarse-3605359",
+      "fecha": "2026-11-29T18:37:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "df9e4bed8090de1a",
+      "titulo": "'GTA VI' a veces parece más 'Los Sims' que un 'GTA'. Y por eso me encanta",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/videojuegos/gta-vi-a-veces-parece-sims-que-gta-eso-me-encanta",
+      "fecha": "2026-11-29T18:30:24+00:00",
       "imagen": ""
     },
     {
@@ -16,7 +79,79 @@
       "categoria": "Colombia",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html",
-      "fecha": "2026-11-29T17:48:06+00:00",
+      "fecha": "2026-11-29T18:24:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e686fba1c75354cc",
+      "titulo": "Banco Mundial analiza oportunidades de inversión para fortalecer la producción agropecuaria en La Guajira",
+      "categoria": "Deportes",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/banco-mundial-adr-inversiones-presa-el-cercado-la-guajira-418673",
+      "fecha": "2026-11-29T18:19:13+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "55635d6ef59672a5",
+      "titulo": "Ministra de Trabajo respondió a la propuesta de subir la edad de pensión: esto dijo",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/edad-pension-colombia-mitrabajo-responde-propuesta-ocde-418666",
+      "fecha": "2026-11-29T18:17:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "24012143b8b81278",
+      "titulo": "Este año el Puente de Boyacá con el alumbrado navideño rinde tributo al campo con una gigantesca y colorida campiña",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/este-ano-en-el-puente-de-boyaca-con-el-alumbrado-navideno-se-rinde-tributo-al-campo-con-una-gigantesca-y-colorida-campina-3605352",
+      "fecha": "2026-11-29T18:06:46+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "eb82e4952648457c",
+      "titulo": "Distribuidores de combustible en Nariño están en protesta: amenazan con un nuevo desabastecimiento de gasolina",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/distribuidores-de-combustible-en-narino-estan-en-protesta-amenazan-con-un-nuevo-desabastecimiento-de-gasolina-3605350",
+      "fecha": "2026-11-29T18:06:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "66b95ac5477266bc",
+      "titulo": "ANT propone elevar de $71,6 millones a $437,7 millones el patrimonio para acceder a tierras gratuitas en Colombia",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/agro/ant-propone-elevar-de-71-6-millones-a-437-7-millones-el-patrimonio-para-acceder-a-tierras-gratuitas-en-colombia-507345",
+      "fecha": "2026-11-29T18:00:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "159a18f62defd2a2",
+      "titulo": "Comer viendo YouTube o Netflix tiene un efecto secundario inesperado. No hace que comas más en el acto, pero sabotea tu cena",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/medicina-y-salud/comer-viendo-youtube-netflix-tiene-efecto-secundario-inesperado-no-hace-que-comas-acto-sabotea-tu-cena",
+      "fecha": "2026-11-29T18:00:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "33795c1e4d9008ea",
+      "titulo": "Las elecciones generales del 29N, en directo |La participación alcanza récord a las 18h",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-noche-de-las-elecciones-generales-del-29n-en-directo-programa-especial-de-video.html",
+      "fecha": "2026-11-29T17:55:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9a4c260deb9f2508",
+      "titulo": "ADR identifica rezagos en el cobro de cartera e inicia 530 procesos contra deudores",
+      "categoria": "Economía",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/adr-recuperacion-cartera-cobros-coactivos-embargos-distritos-riego-418672",
+      "fecha": "2026-11-29T17:51:54+00:00",
       "imagen": ""
     },
     {
@@ -29,21 +164,21 @@
       "imagen": ""
     },
     {
+      "id": "fa257eca4b531114",
+      "titulo": "Suizos avalan en referéndum flexibilizar las exportaciones de armas",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/suizos-avalan-en-referéndum-flexibilizar-las-exportaciones-de-armas/a-80092446?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-29T17:47:00+00:00",
+      "imagen": ""
+    },
+    {
       "id": "0afb62930965586e",
       "titulo": "Demolición del edificio Invico en Pereira: así fue la implosión de la emblemática construcción de 15 pisos",
       "categoria": "Colombia",
       "fuente": "La FM Actualidad",
       "url": "https://www.lafm.com.co/actualidad/video-demolicion-del-edificio-invico-de-15-pisos-en-pereira-418671",
       "fecha": "2026-11-29T17:40:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "25670f7c892bc9a0",
-      "titulo": "Elecciones generales 29N, en directo | La participación a las 18.00 se dispara al 68,1%, récord histórico y 15 puntos por encima de 2023",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-      "fecha": "2026-11-29T17:40:08+00:00",
       "imagen": ""
     },
     {
@@ -116,6 +251,15 @@
       "fuente": "Portafolio",
       "url": "https://www.portafolio.co/economia/regiones/implosion-del-edificio-invico-en-pereira-asi-fue-el-adios-a-un-icono-de-mas-de-50-anos-507343",
       "fecha": "2026-11-29T17:12:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fa45edb29495028c",
+      "titulo": "La reunión entre Netanyahu y Eisenkot concluye sin acuerdo sobre un Gobierno de unidad en Israel",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/internacional/2026-11-29/la-reunion-entre-netanyahu-y-eisenkot-concluye-sin-acuerdo-para-un-gobierno-de-unidad-en-israel.html",
+      "fecha": "2026-11-29T17:10:50+00:00",
       "imagen": ""
     },
     {
@@ -290,15 +434,6 @@
       "imagen": ""
     },
     {
-      "id": "33795c1e4d9008ea",
-      "titulo": "Las elecciones generales del 29N, en directo | Programa Especial de Vídeo",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-noche-de-las-elecciones-generales-del-29n-en-directo-programa-especial-de-video.html",
-      "fecha": "2026-11-29T16:00:11+00:00",
-      "imagen": ""
-    },
-    {
       "id": "29b25781bd05a6d1",
       "titulo": "Más allá de la entrega: cómo evaluar y enseñar en la era de la IA",
       "categoria": "Colombia",
@@ -405,141 +540,6 @@
       "url": "https://www.lasillavacia.com/en-vivo/comience-el-domingo-29-de-noviembre-de-2026-con-estas-columnas-de-opinion/",
       "fecha": "2026-11-29T15:13:14+00:00",
       "imagen": ""
-    },
-    {
-      "id": "a8b2353c7554d11f",
-      "titulo": "Diez años después: perdimos, ganamos y aún podemos construir",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-paz/diez-anos-despues-perdimos-ganamos-y-aun-podemos-construir/",
-      "fecha": "2026-11-29T15:09:35+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3932ee3401894fa2",
-      "titulo": "Louis Vuitton planearía un cambio en su CEO en China tras el desplome de las ventas",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/louis-vuitton-planearia-un-cambio-en-su-ceo-en-china-tras-el-desplome-de-las-ventas-4536332",
-      "fecha": "2026-11-29T15:07:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9a0c99de0033eddf",
-      "titulo": "Oído en colegios electorales: “Primero, votar. Segundo, misa. Tercero, El Corte Inglés”",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/oido-en-colegios-electorales-primero-votar-segundo-misa-tercero-el-corte-ingles.html",
-      "fecha": "2026-11-29T15:06:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0751b7b05660af3d",
-      "titulo": "Los videojuegos llevan dos generaciones llevándonos de la mano. 'GTA VI' ha vuelto a confiar en la inteligencia de los jugadores",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/videojuegos/videojuegos-llevan-dos-generaciones-llevandonos-mano-gta-vi-ha-vuelto-a-confiar-inteligencia-jugadores",
-      "fecha": "2026-11-29T15:00:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "970f597fa833b8cb",
-      "titulo": "La política de alimentación y nutrición de De la Espriella es para el país de hace 20 años",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/la-politica-de-alimentacion-y-nutricion-de-de-la-espriella-es-para-el-pais-de-hace-20-anos/",
-      "fecha": "2026-11-29T15:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6b9e4d887a45f59b",
-      "titulo": "Elecciones generales en España 2026: quiénes son los candidatos y qué propone cada uno",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/elecciones-espana-2026-perfil-candicatos-propuestas-pedro-sanchez-santiago-abascal-alberto-nunez-feijoo-ada-colau-418659",
-      "fecha": "2026-11-29T14:55:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1f049eb5d629f0bc",
-      "titulo": "Eisenkot y Netanyahu mantienen conversaciones mientras se acerca la fecha para coalición",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/eisenkot-y-netanyahu-mantienen-conversaciones-mientras-se-acerca-la-fecha-para-coalicion-4536326",
-      "fecha": "2026-11-29T14:54:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6dcd23253e9b3207",
-      "titulo": "IVA a vehículos eléctricos: Aconauto advierte caída del recaudo",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/iva-a-vehiculos-electricos-aconauto-advierte-caida-del-recaudo-507331",
-      "fecha": "2026-11-29T14:51:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fa9b4154c680565a",
-      "titulo": "El brote de ébola en la República Democrática del Congo deja más de 6.000 muertos",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/el-brote-de-ébola-en-la-república-democrática-del-congo-deja-más-de-6-000-muertos/a-80090780?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-11-29T14:51:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8c21ae380403f695",
-      "titulo": "El 45 % de los escoltas de la UNP serán veteranos y retirados de la Fuerza Pública, anuncia el presidente",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/de-la-espriella-45-escoltas-unp-veteranos-retirados-fuerza-publica-AC44208769",
-      "fecha": "2026-11-29T14:41:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a644aacdb5c2ef33",
-      "titulo": "Elecciones en España: analista revela las razones por las que Pedro Sánchez podría perder el poder",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/elecciones-en-espana-razones-que-podrian-sacar-a-pedro-sanchez-del-poder-418653",
-      "fecha": "2026-11-29T14:38:30+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d1823a547bb8d186",
-      "titulo": "Expresidente Uribe asegura que la creación del área metropolitana del Valle de San Nicolás antioqueño traería progreso a la región",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/que-dijo-alvaro-uribe-sobre-el-area-metropolitana-del-oriente-antioquia-valle-san-nicolas-418658",
-      "fecha": "2026-11-29T14:37:48+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e07e5dc53f104661",
-      "titulo": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/videos/2026-11-29/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electoral.html",
-      "fecha": "2026-11-29T14:32:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "33326efcf144b3dc",
-      "titulo": "JBL Pulse 6, análisis: pensaba que era un simple altavoz y ahora es un fijo en la mesita de noche",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/analisis/jbl-pulse-6-analisis-caracteristicas-precio-especificaciones",
-      "fecha": "2026-11-29T14:32:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "44594420a0b0bcba",
-      "titulo": "Así son las ‘Caravanas por la Vida’, la estrategia de la Policía para combatir la delincuencia en Barranquilla y su área metropolitana",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/asi-son-las-caravanas-por-la-vida-la-estrategia-de-la-policia-para-combatir-la-delincuencia-en-barranquilla-y-su-area-metropolitana-3605314",
-      "fecha": "2026-11-29T14:30:00+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -608,7 +608,7 @@
       "nombre": "El País Colombia",
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america-colombia/portada",
       "estado": "correcto",
-      "titulares": 33
+      "titulares": 35
     },
     {
       "nombre": "Diario Occidente",
