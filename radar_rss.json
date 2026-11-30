@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-11-30T10:54:33.169752+00:00",
+  "ultima_actualizacion": "2026-11-30T12:14:50.753327+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
@@ -7,7 +7,277 @@
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-30T10:54:33.169752+00:00",
+      "fecha": "2026-11-30T12:14:50.753327+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "51b6ef0bc11ed0f9",
+      "titulo": "Exportaciones de México hilan en octubre nueve meses de expansión acelerada",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/exportaciones-de-mexico-hilan-en-octubre-nueve-meses-de-expansion-acelerada-4536645",
+      "fecha": "2026-11-30T12:07:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "246e11a2026509f9",
+      "titulo": "Duterte se declara no culpable al arrancar su juicio ante la CPI",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/duterte-se-declara-no-culpable-al-arrancar-su-juicio-ante-la-cpi/a-80095823?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-30T12:07:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5a496b576b168c5a",
+      "titulo": "Resultados de las elecciones generales 29N, en directo | Abascal pone como condiciones a Feijóo la “prioridad nacional” y la “remigración”",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+      "fecha": "2026-11-30T12:05:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2806a5142264da01",
+      "titulo": "El oro pierde brillo en los mercados, pero las perspectivas alcistas se mantienen intactas",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/el-oro-pierde-brillo-en-los-mercados-pero-las-perspectivas-alcistas-se-mantienen-intactas-4536615",
+      "fecha": "2026-11-30T12:04:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f9571f53431db6b0",
+      "titulo": "Seis barrios de Cali se quedarán sin agua este lunes, 30 de noviembre",
+      "categoria": "Cali",
+      "fuente": "90 Minutos",
+      "url": "https://90minutos.co/cali/seis-barrios-cali-sin-agua-lunes-30-noviembre-30-11-2026/",
+      "fecha": "2026-11-30T12:00:45+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fef0548d7faf9dd6",
+      "titulo": "Esta tele QLED de Xiaomi de 75 pulgadas y con Fire TV está solo hoy 200 euros más barata",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/esta-tele-qled-xiaomi-75-pulgadas-fire-tv-esta-solo-hoy-200-euros-barata",
+      "fecha": "2026-11-30T12:00:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2e6c0ed5b878b153",
+      "titulo": "Gemini 4 ha dado un salto enorme en calidad. Google reconoce parte del secreto: una IA que se mejora a sí misma",
+      "categoria": "Cali",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/google-explica-que-nuevo-gemini-4-bueno-uno-secretos-que-se-mejora-a",
+      "fecha": "2026-11-30T12:00:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "162bb3d905ce9457",
+      "titulo": "La economía que dejó Petro y el 6% que promete De la Espriella",
+      "categoria": "Economía",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/la-economia-que-dejo-petro-y-el-6-que-promete-de-la-espriella/",
+      "fecha": "2026-11-30T12:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5b7c37574061772b",
+      "titulo": "Panel de votantes: las emociones de los que eligieron a Abelardo",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/podcasts/huevos-revueltos-con-politica/panel-de-votantes-las-emociones-de-los-que-eligieron-a-abelardo/",
+      "fecha": "2026-11-30T12:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b292c889a543b887",
+      "titulo": "China compra alrededor de un millón de toneladas de soja desde EE.UU.",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/china-compra-alrededor-de-un-millon-de-toneladas-de-soja-desde-ee-uu-4536631",
+      "fecha": "2026-11-30T11:56:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3fab17beb3955fc2",
+      "titulo": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-30T11:55:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ef9560c3e0158258",
+      "titulo": "De La Espriella felicita a Alberto Núñez Feijóo y a Santiago Abascal por triunfo electoral de la derecha en España",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/de-la-espriella-felicita-a-alberto-nunez-feijoo-y-a-santiago-abascal-por-triunfo-electoral-de-la-derecha-en-espana-507364",
+      "fecha": "2026-11-30T11:47:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "14bba1540408771f",
+      "titulo": "En mitad del frío extremo, el husky desarrolló una poderosísima bufanda natural. Es tan bueno que ahora se ha vuelto un problema",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/mitad-frio-extremo-husky-desarrollo-poderosisima-bufanda-natural-bueno-que-ahora-se-ha-vuelto-problema",
+      "fecha": "2026-11-30T11:47:30+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2e716fa46342abf6",
+      "titulo": "Google le bloqueó la cuenta a un usuario por un falso positivo. La moraleja es que dependemos mucho de iniciar sesión con Google",
+      "categoria": "Tecnología",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/servicios/google-le-bloqueo-cuenta-a-usuario-falso-positivo-moraleja-que-dependemos-mucho-iniciar-sesion-google",
+      "fecha": "2026-11-30T11:45:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "69539f107bd03d22",
+      "titulo": "Elecciones en España: PP y Vox obtienen la mayoría absoluta tras un recuento \"de infarto\" ya concluido",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/elecciones-en-españa-pp-y-vox-obtienen-la-mayoría-absoluta-tras-un-recuento-de-infarto-ya-concluido/live-80089302?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-30T11:45:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6ee87572490f9682",
+      "titulo": "'Nada es imposible': ministro de Comercio busca en Panamá que Isuzu vuelva a ensamblar carros en Colombia",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/nada-es-imposible-ministro-de-comercio-busca-en-panama-que-isuzu-vuelva-a-ensamblar-carros-en-colombia-507335",
+      "fecha": "2026-11-30T11:35:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "19cb70694c5ecc2c",
+      "titulo": "La implosión de Invico cierra una historia de 53 años",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/actualidad/la-implosion-de-invico-cierra-una-historia-de-53-anos/",
+      "fecha": "2026-11-30T11:35:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1d7e254db51502b5",
+      "titulo": "Banco Pichincha convocó a asamblea para aprobar emisión de acciones ordinarias",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/banco-pichincha-convoco-a-asamblea-para-aprobar-emision-de-acciones-ordinarias-4536612",
+      "fecha": "2026-11-30T11:34:46+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5aab4fa06602e8c7",
+      "titulo": "Anatomía de una caída: cómo Podemos pasó de sumar 70 diputados y “asaltar los cielos” a desaparecer en diez años",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/anatomia-caida-como-podemos-paso-sumar-70-diputados-asaltar-cielos-a-desaparecer-diez-anos",
+      "fecha": "2026-11-30T11:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d23c1f98c94e9128",
+      "titulo": "Pedro Sánchez renuncia como secretario general del PSOE por la derrota electoral",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/pedro-sanchez-renuncia-secretario-general-psoe-derrota-pp-418693",
+      "fecha": "2026-11-30T11:21:57+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7af0181fa73af79d",
+      "titulo": "Perfil | Pedro Sánchez, el último baile del jugador eterno",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
+      "fecha": "2026-11-30T11:20:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3223f0c4c4a93030",
+      "titulo": "El petróleo sube, pero va rumbo a su primera caída mensual desde junio",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-crudo-sube-pero-va-rumbo-a-su-primera-caida-mensual-desde-junio-4536619",
+      "fecha": "2026-11-30T11:19:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d40b8dac9da43113",
+      "titulo": "Pedro Sánchez dimite como líder del Psoe tras la derrota electoral en España",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/pedro-sanchez-dimite-como-lider-del-psoe-tras-la-derrota-electoral-en-espana-4536616",
+      "fecha": "2026-11-30T11:14:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "37f805bb6382856f",
+      "titulo": "Se acaba la mejor oferta del año para la Ninja Crispi: una freidora de aire con recipientes de cristal muy fácil de limpiar",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/se-acaba-mejor-oferta-ano-para-ninja-crispi-freidora-aire-recipientes-cristal-muy-facil-limpiar",
+      "fecha": "2026-11-30T11:12:20+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "85ff45b7a0ffc5c1",
+      "titulo": "Balacera en Montelíbano: comerciante enfrenta a tres asaltantes que se colaron por el portón eléctrico de su casa",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/balacera-en-montelibano-comerciante-enfrenta-a-tres-asaltantes-que-se-colaron-por-el-porton-electrico-de-su-casa-3605431",
+      "fecha": "2026-11-30T11:11:43+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "681722b9a6ff521e",
+      "titulo": "Ejército destruyó 16 cilindros bomba y una rampa de lanzamiento en zona rural de Florencia, Caquetá: serían usados contra la población",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/ejercito-destruyo-16-cilindros-bomba-y-una-rampa-de-lanzamiento-en-zona-rural-de-florencia-caqueta-serian-usados-contra-la-poblacion-3605452",
+      "fecha": "2026-11-30T11:02:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ba6948ff29e88d1d",
+      "titulo": "Marruecos, Kenia y Nigeria lidera en los países que más podcast escuchan",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/consumo/los-paises-que-mas-podcast-escuchan-4534597",
+      "fecha": "2026-11-30T11:01:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f87d0b168da94aa3",
+      "titulo": "Chocó: un día como hoy… 30 de noviembre",
+      "categoria": "Colombia",
+      "fuente": "Chocó 7 días",
+      "url": "https://choco7dias.com/choco-un-dia-como-hoy-30-de-noviembre-4/",
+      "fecha": "2026-11-30T11:00:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "452dbb2c59577652",
+      "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+      "fecha": "2026-11-30T11:00:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8d9525cce678e02e",
+      "titulo": "Carrefour liquida este iPhone ideal para quienes no quieren el último modelo: cuesta 549 euros",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/carrefour-liquida-este-iphone-ideal-para-quienes-no-quieren-ultimo-modelo-cuesta-549-euros",
+      "fecha": "2026-11-30T11:00:23+00:00",
       "imagen": ""
     },
     {
@@ -17,15 +287,6 @@
       "fuente": "Xataka",
       "url": "https://www.xataka.com/seleccion/rtx-5080-intel-core-ultra-9-pantalla-brutal-asi-portatil-gaming-a-precio-minimo-que-destaca-cyber-monday-amazon",
       "fecha": "2026-11-30T10:50:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "452dbb2c59577652",
-      "titulo": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y no recogerá su acta de diputado",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
-      "fecha": "2026-11-30T10:50:39+00:00",
       "imagen": ""
     },
     {
@@ -48,7 +309,7 @@
     },
     {
       "id": "a9c46c280ad67e53",
-      "titulo": "El Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
+      "titulo": "Análisis BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss",
@@ -71,6 +332,15 @@
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-doloroso-relato-de-la-mama-de-kevin-acosta-el-nino-que-murio-sin-sus-medicamentos-senti-que-todo-mi-mundo-se-derrumbaba-3605443",
       "fecha": "2026-11-30T10:34:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "61a0eaca063f1ce0",
+      "titulo": "Kim Jong-un viajará a China en la primera visita de Estado de un líder norcoreano en más de cuatro décadas",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html",
+      "fecha": "2026-11-30T10:32:07+00:00",
       "imagen": ""
     },
     {
@@ -146,15 +416,6 @@
       "imagen": ""
     },
     {
-      "id": "681722b9a6ff521e",
-      "titulo": "Ejército destruyó 16 cilindros bomba y una rampa de lanzamiento en zona rural de Florencia, Caquetá: serían usados contra la población",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/ejercito-destruyo-16-cilindros-bomba-y-una-rampa-de-lanzamiento-en-zona-rural-de-florencia-caqueta-serian-usados-contra-la-poblacion-3605452",
-      "fecha": "2026-11-30T09:14:40+00:00",
-      "imagen": ""
-    },
-    {
       "id": "bc55a7fa45a750a1",
       "titulo": "\"Contundente victoria de la derecha española\": así reaccionó el mundo",
       "categoria": "Internacional",
@@ -192,8 +453,8 @@
     },
     {
       "id": "519891b67747da0a",
-      "titulo": "Mientras medio mundo diseña máquinas para depurar el agua, Cataluña lleva diez años criando una que tiene cuatro centímetros y dos conchas",
-      "categoria": "Internacional",
+      "titulo": "Cataluña acaba de lanzar al río 52 criaturas de 4 cm que llevan 10 años en un laboratorio. Si sale bien, tendrá a los detectives más pequeños de España",
+      "categoria": "Colombia",
       "fuente": "Xataka",
       "url": "https://www.xataka.com/ecologia-y-naturaleza/cataluna-acaba-soltar-52-almejas-rio-diez-anos-laboratorio-sus-particulares-detectives-contaminacion",
       "fecha": "2026-11-30T07:55:00+00:00",
@@ -278,267 +539,6 @@
       "fuente": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/deportes/boxeo-risaraldense-cerro-con-cuatro-medallas-en-final-de-juegos-intercolegiados/",
       "fecha": "2026-11-30T05:10:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4d28af2a458fe98c",
-      "titulo": "Taiwán: Gobierno pide \"debate de forma racional\" con oposición sobre regreso de energía nuclear tras referéndum",
-      "categoria": "Colombia",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/taiwán-gobierno-pide-debate-de-forma-racional-con-oposición-sobre-regreso-de-energía-nuclear-tras-referéndum/a-80094081?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-11-30T05:07:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d82a437345d603c3",
-      "titulo": "De punto de encuentro a escombros: el triste final de Invico",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/de-punto-de-encuentro-a-escombros-el-triste-final-de-invico/",
-      "fecha": "2026-11-30T05:05:18+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "edb22d61876d632b",
-      "titulo": "Para violar a una niña se requiere toda una aldea",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/actualidad/newsletter-americanas/2026-12-01/para-violar-a-una-nina-se-requiere-toda-una-aldea.html",
-      "fecha": "2026-11-30T05:04:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f8b063cb69e876e0",
-      "titulo": "Estudios y expertos coinciden en que el desempleo llegaría a más de 9% para el próximo año",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/el-desempleo-podria-llegar-a-mas-de-9-para-el-proximo-ano-4536348",
-      "fecha": "2026-11-30T05:02:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "51ce2ca7ed501f36",
-      "titulo": "Preferencial de Sura y de Argos, entre las más llamativas para invertir la prima de Navidad",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/preferencial-de-sura-y-de-argos-entre-las-mas-llamativas-para-invertir-la-prima-de-navidad-4535944",
-      "fecha": "2026-11-30T05:02:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d34702c1a55219da",
-      "titulo": "“Optimismo”, “miedo”, “expectativa”: sensaciones del arranque de Abelardo",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/silla-nacional/optimismo-miedo-expectativa-sensaciones-del-arranque-de-abelardo/",
-      "fecha": "2026-11-30T05:02:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e4cda7be17c8ca0c",
-      "titulo": "Oracle anunció la incorporación al ecosistema tecnológico de Controles Empresariales",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/oracle-anuncio-su-incorporacion-al-ecosistema-tecnologico-de-controles-empresariales-4535631",
-      "fecha": "2026-11-30T05:01:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "70cd6e54fc35d9d4",
-      "titulo": "“Diciembre puede representar hasta 40% de los ingresos obtenidos en todo el año”",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/entrevista-con-tony-penarredonda-gerente-general-de-discos-fuentes-edimusica-4534447",
-      "fecha": "2026-11-30T05:01:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0e7a2b47e8d31151",
-      "titulo": "Los retos del cierre económico",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/opinion/editorial/los-retos-del-cierre-economico-4534438",
-      "fecha": "2026-11-30T05:01:48+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8c2c7720dd6149e4",
-      "titulo": "Las Cámaras se preparan para renovar sus juntas directivas periodo 2027-2030",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/especiales/acompanamiento-de-las-camaras-de-comercio/las-camaras-se-preparan-para-renovar-sus-juntas-directivas-periodo-2027-2030-4533144",
-      "fecha": "2026-11-30T05:01:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "64940670a0458ab1",
-      "titulo": "Littio lanza Kit Viajero con bonos de hasta US$200 por cancelaciones de vuelos",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/littio-lanza-kit-viajero-con-bonos-de-hasta-us-200-por-cancelaciones-de-vuelos-4535389",
-      "fecha": "2026-11-30T05:01:37+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "43ba3596f802fa48",
-      "titulo": "De la Espriella exige informes cada mes a sus delegados ante las cámaras",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/especiales/acompanamiento-de-las-camaras-de-comercio/de-la-espriella-exige-informes-cada-mes-a-sus-delegados-ante-las-camaras-4533163",
-      "fecha": "2026-11-30T05:01:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9d3fe1467e7bd188",
-      "titulo": "Cartagena recibió el XXIII Congreso Nacional de la Infraestructura",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/cartagena-recibio-el-xxiii-congreso-nacional-de-la-infraestructura-4536545",
-      "fecha": "2026-11-30T05:01:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "72476e3133df2381",
-      "titulo": "La inflación, el dólar y las altas tasas de interés presionan la economía al cierre de año",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/inflacion-dolar-y-altas-tasas-de-interes-presionan-la-economia-al-cierre-de-ano-4535830",
-      "fecha": "2026-11-30T05:01:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6094ca2e8823d490",
-      "titulo": "Diálogo con el Gobierno Nacional",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/especiales/acompanamiento-de-las-camaras-de-comercio/dialogo-con-el-gobierno-nacional-4532291",
-      "fecha": "2026-11-30T05:01:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "df5b27fe3545fc15",
-      "titulo": "Canacol produciría 37% menos gas del que prometió para 2027, pasando de 89,5 a 56,6 Gbtud",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/canacol-produciria-37-menos-gas-del-que-prometio-para-2027-4535886",
-      "fecha": "2026-11-30T05:01:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e59feb5fa83fb663",
-      "titulo": "Formalizarse en una cámara abre más puertas para crecer empresarialmente",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/especiales/acompanamiento-de-las-camaras-de-comercio/formalizarse-en-una-camara-abre-mas-puertas-para-crecer-empresarialmente-4533002",
-      "fecha": "2026-11-30T05:01:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9e8fe87c43a6b9a8",
-      "titulo": "¿Quién es quién en generación de empresas y cuáles son las regiones líderes?",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/especiales/acompanamiento-de-las-camaras-de-comercio/quien-es-quien-en-generacion-de-empresas-y-cuales-son-las-regiones-lideres-4533033",
-      "fecha": "2026-11-30T05:01:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c5aaef1c909b7fb5",
-      "titulo": "Los fabricantes de velas venden hasta 50 millones de unidades para la temporada de Velitas",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/fabricantes-venden-hasta-50-millones-de-velas-para-la-temporada-de-velitas-4534441",
-      "fecha": "2026-11-30T05:01:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2a9d9d1538e723fe",
-      "titulo": "Los costos para ir a conocer los estadios españoles y cumplir el sueño del sofá al estadio",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/los-costos-para-ir-a-conocer-los-estadios-espanoles-y-cumplir-el-sueno-del-sofa-al-estadio-4536505",
-      "fecha": "2026-11-30T05:01:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "03d70291eea4a0c2",
-      "titulo": "Los 19 festivos que se tendrán durante 2027 restarán 152 horas a la jornada laboral anual",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/los-19-dias-festivos-de-2027-restaran-152-horas-a-la-jornada-laboral-anual-4535826",
-      "fecha": "2026-11-30T05:01:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "44128ff4188fbfe3",
-      "titulo": "De los boletos a las suscripciones",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/caja-fuerte/de-los-boletos-a-las-suscripciones-4536488",
-      "fecha": "2026-11-30T05:01:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ea3cdfaaf35f1cc4",
-      "titulo": "Conozca las tasas de los créditos de consumo para financiar sus compras en Navidad",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/estas-son-las-tasas-de-los-creditos-de-consumo-para-financiar-sus-compras-en-navidad-4536494",
-      "fecha": "2026-11-30T05:01:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0f0639c17ce452ab",
-      "titulo": "Recuperación venezolana se ve en dólares, exportaciones y el comercio",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/recuperacion-venezolana-se-ve-en-dolares-exportaciones-y-el-comercio-4536439",
-      "fecha": "2026-11-30T05:01:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f7c92f37df39200a",
-      "titulo": "Así es el modelo con el que se está fijando el salario mínimo en países del bloque Ocde",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/asi-se-esta-fijando-el-salario-minimo-en-los-paises-del-bloque-de-la-ocde-4536438",
-      "fecha": "2026-11-30T05:01:07+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a53e39c78d60ce1b",
-      "titulo": "Los fundamentales macroeconómicos que ha heredado el nuevo gobierno español",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/los-fundamentales-macroeconomicos-que-hereda-el-nuevo-gobierno-espanol-4536318",
-      "fecha": "2026-11-30T05:01:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0476f947e7129cc7",
-      "titulo": "Las cámaras de comercio, las aliadas para fortalecer los negocios y que perduren",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/especiales/acompanamiento-de-las-camaras-de-comercio/las-camaras-de-comercio-las-aliadas-para-fortalecer-los-negocios-y-que-perduren-4533258",
-      "fecha": "2026-11-30T05:01:04+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3ad1ea1a252cb8ed",
-      "titulo": "Jhomer Ríos consolida desde Medellín un estudio enfocados en sonido inmersivo y pop",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/jhomer-rios-consolida-desde-medellin-un-estudio-enfocados-en-sonido-inmersivo-y-pop-4535683",
-      "fecha": "2026-11-30T05:01:04+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "91d69113a33825a1",
-      "titulo": "Los tenderos proponen un régimen tributario especial que simplifique sus obligaciones",
-      "categoria": "Deportes",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/tenderos-proponen-un-regimen-tributario-especial-que-simplifique-sus-obligaciones-fiscales-4535939",
-      "fecha": "2026-11-30T05:01:01+00:00",
       "imagen": ""
     }
   ],
@@ -626,7 +626,7 @@
       "nombre": "La FM Economía",
       "url": "https://www.lafm.com.co/rss/economia.xml",
       "estado": "correcto",
-      "titulares": 19
+      "titulares": 18
     },
     {
       "nombre": "La FM Internacional",
@@ -651,7 +651,7 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 21
+      "titulares": 23
     },
     {
       "nombre": "El Diario — Pereira",
