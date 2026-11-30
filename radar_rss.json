@@ -1,13 +1,76 @@
 {
-  "ultima_actualizacion": "2026-11-30T07:47:17.411752+00:00",
+  "ultima_actualizacion": "2026-11-30T09:38:29.221288+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
-      "titulo": "El conservador PP gana las elecciones en España: Feijóo asegura que van a gobernar \"sin miedos y sin excusas\"",
+      "titulo": "Así fue nuestra cobertura en vivo: el conservador PP gana las elecciones en España y Feijóo dice que gobernará \"sin miedos y sin excusas\"",
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-30T07:47:17.411752+00:00",
+      "fecha": "2026-11-30T09:38:29.221288+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cc38e54b302df0b4",
+      "titulo": "Ceuta y Melilla vivieron la crisis migratoria en primera línea y han votado al revés que el resto de España",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/ceuta-melilla-vivieron-crisis-migratoria-primera-linea-han-votado-al-reves-que-resto-espana",
+      "fecha": "2026-11-30T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "681722b9a6ff521e",
+      "titulo": "Ejército destruyó 16 cilindros bomba y una rampa de lanzamiento en zona rural de Florencia, Caquetá: serían usados contra la población",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/ejercito-destruyo-16-cilindros-bomba-y-una-rampa-de-lanzamiento-en-zona-rural-de-florencia-caqueta-serian-usados-contra-la-poblacion-3605452",
+      "fecha": "2026-11-30T09:14:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ba499819a1384321",
+      "titulo": "Derecha global celebra \"contundente victoria de la derecha española\"",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/derecha-global-celebra-contundente-victoria-de-la-derecha-española/a-80094699?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-30T09:11:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4e6573ceb2088e5a",
+      "titulo": "El Cyber Monday abre una última ventana de ofertas en tecnología: estos son los mejores chollos que hemos encontrado hoy, 30 de noviembre",
+      "categoria": "Tecnología",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/cyber-monday-abre-ultima-ventana-ofertas-tecnologia-estos-mejores-chollos-que-hemos-encontrado-hoy-30-noviembre",
+      "fecha": "2026-11-30T09:08:20+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e28053bc6af14055",
+      "titulo": "En 1974 había apenas 418 ballenas en el océano Austral. Ahora hemos logrado superar las 4.000",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/1974-habia-apenas-418-ballenas-oceano-austral-ahora-hemos-logrado-superar-4-000",
+      "fecha": "2026-11-30T08:39:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ea5112987bb42c5a",
+      "titulo": "Alberto Feijóo celebra el triunfo de la derecha en España y promete gobernar para todos",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/feijoo-promesa-gobierno-espana-418689",
+      "fecha": "2026-11-30T07:58:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "519891b67747da0a",
+      "titulo": "Mientras medio mundo diseña máquinas para depurar el agua, Cataluña lleva diez años criando una que tiene cuatro centímetros y dos conchas",
+      "categoria": "Internacional",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/cataluna-acaba-soltar-52-almejas-rio-diez-anos-laboratorio-sus-particulares-detectives-contaminacion",
+      "fecha": "2026-11-30T07:55:00+00:00",
       "imagen": ""
     },
     {
@@ -476,69 +539,6 @@
       "fuente": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/opinion/escampavia-276/",
       "fecha": "2026-11-30T05:00:35+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "74ed3a7c9cd1e3a1",
-      "titulo": "RECONOCIMIENTO",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/reconocimiento-18/",
-      "fecha": "2026-11-30T05:00:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0e26cce03c005527",
-      "titulo": "El adiós a un símbolo de Pereira",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/editorial/el-adios-a-un-simbolo-de-pereira/",
-      "fecha": "2026-11-30T05:00:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fbc25a2bb716cf1b",
-      "titulo": "Soldados resultaron quemados por una descarga eléctrica",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/judicial/soldados-resultaron-quemados-por-una-descarga-electrica/",
-      "fecha": "2026-11-30T05:00:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d00d998e802c70d9",
-      "titulo": "EL ESPANTO DE EGOYÁ.",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/el-espanto-de-egoya-2/",
-      "fecha": "2026-11-30T05:00:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "54fe5aea0a6e5441",
-      "titulo": "¡DOS PAÍSES, DOS POLÍTICAS Y DOS DESTINOS BIEN DISTINTOS!",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/dos-paises-dos-politicas-y-dos-destinos-bien-distintos/",
-      "fecha": "2026-11-30T05:00:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a3fd4b1aaab8b7b4",
-      "titulo": "¿Cómo saber si su mascota tiene sobrepeso?",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/temas/mascotas/como-saber-si-su-mascota-tiene-sobrepeso/",
-      "fecha": "2026-11-30T05:00:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e52618bd06febe5f",
-      "titulo": "Primer aniversario luctuoso",
-      "categoria": "Colombia",
-      "fuente": "La Patria — Caldas",
-      "url": "https://www.lapatria.com/galerias/primer-aniversario-luctuoso-0",
-      "fecha": "2026-11-30T05:00:00+00:00",
       "imagen": ""
     }
   ],
