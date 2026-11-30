@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-11-29T23:55:36.471442+00:00",
+  "ultima_actualizacion": "2026-11-30T01:29:18.076161+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
@@ -7,7 +7,25 @@
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T23:55:36.471442+00:00",
+      "fecha": "2026-11-30T01:29:18.076161+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e0b8eebe80c1a9a4",
+      "titulo": "3 claves de la victoria de la derecha en las elecciones en España (y qué puede cambiar si Vox entra en el gobierno)",
+      "categoria": "Colombia",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-30T01:22:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "60b45bb745744f2b",
+      "titulo": "Los resultados del 29-N, en siete momentos: Del “hemos derribado el muro” de Feijóo tras ganar las elecciones al “no vamos a dejarles pasar ni una” de Sánchez",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/los-resultados-del-29-n-en-siete-momentos-del-hemos-derribado-el-muro-de-feijoo-tras-ganar-las-elecciones-al-no-vamos-a-dejarles-pasar-ni-una-de-sanchez.html",
+      "fecha": "2026-11-30T01:13:23+00:00",
       "imagen": ""
     },
     {
@@ -16,21 +34,147 @@
       "categoria": "Colombia",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-      "fecha": "2026-11-29T23:48:28+00:00",
+      "fecha": "2026-11-30T01:11:20+00:00",
       "imagen": ""
     },
     {
-      "id": "50bf277d7ddc81c8",
-      "titulo": "Las derechas de América Latina exhiben su euforia ante la victoria del PP y de Vox",
+      "id": "7e976ca22507905b",
+      "titulo": "Quién es Santiago Abascal y cómo convirtió a Vox de partido marginal en una fuerza decisiva para que la derecha gobierne en España",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cmpdw2vx67d6o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-30T01:00:12+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fb30451ef93aa058",
+      "titulo": "El PP y Vox logran una holgada mayoría absoluta en el Senado",
       "categoria": "Colombia",
       "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/las-derechas-de-america-latina-exhiben-su-euforia-ante-la-victoria-del-pp-y-de-vox.html",
-      "fecha": "2026-11-29T23:42:34+00:00",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-pp-y-vox-mantienen-el-control-del-senado.html",
+      "fecha": "2026-11-30T00:53:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a67307d3544fa754",
+      "titulo": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+      "fecha": "2026-11-30T00:53:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2a800c87286cf476",
+      "titulo": "El resultado de las elecciones del 29-N en todas las comunidades autónomas",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-resultado-de-las-elecciones-del-29-n-en-todas-las-comunidades-autonomas.html",
+      "fecha": "2026-11-30T00:45:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "298dd0871b0b5912",
+      "titulo": "El bocachico, especie emblemática de los ríos colombianos, enfrenta una amenaza climática que la ciencia comienza a documentar",
+      "categoria": "Colombia",
+      "fuente": "Chocó 7 días",
+      "url": "https://choco7dias.com/el-bocachico-especie-emblematica-de-los-rios-colombianos-enfrenta-una-amenaza-climatica-que-la-ciencia-comienza-a-documentar/",
+      "fecha": "2026-11-30T00:26:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "239e64bfb43537ed",
+      "titulo": "VIDEO: Así te contamos las elecciones en España en BBC Mundo",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-30T00:25:56+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "69823c79a1ff48ee",
+      "titulo": "Nuevos detalles sobre la doble vida de Jailer Muñetón, señalado secuestrador y abatido en la toma de rehenes en el Éxito de Cartagena: $18 millones",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/nuevos-detalles-sobre-la-doble-vida-de-jailer-muneton-senalado-secuestrador-y-abatido-en-la-toma-de-rehenes-en-el-exito-de-cartagena-18-millones-3605404",
+      "fecha": "2026-11-30T00:22:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fb9f5fe57c6932d7",
+      "titulo": "El análisis del director de EL PAÍS: “Lo que le viene a Feijóo es bastante difícil, gobernar con Vox”",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/el-analisis-del-director-de-el-pais-lo-que-le-viene-a-feijoo-es-bastante-dificil-gobernar-con-vox.html",
+      "fecha": "2026-11-30T00:20:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "12392442102c1585",
+      "titulo": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
+      "categoria": "Colombia",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-30T00:13:52+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d84edf53deb166a6",
+      "titulo": "Elecciones en España: el conservador PP y la extrema derecha de Vox superan la mayoría absoluta",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-11-30T00:11:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f6ce7f97bf22035f",
+      "titulo": "¿Acertaron las encuestas? El promedio casi clavó el resultado",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/2026-12-01/acertaron-las-encuestas-el-promedio-casi-clavo-el-resultado.html",
+      "fecha": "2026-11-30T00:10:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ebc7fe65659e80ff",
+      "titulo": "El PP consolida su hegemonía en Andalucía, donde Adelante irrumpe en el Congreso con cuatro diputados",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-consolida-su-hegemonia-en-andalucia-donde-adelante-irrumpe-en-el-congreso-con-cuatro-diputados.html",
+      "fecha": "2026-11-30T00:09:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a2b84cde83207ff3",
+      "titulo": "Revés en su propio fortín: votantes del Oriente hundieron el Área Metropolitana impulsada por Uribe y Rendón",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/reves-en-su-propio-fortin-votantes-del-oriente-hundieron-el-area-metropolitana-impulsada-por-uribe-y-rendon-3605402",
+      "fecha": "2026-11-29T23:51:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ecee3d40c8406cae",
+      "titulo": "ERC se dispara hasta los 11 diputados y Rufián pide una colaboración “más fuerte” con otras izquierdas",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/rufian-se-dispara-hasta-los-11-diputados-y-pide-una-colaboracion-mas-fuerte-de-erc-con-otras-izquierdas.html",
+      "fecha": "2026-11-29T23:43:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7902734d1c80f402",
+      "titulo": "Perfil | Núñez Feijóo, la carrera de un líder con una misión: acabar con Sánchez",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/nunez-feijoo-la-carrera-de-un-lider-con-una-mision-acabar-con-sanchez.html",
+      "fecha": "2026-11-29T23:31:14+00:00",
       "imagen": ""
     },
     {
       "id": "7af0181fa73af79d",
-      "titulo": "Perfil | Pedro Sánchez, el penúltimo baile del jugador eterno",
+      "titulo": "Perfil | Pedro Sánchez, ¿el último baile del jugador eterno?",
       "categoria": "Colombia",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
@@ -62,15 +206,6 @@
       "fuente": "La FM Deportes",
       "url": "https://www.lafm.com.co/deportes/camilo-duran-record-goles-interes-leeds-premier-league-418685",
       "fecha": "2026-11-29T23:16:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9c7f250f8e9ba477",
-      "titulo": "El BNG triplica representación y Vox vuelve a estrellarse en Galicia",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-bng-triplica-representacion-y-vox-vuelve-a-estrellarse-en-galicia.html",
-      "fecha": "2026-11-29T23:10:41+00:00",
       "imagen": ""
     },
     {
@@ -120,7 +255,7 @@
     },
     {
       "id": "1f309855a3f553b5",
-      "titulo": "La paradoja de Alberto Núñez Feijóo, el político moderado que necesita a la ultraderecha de Vox para ser presidente del gobierno español",
+      "titulo": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
       "categoria": "Colombia",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
@@ -134,15 +269,6 @@
       "fuente": "El País Colombia",
       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-izquierda-capitalizara-la-bandera-soberanista-en-el-congreso.html",
       "fecha": "2026-11-29T22:49:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ebc7fe65659e80ff",
-      "titulo": "El PP consolida su hegemonía en Andalucía, donde Adelante irrumpe en el Congreso con cuatro diputados",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-consolida-su-hegemonia-en-andalucia-donde-adelante-irrumpe-en-el-congreso-con-cuatro-diputados.html",
-      "fecha": "2026-11-29T22:48:54+00:00",
       "imagen": ""
     },
     {
@@ -218,39 +344,12 @@
       "imagen": ""
     },
     {
-      "id": "d84edf53deb166a6",
-      "titulo": "Elecciones en España: con más del 99% escrutado, el conservador PP y la extrema derecha de Vox superan la mayoría absoluta",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-29T22:22:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "72d06bdea9b4e096",
-      "titulo": "PP, el desquite sabe aún mejor que la victoria",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/opinion/2026-11-29/el-desquite-sabe-aun-mejor-que-la-victoria.html",
-      "fecha": "2026-11-29T22:16:46+00:00",
-      "imagen": ""
-    },
-    {
       "id": "492d43b8881d6b66",
       "titulo": "Pereira despidió a su emblemático edificio Invico tras el terremoto: crónica de una implosión controlada",
       "categoria": "Colombia",
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/pereira-despidio-a-su-emblematico-edificio-invico-tras-el-terremoto-cronica-de-una-implosion-controlada-3605382",
       "fecha": "2026-11-29T22:14:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a67307d3544fa754",
-      "titulo": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
-      "fecha": "2026-11-29T22:07:58+00:00",
       "imagen": ""
     },
     {
@@ -434,111 +533,12 @@
       "imagen": ""
     },
     {
-      "id": "cf462badd6685b08",
-      "titulo": "Escrutinio en tiempo real | ¿Cuáles son los escaños más disputados? Consulta qué queda por asignar en cada provincia",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/escrutinio-en-tiempo-real-cuales-son-los-escanos-mas-disputados-consulta-que-queda-por-asignar-en-cada-provincia.html",
-      "fecha": "2026-11-29T20:04:14+00:00",
-      "imagen": ""
-    },
-    {
       "id": "f44fab64ada18529",
       "titulo": "Elecciones generales de España 2026: este sería el ganador tras el cierre de las urnas, según último sondeo",
       "categoria": "Internacional",
       "fuente": "La FM Internacional",
       "url": "https://www.lafm.com.co/internacional/elecciones-generales-espana-2026-ganador-cierre-urnas-418679",
       "fecha": "2026-11-29T20:01:36+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3c04b41fb881a135",
-      "titulo": "España y Francia avanzan en la ingeniería de un gasoducto submarino de 380 kilómetros para transportar hidrógeno",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/energia/espana-francia-avanzan-ingenieria-gasoducto-submarino-380-kilometros-para-transportar-hidrogeno",
-      "fecha": "2026-11-29T20:00:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9d7d464f64a7832d",
-      "titulo": "Colombia busca producir combustible para aviones a partir de caña de azúcar",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/colombia-busca-producir-combustible-para-aviones-a-partir-de-cana-de-azucar/",
-      "fecha": "2026-11-29T20:00:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "89f6102af6118e9f",
-      "titulo": "Open source AI para ciencia: avances clave",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/secciones/tecnologia/open-source-ai-ciencia-avances/",
-      "fecha": "2026-11-29T20:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b7a62de9a6c29168",
-      "titulo": "Los activos brasileños suben luego del nombramiento del ministro de Hacienda",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/los-activos-brasilenos-suben-luego-del-nombramiento-del-ministro-de-hacienda-4536367",
-      "fecha": "2026-11-29T19:55:42+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d569bc2840a78b1f",
-      "titulo": "Black Days 2026: Makro adelanta las compras de Navidad con descuentos en despensa, tecnología y juguetes",
-      "categoria": "Tecnología",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/black-days-2026-makro-adelanta-las-compras-de-navidad-con-descuentos-en-despensa-tecnologia-y-juguetes-507349",
-      "fecha": "2026-11-29T19:52:30+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fe3be6985b06c2ec",
-      "titulo": "El Ministro del Trabajo chileno anunció paquete de medidas para reactivar el empleo",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/el-ministro-del-trabajo-chileno-anuncio-paquete-de-medidas-para-reactivar-el-empleo-4536399",
-      "fecha": "2026-11-29T19:48:45+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4738083bc6b6c2e6",
-      "titulo": "Plra lleva propuesta de 10 ejes a las negociaciones opositoras para las elecciones de 2028",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/plra-lleva-propuesta-de-10-ejes-a-las-negociaciones-opositoras-para-las-elecciones-de-2028-4536382",
-      "fecha": "2026-11-29T19:39:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b3c07a180390a966",
-      "titulo": "PAPEL SALMON NOVIEMBRE 28 - 2026",
-      "categoria": "Colombia",
-      "fuente": "La Patria — Caldas",
-      "url": "https://www.lapatria.com/publicacion/papel-salmon-noviembre-28-2026-0",
-      "fecha": "2026-11-29T19:32:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "87d427afbb4319ac",
-      "titulo": "México requiere proyectos concretos y presupuesto para adaptarse al cambio climático",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/mexico-requiere-proyectos-concretos-y-presupuesto-para-adaptarse-al-cambio-climatico-4536383",
-      "fecha": "2026-11-29T19:31:36+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "32137813c6867804",
-      "titulo": "En 1913, Argentina tuvo una idea de negocio: repartir semillas de gusanos de seda. Hoy sabemos por qué la industria nunca despegó",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/1913-argentina-tuvo-idea-negocio-repartir-semillas-gusanos-seda-hoy-sabemos-que-industria-nunca-despego",
-      "fecha": "2026-11-29T19:30:22+00:00",
       "imagen": ""
     }
   ],
@@ -590,13 +590,13 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 24
+      "titulares": 26
     },
     {
       "nombre": "DW Español",
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "estado": "correcto",
-      "titulares": 18
+      "titulares": 14
     },
     {
       "nombre": "Xataka",
@@ -651,7 +651,7 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 23
+      "titulares": 19
     },
     {
       "nombre": "El Diario — Pereira",
