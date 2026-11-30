@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-11-30T02:45:35.830203+00:00",
+  "ultima_actualizacion": "2026-11-30T04:29:55.988642+00:00",
   "titulares_rss": [
     {
       "id": "253eed0ed5bac2ce",
@@ -7,7 +7,52 @@
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-11-30T02:45:35.830203+00:00",
+      "fecha": "2026-11-30T04:29:55.988642+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0aab3c8c2f4b1054",
+      "titulo": "EE.UU. dice que atacó un barco iraní que colocaba minas navales en el estrecho de Ormuz",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/ee-uu-dice-que-atacó-un-barco-iraní-que-colocaba-minas-navales-en-el-estrecho-de-ormuz/a-80093917?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-11-30T04:11:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8b7d30006638179f",
+      "titulo": "Trump, sobre la derrota electoral de Pedro Sánchez: “Ha hecho un trabajo terrible, merece perder. Es una gran noticia”",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
+      "fecha": "2026-11-30T04:08:28+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d93a52184e9f315a",
+      "titulo": "El doloroso relato de la mamá de Kevin Acosta, el niño que murió sin sus medicamentos: 'Sentí que todo mi mundo se derrumbaba'",
+      "categoria": "Internacional",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-doloroso-relato-de-la-mama-de-kevin-acosta-el-nino-que-murio-sin-sus-medicamentos-senti-que-todo-mi-mundo-se-derrumbaba-3605443",
+      "fecha": "2026-11-30T03:52:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b4c9b5fb1cdf5bd7",
+      "titulo": "Derechización récord: las claves de las elecciones en siete gráficos",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/derechizacion-record-las-claves-de-las-elecciones-en-siete-graficos.html",
+      "fecha": "2026-11-30T03:22:15+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3012f138db05f8a2",
+      "titulo": "Habitantes del oriente antioqueño le dijeron no al área metropolitana del Valle de San Nicolás",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/habitantes-antioquia-dijeron-no-area-valle-san-nicolas-418688",
+      "fecha": "2026-11-30T03:21:39+00:00",
       "imagen": ""
     },
     {
@@ -182,15 +227,6 @@
       "imagen": ""
     },
     {
-      "id": "f6ce7f97bf22035f",
-      "titulo": "¿Acertaron las encuestas? El promedio casi clavó el resultado",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/2026-12-01/acertaron-las-encuestas-el-promedio-casi-clavo-el-resultado.html",
-      "fecha": "2026-11-30T00:10:27+00:00",
-      "imagen": ""
-    },
-    {
       "id": "ebc7fe65659e80ff",
       "titulo": "El PP consolida su hegemonía en Andalucía, donde Adelante irrumpe en el Congreso con cuatro diputados",
       "categoria": "Colombia",
@@ -362,15 +398,6 @@
       "imagen": ""
     },
     {
-      "id": "ee943a09cf618cf6",
-      "titulo": "España gira a la derecha: el PP gana las elecciones y logra mayoría absoluta junto a la ultraderecha de Vox, poniendo fin a ocho años de Gobierno socialista",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/internacionales/espana-gira-a-la-derecha-el-pp-gana-las-elecciones-y-logra-mayoria-absoluta-junto-a-la-ultraderecha-de-vox-poniendo-fin-a-ocho-anos-de-gobierno-socialista/",
-      "fecha": "2026-11-29T22:32:31+00:00",
-      "imagen": ""
-    },
-    {
       "id": "56e2d66054965c98",
       "titulo": "El PP gana elecciones en España y Alberto Núñez Feijóo sería el nuevo presidente",
       "categoria": "Colombia",
@@ -443,15 +470,6 @@
       "imagen": ""
     },
     {
-      "id": "8b7d30006638179f",
-      "titulo": "Trump, sobre la derrota electoral de Pedro Sánchez: “Ha hecho un trabajo terrible, merece perder. Es una gran noticia”",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
-      "fecha": "2026-11-29T21:51:35+00:00",
-      "imagen": ""
-    },
-    {
       "id": "06970c93e29a0664",
       "titulo": "Alberto Núñez Feijóo ganó las elecciones en España: PP derrota al PSOE de Pedro Sánchez",
       "categoria": "Internacional",
@@ -506,15 +524,6 @@
       "imagen": ""
     },
     {
-      "id": "f57b7fedc80c2d9a",
-      "titulo": "Noruega invertirá más de 100 millones de dólares en Colombia",
-      "categoria": "Economía",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/noruega-invertira-mas-de-100-millones-de-dolares-en-colombia/",
-      "fecha": "2026-11-29T21:00:39+00:00",
-      "imagen": ""
-    },
-    {
       "id": "e3edcc812e09ac20",
       "titulo": "¿Quién es Alberto Núñez Feijóo, líder del PP que ganó las elecciones en España? Trayectoria y familia",
       "categoria": "Internacional",
@@ -530,15 +539,6 @@
       "fuente": "La Silla Vacía",
       "url": "https://www.lasillavacia.com/opinion/guaviare-carreteras-inclusion-y-deforestacion/",
       "fecha": "2026-11-29T20:41:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e453441b5b4e9e7f",
-      "titulo": "La capital de Albania vive segundo día de protestas y choques con la policía",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/la-capital-de-albania-vive-segundo-día-de-protestas-y-choques-con-la-policía/a-80093293?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-11-29T20:33:00+00:00",
       "imagen": ""
     }
   ],
@@ -656,8 +656,9 @@
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "correcto",
-      "titulares": 35
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "El feed no contiene entradas."
     },
     {
       "nombre": "Chocó 7 días",
