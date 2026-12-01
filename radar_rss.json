@@ -1,6 +1,510 @@
 {
-  "ultima_actualizacion": "2026-12-01T02:50:39.850446+00:00",
+  "ultima_actualizacion": "2026-12-01T05:13:36.884736+00:00",
   "titulares_rss": [
+    {
+      "id": "3b1b129b5216767c",
+      "titulo": "El gobierno canadiense afirma que sufri un ciberataque con ayuda de la IA",
+      "categoria": "Colombia",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/el-gobierno-canadiense-afirma-que-sufri-un-ciberataque-con-ayuda-de-la-ia/a-80102724?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-01T05:11:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "dc0b4b113eb4635e",
+      "titulo": "Comerciantes esperan conseguir su aguinaldo con las ventas decembrinas",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/actualidad/comerciantes-esperan-conseguir-su-aguinaldo-con-las-ventas-decembrinas/",
+      "fecha": "2026-12-01T05:10:13+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8ca5dbc2cbddfe3d",
+      "titulo": "Estados Unidos destaca avances en su plan para Gaza y sitúa el desarme de Hamás como próximo paso",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/estados-unidos-destaca-avances-en-su-plan-para-gaza-y-sitúa-el-desarme-de-hamás-como-próximo-paso/a-80102714?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-01T05:06:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "46a7377cc2cb01d7",
+      "titulo": "Bitcoin cayó 23% en noviembre y perdió US$350.000 millones valor de mercado",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/bitcoin-cayo-23-en-noviembre-y-perdio-us-350-000-millones-valor-de-mercado-4537550",
+      "fecha": "2026-12-01T05:04:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f5bb528680807ce3",
+      "titulo": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-01T05:02:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b349be913597af54",
+      "titulo": "Lo que les espera a más de 790.000 colombianos en España tras victoria del Partido Popular",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/lo-que-les-espera-a-mas-de-790-000-colombianos-en-espana-tras-victoria-del-pp-4537538",
+      "fecha": "2026-12-01T05:02:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1b270e0666373411",
+      "titulo": "“Queremos recaudar $600 millones con Misión Inalde para llegar a 3.000 niños en Chocó”",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-carlo-alfonso-silva-triana-capellan-de-inalde-business-school-sobre-mision-inalde-4537421",
+      "fecha": "2026-12-01T05:01:56+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5e3842e70fc0f37d",
+      "titulo": "¿Y ahora quién cuida las vías que vuelven al Estado?",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/oscar-alfredo-hernandez-morales-4537546/y-ahora-quien-cuida-las-vias-que-vuelven-al-estado-4537544",
+      "fecha": "2026-12-01T05:01:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "00d7b53749924a66",
+      "titulo": "La libertad de elegir también se financia",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/carmen-sanchez-laulhe-4318007/la-libertad-de-elegir-tambien-se-financia-4537539",
+      "fecha": "2026-12-01T05:01:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2763a6280c755c2a",
+      "titulo": "De cada 10 ahorradores, siete tienen $1 millón o menos ahorrado en cuentas bancarias",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/de-cada-10-ahorradores-siete-tienen-1-millon-o-menos-ahorrado-en-sus-cuentas-bancarias-4537580",
+      "fecha": "2026-12-01T05:01:46+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6517b2bc3fa4246a",
+      "titulo": "Arturo Calle invierte $2.045 millones para fortalecer su presencia en el Caribe",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/arturo-calle-invierte-2-045-millones-para-fortalecer-su-presencia-en-el-caribe-4537219",
+      "fecha": "2026-12-01T05:01:45+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cc99529f0f4b213e",
+      "titulo": "Se le acabó la leche a Lafaurie",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/juan-pablo-pineda-4518245/se-le-acabo-la-leche-a-lafaurie-4537552",
+      "fecha": "2026-12-01T05:01:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "38a92db37d6f3d60",
+      "titulo": "Ser los mejores para el mundo",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/sofia-spaggiari-pineda-4453355/ser-los-mejores-para-el-mundo-4537455",
+      "fecha": "2026-12-01T05:01:43+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1a176ea0f2ab71c4",
+      "titulo": "\"Esperamos que nuestra acción cotice en Nueva York a finales del primer trimestre\"",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-juan-ricardo-ortega-presidente-del-grupo-energia-bogota-geb-4536842",
+      "fecha": "2026-12-01T05:01:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5714f8a5ea98f706",
+      "titulo": "Medidas urgentes antes del fin del año",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/opinion/editorial/medidas-urgentes-antes-del-fin-del-ano-4537573",
+      "fecha": "2026-12-01T05:01:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "967a415e8c93484a",
+      "titulo": "Una Federación que transforma",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/german-bahamon-3587238/una-federacion-que-transforma-4537438",
+      "fecha": "2026-12-01T05:01:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e80691ffdfae3374",
+      "titulo": "El curso de gobierno corporativo más caro de la historia",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/alfredo-enrione-4157519/el-curso-de-gobierno-corporativo-mas-caro-de-la-historia-4537559",
+      "fecha": "2026-12-01T05:01:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d9099eabb0e222fb",
+      "titulo": "En defensa de Milagro Week",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/simon-gaviria-munoz-401830/en-defensa-de-milagro-week-4537430",
+      "fecha": "2026-12-01T05:01:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0f7124e18b6bbc4b",
+      "titulo": "Los cambios que los ponentes en la Ley de Rescate Fiscal están barajando por el momento",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/los-cambios-que-barajan-por-ahora-los-ponentes-en-la-ley-de-rescate-fiscal-4537514",
+      "fecha": "2026-12-01T05:01:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "06d26eb35f9a3246",
+      "titulo": "Gobierno no descarta los racionamientos por la caída en los niveles de los embalses",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/gobierno-no-descarta-los-racionamientos-por-la-caida-en-los-niveles-de-los-embalses-4537370",
+      "fecha": "2026-12-01T05:01:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b0fbc2f58272f900",
+      "titulo": "Encuentro empresarial para fortalecer el emprendimiento femenino en Colombia",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/encuentro-empresarial-para-fortalecer-el-emprendimiento-femenino-en-colombia-4537224",
+      "fecha": "2026-12-01T05:01:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "aae1e9ab8e139159",
+      "titulo": "¿Cómo formar el criterio para dirigir la IA?",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/hernan-david-perez-3094442/como-formar-el-criterio-para-dirigir-la-ia-4537534",
+      "fecha": "2026-12-01T05:01:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "432872ff345e7d07",
+      "titulo": "“Tenemos previsto terminar la Autopista del Río Grande entre julio y agosto de 2028”",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/entrevista-con-jose-manuel-onate-pastrana-gerente-general-de-la-concesion-autopista-del-rio-grande-4537385",
+      "fecha": "2026-12-01T05:01:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "693023b3900df38d",
+      "titulo": "Política e impuestos",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/carlos-ronderos-533356/politica-e-impuestos-4537463",
+      "fecha": "2026-12-01T05:01:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0cf99103f2bc552a",
+      "titulo": "Los libros que recomienda The Economist para entender un mundo en transformación",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/los-libros-que-recomienda-the-economist-para-entender-un-mundo-en-transformacion-4537228",
+      "fecha": "2026-12-01T05:01:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "734d2a4ebe057cb9",
+      "titulo": "El peso es la segunda moneda más revaluada en el año pese a caída registrada en noviembre",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/el-peso-es-la-segunda-mas-revaluada-pese-a-caida-en-noviembre-4537462",
+      "fecha": "2026-12-01T05:01:13+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "965d83e2668a1dad",
+      "titulo": "Hay que hacer la tarea laboral",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/alejandro-vera-sandoval-3066627/hay-que-hacer-la-tarea-laboral-4537448",
+      "fecha": "2026-12-01T05:01:13+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "226e6e0d2d6a27df",
+      "titulo": "Las compras con tarjetas de crédito durante diciembre tendrán tasa de usura de 29,27%",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/las-compras-con-tarjetas-de-credito-tendran-tasa-de-usura-de-29-27-durante-diciembre-4536849",
+      "fecha": "2026-12-01T05:01:12+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4b436ef08271d766",
+      "titulo": "Musk podría unir sus dos imperios más valiosos",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/caja-fuerte/musk-podria-unir-sus-dos-imperios-mas-valiosos-4536766",
+      "fecha": "2026-12-01T05:01:12+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8125801d341ae44c",
+      "titulo": "Política exterior 2026-2030",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/luis-fernando-vargas-alzate-536071/politica-exterior-2026-2030-4537444",
+      "fecha": "2026-12-01T05:01:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8649bb859910106c",
+      "titulo": "Irresponsabilidad",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/maximiliano-rodriguez-fernandez-3175730/irresponsabilidad-4537564",
+      "fecha": "2026-12-01T05:01:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "db28343597e5abed",
+      "titulo": "Colsubsidio y Magneto fortalecen selección y conexión entre empresas y talento",
+      "categoria": "Deportes",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/colsubsidio-y-magneto-fortalecen-seleccion-y-conexion-entre-empresas-y-talento-4537229",
+      "fecha": "2026-12-01T05:01:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "356c1aab81b7c5a8",
+      "titulo": "\"Sin Ley de Rescate Económico es imposible tener los recursos para la reconstrucción\"",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/sin-la-ley-de-rescate-es-imposible-tener-los-recursos-necesarios-para-la-reconstruccion-4534430",
+      "fecha": "2026-12-01T05:01:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "262d3294aa89d5e4",
+      "titulo": "En Octubre, el número de personas ocupadas disminuyó 325.000 ante el mismo mes de 2025",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/en-octubre-hubo-325-000-ocupados-menos-frente-al-mismo-mes-de-2025-4537475",
+      "fecha": "2026-12-01T05:01:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "24292eb72c86e454",
+      "titulo": "¿Qué pasará con su recibo de servicios públicos ahora que EPM llega a Bogotá?",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/que-pasara-con-su-recibo-de-servicios-publicos-ahora-que-epm-llega-a-bogota-4537418",
+      "fecha": "2026-12-01T05:01:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f190860b095f0dfb",
+      "titulo": "Cuando creemos que todo nos pertenece",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/cuando-creemos-que-todo-nos-pertenece/",
+      "fecha": "2026-12-01T05:00:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "92b63d16a094c721",
+      "titulo": "PRESOS POR LA PAZ",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/presos-por-la-paz/",
+      "fecha": "2026-12-01T05:00:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "39ae83b2f7999a22",
+      "titulo": "Lo encontraron muerto en la entrada de su finca",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/judicial/lo-encontraron-muerto-en-la-entrada-de-su-finca/",
+      "fecha": "2026-12-01T05:00:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e689f37295fc07f7",
+      "titulo": "Misión diplomática y cultural de Risaralda en la FIL Guadalajara",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/mision-diplomatica-y-cultural-de-risaralda-en-la-fil-guadalajara/",
+      "fecha": "2026-12-01T05:00:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3c5a9a025c26b43a",
+      "titulo": "La grave amenaza del VIH",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/editorial/la-grave-amenaza-del-vih/",
+      "fecha": "2026-12-01T05:00:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9d5127a305b6af7b",
+      "titulo": "Lo hallaron muerto a orillas del río Otún",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/judicial/lo-hallaron-muerto-a-orillas-del-rio-otun/",
+      "fecha": "2026-12-01T05:00:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a2f79505d0c6e288",
+      "titulo": "La realidad según Roy",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/la-realidad-segun-roy/",
+      "fecha": "2026-12-01T05:00:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "600ccab951e15a77",
+      "titulo": "Lo engañaron y terminó en las filas del Clan del Golfo",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/judicial/lo-enganaron-y-termino-en-las-filas-del-clan-del-golfo/",
+      "fecha": "2026-12-01T05:00:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "521cae8e0663e90c",
+      "titulo": "A la cárcel por transportar explosivos en un camión",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/judicial/a-la-carcel-por-transportar-explosivos-en-un-camion/",
+      "fecha": "2026-12-01T05:00:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fddd3cfdf5c0162c",
+      "titulo": "No fue un acuerdo de paz",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/no-fue-un-acuerdo-de-paz/",
+      "fecha": "2026-12-01T05:00:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "031be5a9ebd567a8",
+      "titulo": "Pagará por matar a prestamista de 60 puñaladas",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/judicial/pagara-por-matar-a-prestamista-de-60-punaladas/",
+      "fecha": "2026-12-01T05:00:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "76c986b291b7d152",
+      "titulo": "Pereiranos, por hacer, no por no hacer",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/pereiranos-por-hacer-no-por-no-hacer/",
+      "fecha": "2026-12-01T05:00:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cbd79b301b4e1bd7",
+      "titulo": "Portada 1 de diciembre del 2026",
+      "categoria": "Colombia",
+      "fuente": "La Patria — Caldas",
+      "url": "https://www.lapatria.com/publicacion/portada-1-de-diciembre-del-2026",
+      "fecha": "2026-12-01T04:50:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f328356ba61bcab9",
+      "titulo": "Eisenkot declara rotas negociaciones para formar gobierno con Netanyahu en Israel",
+      "categoria": "Colombia",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/eisenkot-declara-rotas-negociaciones-para-formar-gobierno-con-netanyahu-en-israel/a-80102698?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-01T04:31:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "af515e2dc4efccd1",
+      "titulo": "Último video que María Virginia Jiménez, influencer y empresaria venezolana, publicó horas antes de ser asesinada en Medellín: 'Has llegado al final'",
+      "categoria": "Tendencias",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/ultimo-video-que-maria-virginia-jimenez-influencer-y-empresaria-venezolana-publico-horas-antes-de-ser-asesinada-en-medellin-has-llegado-al-final-3605779",
+      "fecha": "2026-12-01T04:15:47+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "51f303b489780d55",
+      "titulo": "Revelan imágenes inéditas del secuestro en el Éxito de Cartagena: ministro de Defensa, Jorge Mora, contó qué ocurrió dentro del establecimiento",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/revelan-videos-ineditos-del-secuestro-en-el-exito-de-cartagena-mayor-general-r-jorge-mora-conto-que-ocurrio-dentro-del-establecimiento-3605769",
+      "fecha": "2026-12-01T03:22:59+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "be8e0aaadc2ea998",
+      "titulo": "Fuga de gas habría causado la tragedia en Nariño: van 3 muertos, 3 desaparecidos y quince heridos",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/fuga-gas-explosion-emergencia-narino-418809",
+      "fecha": "2026-12-01T03:18:57+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "892dbcfbf56a762d",
+      "titulo": "Gasolina y ACPM no subirán de precio en diciembre, ¿cuánto costarán en Medellín?",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/gasolina-acpm-precios-diciembre-2026-medellin-colombia-LF44279543",
+      "fecha": "2026-12-01T03:11:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "49182ab72267dd31",
+      "titulo": "Gobierno mantiene congelados los precios de la gasolina corriente y el ACPM: estos son los precios por ciudad",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/gobierno-mantiene-congelados-los-precios-de-la-gasolina-corriente-y-el-acpm-estos-son-los-precios-por-ciudad-507455",
+      "fecha": "2026-12-01T02:51:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f855cda7fc831184",
+      "titulo": "Reportan incendio forestal en zona boscosa de Subachoque, Cundinamarca, cerca del páramo de Guerrero: cuerpos de bomberos atienden la emergencia",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-incendio-forestal-en-zona-boscosa-de-subachoque-cundinamarca-cerca-del-paramo-de-guerrero-cuerpos-de-bomberos-atienden-la-emergencia-3605733",
+      "fecha": "2026-12-01T02:50:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bab90b6b66b13ce2",
+      "titulo": "Emmanuel Macron pide a Donald Trump \"abstenerse de interferir\" en las elecciones de Francia",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/emmanuel-macron-pide-a-donald-trump-abstenerse-de-interferir-en-las-elecciones-de-francia/a-80102639?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-01T02:46:00+00:00",
+      "imagen": ""
+    },
     {
       "id": "393a795dd521e52d",
       "titulo": "Auto Interlocutorio No. 1319",
@@ -8,6 +512,15 @@
       "fuente": "Chocó 7 días",
       "url": "https://choco7dias.com/auto-interlocutorio-no-1319/",
       "fecha": "2026-12-01T02:45:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3a62557b00fedb53",
+      "titulo": "Invima lanzó alerta sanitaria por estos productos para tratar la artritis; ¿por qué son peligrosos?",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/invima-lanzo-alerta-sanitaria-productos-para-tratar-artritis-son-peligrosas-JF44276825",
+      "fecha": "2026-12-01T02:41:14+00:00",
       "imagen": ""
     },
     {
@@ -26,519 +539,6 @@
       "fuente": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/colombia/incendio-zona-frailejonesen-subachoque-cundinamarca-KF44278277",
       "fecha": "2026-12-01T02:35:35+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "afc920ba01f0a4e3",
-      "titulo": "Metro de Medellín cumple 31 años: así será su expansión con 13 nuevos trenes, el Metro de la 80 y el cable a San Antonio de Prado",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/metro-de-medellin-cumple-31-anos-asi-sera-su-expansion-con-13-nuevos-trenes-el-metro-de-la-80-y-el-cable-a-san-antonio-de-prado-3605710",
-      "fecha": "2026-12-01T02:28:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1ea86a7fbfea56d9",
-      "titulo": "Cárcel inaugurada en Riohacha no estuvo parada cuatro años ni es como el Cecot",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/carcel-inaugurada-en-riohacha-no-estuvo-parada-cuatro-anos-ni-es-como-el-cecot/",
-      "fecha": "2026-12-01T02:24:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7defaa072c73d4d8",
-      "titulo": "Nuevo caso de títulos bajo la lupa: este congresista se presenta como abogado, pero no se ha graduado",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/javier-eduardo-lopez-otro-congresista-cuestionado-por-sus-titulos-LF44278131",
-      "fecha": "2026-12-01T02:24:07+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "282e3bd9cc530b7e",
-      "titulo": "La vocación profesional: del azar al ADN Estudiantil",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/la-vocacion-profesional-del-azar-al-adn-estudiantil/",
-      "fecha": "2026-12-01T02:20:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d920f313672c1e7c",
-      "titulo": "Con más inversión social, foco en reconstrucción y sin aumentar la burocracia, el Concejo de Cali aprobó un presupuesto de $ 8,12 billones para 2027",
-      "categoria": "Cali",
-      "fuente": "El Tiempo Cali",
-      "url": "https://www.eltiempo.com/colombia/cali/el-presupuesto-mas-alto-en-la-historia-de-cali-llega-a-plenaria-con-nuevas-reglas-fiscales-y-35-852-millones-para-la-emergencia-por-el-terremoto-3605609",
-      "fecha": "2026-12-01T02:08:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a32117760cb50876",
-      "titulo": "Corte archivó desacato de Jaramillo, pero halló otros incumplimientos",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/enganoso/corte-archivo-desacato-de-jaramillo-pero-hallo-otros-incumplimientos/",
-      "fecha": "2026-12-01T02:07:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6046ac64e4fc9829",
-      "titulo": "Margarita Moreno: la colombiana que conquistó las Siete Cumbres y llevó sus límites hasta la Antártida",
-      "categoria": "Colombia",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/margarita-moreno-la-colombiana-que-conquisto-las-siete-cumbres-418804",
-      "fecha": "2026-12-01T01:53:45+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d805479c6c0381bd",
-      "titulo": "Petro ligó saludos nazis al triunfo de la derecha, pero video es de antes del 29N",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/enganoso/petro-ligo-saludos-nazis-al-triunfo-de-la-derecha-pero-video-es-de-antes-del-29n/",
-      "fecha": "2026-12-01T01:53:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ab2d87741e2c9da1",
-      "titulo": "Otra vez, Abelardo no ordenó servicio militar obligatorio para estratos 1, 2 y 3",
-      "categoria": "Deportes",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/otra-vez-abelardo-no-ordeno-servicio-militar-obligatorio-para-estratos-1-2-y-3/",
-      "fecha": "2026-12-01T01:52:42+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a40ec674a89f2c49",
-      "titulo": "La reforma tributaria eliminaría el IVA de 19% a los servicios veterinarios",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/la-reforma-tributaria-eliminaria-el-iva-de-19-a-los-servicios-veterinarios-4537591",
-      "fecha": "2026-12-01T01:50:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c1de66be9b11a941",
-      "titulo": "Aerolíneas han movilizado 49,1 millones de pasajeros, con JetSmart y Wingo al frente",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/aerolineas-han-movilizado-49-1-millones-de-pasajeros-con-jetsmart-y-wingo-al-frente-4537588",
-      "fecha": "2026-12-01T01:49:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec1e02240b3c3723",
-      "titulo": "\"He estado en terapia durante la mayor parte de mi vida adulta\": Pedro Pascal habla sobre el duelo por la muerte de su madre",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/c6jd70gm8xg8o?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-01T01:49:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "11242ed479cc6cab",
-      "titulo": "Jorge Emilio Rey reveló que en Subachoque se presenta un incendio en la vereda Guamal",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/jorge-emilio-rey-revelo-que-en-subachoque-se-presenta-un-incendio-en-la-vereda-guamal-4537590",
-      "fecha": "2026-12-01T01:48:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8e35bcabebda6e5c",
-      "titulo": "Edicto 2do. aviso Rosa del Carmen Mena Pino",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/edicto-2do-aviso-rosa-del-carmen-mena-pino/",
-      "fecha": "2026-12-01T01:45:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5fceead401af1bc1",
-      "titulo": "Sofía Petro no dijo que esquema de protección es “derecho vitalicio”",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/sofia-petro-no-dijo-que-esquema-de-proteccion-es-derecho-vitalicio/",
-      "fecha": "2026-12-01T01:38:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d2101b45a56e91f1",
-      "titulo": "Videos que reveló Coronell de Deicy Jiménez no fueron hechos con IA",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/videos-que-revelo-coronell-de-deicy-jimenez-no-fueron-hechos-con-ia/",
-      "fecha": "2026-12-01T01:38:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0e1de9ed7363e524",
-      "titulo": "¿Por qué perfil votarán los caleños para reemplazar a Eder?",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/politica/graffiti/alcaldia-de-cali-2027-perfil-sin-favorito-ni-molde-fijo/",
-      "fecha": "2026-12-01T01:30:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "de06618f971340da",
-      "titulo": "Inversión extranjera no ha caído 42% con Abelardo ni la BBC lo publicó",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/inversion-extranjera-no-ha-caido-42-con-abelardo-ni-la-bbc-lo-publico/",
-      "fecha": "2026-12-01T01:30:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a5c723582e40f84a",
-      "titulo": "Evacuaciones y alerta de emergencia ante la llegada de tormenta en el sur de California",
-      "categoria": "Cali",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/evacuaciones-y-alerta-de-emergencia-ante-la-llegada-de-tormenta-en-el-sur-de-california/a-80102578?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-01T01:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "711375a015c13d0c",
-      "titulo": "Esta “granja de bots” es de una empresa vietnamita, no de una red en el Valle",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/esta-granja-de-bots-es-de-una-empresa-vietnamita-no-de-una-red-en-el-valle/",
-      "fecha": "2026-12-01T01:29:57+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1810c20271b73fb8",
-      "titulo": "Anthropic detecta fallos en su sistema criptográfico, pero no existe una amenaza inmediata",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/anthropic-detecta-fallos-en-su-sistema-criptografico-pero-no-existe-una-amenaza-inmediata-4537586",
-      "fecha": "2026-12-01T01:27:52+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2847c69b4b9a851c",
-      "titulo": "Aún hay por corregir en fraude financiero",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/aun-hay-por-corregir-en-fraude-financiero-507444",
-      "fecha": "2026-12-01T01:23:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "311ef102604b5a34",
-      "titulo": "Cuidar con Amor: la felicidad es posible en el Alzheimer",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/secciones/tendencias/rosa-maria-agudelo-lanza-su-libro-cuidar-con-amor/",
-      "fecha": "2026-12-01T01:20:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1ce9abb375ead299",
-      "titulo": "Hárold Tejada fue sancionado por un caso de hace siete años: ¿Qué hay detrás de su supuesto dopaje en Colombia?",
-      "categoria": "Colombia",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/harold-tejada-sancion-posible-dopaje-que-hay-detras-ciclismo-418802",
-      "fecha": "2026-12-01T01:19:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a0baebaf8a849f3e",
-      "titulo": "Apple alega que OpenAI robó 481 secretos comerciales en campaña de captación",
-      "categoria": "Tecnología",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/apple-alega-que-openai-robo-481-secretos-comerciales-en-campana-de-captacion-4537581",
-      "fecha": "2026-12-01T01:18:04+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "35263acb48c6dbca",
-      "titulo": "«La palizada»: el pensamiento de Miguel A. Caicedo y su férrea apariencia de ficción",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/la-palizada-el-pensamiento-de-miguel-a-caicedo-y-su-ferrea-apariencia-de-ficcion/",
-      "fecha": "2026-12-01T01:15:47+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "12441312caa64648",
-      "titulo": "¿En qué va la extradición del exmagistrado Leonidas Bustos, condenado por Cartel de la Toga? Minjusticia responde",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/exmagistrado-leonidas-bustos-condenado-cartel-toga-minjusticia-avanza-extradicion-LE44261820",
-      "fecha": "2026-12-01T01:13:53+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3439c8b89338cbc6",
-      "titulo": "CVC inauguró la Gran Vitrina Verde de Colombia",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/gran-vitrina-verde-de-colombia-llego-a-cali-con-400-negocios/",
-      "fecha": "2026-12-01T01:12:53+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "659524b4b872f4f2",
-      "titulo": "¿Quién era María Virginia Jiménez, reconocida influencer y empresaria venezolana asesinada a disparos en Medellín? Vínculos con spa y negocios",
-      "categoria": "Tendencias",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/quien-es-maria-jimenez-reconocida-influencer-y-empresaria-venezolana-asesinada-a-disparos-en-medellin-vinculos-con-spa-y-negocios-que-tenia-3605736",
-      "fecha": "2026-12-01T01:10:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1a35dc4ab049b7d6",
-      "titulo": "Este video no es reciente, muestra rescate de expersonera del Cesar en 2025",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/enganoso/este-video-no-es-reciente-muestra-rescate-de-expersonera-del-cesar-en-2025/",
-      "fecha": "2026-12-01T01:10:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d9ec3d13fd3fe8b4",
-      "titulo": "Tragedia en el Pacífico nariñense: al menos cinco muertos y 15 heridos tras explosión de embarcación con cilindros de gas",
-      "categoria": "Cali",
-      "fuente": "El Tiempo Cali",
-      "url": "https://www.eltiempo.com/colombia/cali/tragedia-en-el-pacifico-narinense-al-menos-cinco-muertos-y-15-heridos-tras-explosion-de-embarcacion-con-cilindros-de-gas-3605623",
-      "fecha": "2026-12-01T01:10:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "aad73094fd214553",
-      "titulo": "Se vino el racionamiento",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/se-vino-el-racionamiento/",
-      "fecha": "2026-12-01T01:01:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f855cda7fc831184",
-      "titulo": "Reportan incendio forestal en zona boscosa de Subachoque, Cundinamarca, cerca del páramo de Guerrero: cuerpos de bomberos atienden la emergencia",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-incendio-forestal-en-zona-boscosa-de-subachoque-cundinamarca-cerca-del-paramo-de-guerrero-cuerpos-de-bomberos-atienden-la-emergencia-3605733",
-      "fecha": "2026-12-01T00:58:44+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1fd33b289eea0626",
-      "titulo": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-01T00:54:11+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e8eb47343fb5d01b",
-      "titulo": "Cali registra 1.008 homicidios a un mes de finalizar el año",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/homicidios-en-cali-superan-los-1000-y-cuestionan-recorte/",
-      "fecha": "2026-12-01T00:52:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cad8e463dbc0a25c",
-      "titulo": "Gold Reserve solicita a tribunal estadounidense reabrir subasta de Citgo a nuevas ofertas",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/gold-reserve-solicita-a-tribunal-estadounidense-reabrir-subasta-de-citgo-a-nuevas-ofertas-4537555",
-      "fecha": "2026-12-01T00:50:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "16ba4e3eb1fd4fc2",
-      "titulo": "Embalses en Colombia no se llenan y crece el riesgo de apagón en 2027: departamentos de Colombia con mayor riesgo de racionamiento",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/embalses-en-colombia-hay-riesgo-de-apagon-para-2027-418800",
-      "fecha": "2026-12-01T00:46:52+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c9b2e8ece7b64667",
-      "titulo": "Andrea Petro no denunció retiro de escoltas en Francia ni El Tiempo lo publicó",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/detector-de-mentiras/falso/andrea-petro-no-denuncio-retiro-de-escoltas-en-francia-ni-el-tiempo-lo-publico/",
-      "fecha": "2026-12-01T00:45:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "93249263a3e330a3",
-      "titulo": "De Borondo en Cali: advierten a emprendedores sobre cobros indebidos por participar en las jornadas",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/de-borondo-en-cali-es-gratis-alertan-por-cobros-indebidos/",
-      "fecha": "2026-12-01T00:41:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3c3ecb361babcdf7",
-      "titulo": "Cartagena invertirá $60.000 millones para recibir más cruceros: esta es la meta para los próximos cinco años",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/cartagena-invertira-60-000-millones-para-recibir-mas-cruceros-esta-es-la-meta-para-los-proximos-cinco-anos-507443",
-      "fecha": "2026-12-01T00:39:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2141f0e6cf745078",
-      "titulo": "La “Colección de la Infamia”: el archivo público que expone los rostros y crímenes de los victimarios en Colombia",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/m-19-y-otros-grupos-armados-integraran-la-coleccion-de-la-infamia-NF44273349",
-      "fecha": "2026-12-01T00:32:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "17eab1379403e7d3",
-      "titulo": "Fenómeno de El Niño en el Valle del Cauca: lluvias disminuyen un 65 % y alerta se extiende hasta marzo de 2027",
-      "categoria": "Valle del Cauca",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/regionales/valle-del-cauca/fenomeno-de-el-nino-en-el-valle-del-cauca-65-por-ciento-menos-lluvias/",
-      "fecha": "2026-12-01T00:32:11+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "88c802b0f7065ad3",
-      "titulo": "Cinturón de Fuego del Pacífico y falla de San Andrés: ¿pueden los recientes terremotos anticipar un sismo mayor?",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/colombia/cinturon-de-fuego-del-pacifico-4-sismos-y-la-falla-de-san-andres/",
-      "fecha": "2026-12-01T00:18:59+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b24115db518e7ee6",
-      "titulo": "El norcoreano Kim Jong-un viaja de Pyongyang a Pekín para reunirse con el presidente chino Xi Jinping",
-      "categoria": "Colombia",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/el-norcoreano-kim-jong-un-viaja-de-pyongyang-a-pekín-para-reunirse-con-el-presidente-chino-xi-jinping/a-80102561?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-01T00:15:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5befe52d92162985",
-      "titulo": "Isagen completó la compra de Puerta de Oro, el parque solar más grande en operación",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/isagen-completo-la-compra-de-puerta-de-oro-el-parque-solar-mas-grande-en-operacion-4537473",
-      "fecha": "2026-12-01T00:13:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fe271b61ef92933a",
-      "titulo": "SOAT en Colombia tendrá cambios desde el 1 de diciembre: ¿subirán las tarifas para motos, taxis y buses?",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/colombia/cambios-en-el-soat-desde-el-1-de-diciembre-modificaciones/",
-      "fecha": "2026-12-01T00:07:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "75035f6e835b542d",
-      "titulo": "Independiente Medellín vence 1-0 a Once Caldas",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/deportes/independiente-medellin-vence-1-0-a-once-caldas/",
-      "fecha": "2026-12-01T00:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9c2899beb035944a",
-      "titulo": "¿Cuánto costará ingresar al renovado estadio Metropolitano de Barranquilla en 2027? Esta es la lista de precios",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/lista-precios-estadio-metropolitano-barranquilla-junior-2027-418796",
-      "fecha": "2026-11-30T23:58:36+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "95d613c430bd3c10",
-      "titulo": "Anthropic ha desvelado su hallazgo: Claude ha descubierto un ataque teórico contra los fundamentos de dos estándares poscuánticos",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/anthropic-ha-desvelado-su-hallazgo-claude-ha-descubierto-ataque-teorico-fundamentos-dos-estandares-poscuanticos",
-      "fecha": "2026-11-30T23:56:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "557b8743ece9c1b4",
-      "titulo": "“Senadora, no más tarimazos con bandidos, póngase a estudiar”: presidente del Concejo de Medellín a Isabel Zuleta",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/senadora-no-mas-tarimazos-con-bandidos-pongase-a-estudiar-presidente-del-concejo-de-medellin-a-isabel-zuleta-418793",
-      "fecha": "2026-11-30T23:54:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2fb3694d20e41cf7",
-      "titulo": "Decathlon llegará a 25 tiendas en Colombia tras abrir cinco puntos durante 2026",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/decathlon-llegara-a-25-tiendas-en-colombia-tras-abrir-cinco-puntos-durante-2026-4537476",
-      "fecha": "2026-11-30T23:50:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c166e4f981f52e03",
-      "titulo": "‘Expresamos nuestra solidaridad con las familias’: tragedia en Bocas de Satinga, Nariño, deja 15 heridos y seis desaparecidos",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/expresamos-nuestra-solidaridad-con-las-familias-tragedia-en-bocas-de-satinga-narino-deja-15-heridos-y-seis-desaparecidos-3605716",
-      "fecha": "2026-11-30T23:45:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6fa33af0e0fa0acb",
-      "titulo": "Tras crecientes amenazas a funcionarios del Inpec en Barranquilla, presidente De La Espriella condena atentado contra dragoneante y pide resultados",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/tras-crecientes-amenazas-a-funcionarios-del-inpec-en-barranquilla-presidente-de-la-espriella-condena-atentado-contra-dragoneante-y-pide-resultados-3605720",
-      "fecha": "2026-11-30T23:40:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "827cf8cc6ca3c0cc",
-      "titulo": "Flota de buses eléctricos costaría $1,30 billones más a Bogotá con Ley de Rescate",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/flota-de-buses-electricos-costaria-1-30-billones-mas-a-bogota-con-ley-de-rescate-4537427",
-      "fecha": "2026-11-30T23:29:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3c25f0cd69eeab4e",
-      "titulo": "Ministerio de Hacienda anunció que no habrá impuesto de renta para personas que ganen 3,5 millones de pesos",
-      "categoria": "Colombia",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/renta-impuesto-trabajadores-hacienda-418792",
-      "fecha": "2026-11-30T23:24:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d7601918f07eba5b",
-      "titulo": "¿Otra congresista del petrismo que infló su hoja de vida? U. Nacional confirmó que Isabel Zuleta no se graduó de historiadora",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/isabel-zuleta-no-se-graduo-historiadora-universidad-nacional-confirmo-EE44265625",
-      "fecha": "2026-11-30T23:23:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "77baa0bdd5aa449e",
-      "titulo": "Altercado entre Guardacostas y operadores turísticos en Cartagena: Dimar abrió proceso sancionatorio y alcalde advierte que seguirán los controles",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/altercado-entre-guardacostas-y-operadores-turisticos-en-cartagena-dimar-abrio-proceso-sancionatorio-y-alcalde-advierte-que-seguiran-los-controles-3605717",
-      "fecha": "2026-11-30T23:20:00+00:00",
       "imagen": ""
     }
   ],
