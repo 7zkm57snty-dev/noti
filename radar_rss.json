@@ -1,6 +1,420 @@
 {
-  "ultima_actualizacion": "2026-12-06T17:52:02.492546+00:00",
+  "ultima_actualizacion": "2026-12-07T00:12:22.177522+00:00",
   "titulares_rss": [
+    {
+      "id": "4282e16a4e6b6794",
+      "titulo": "Inusual “entrevista humanitaria” con capo pone de nuevo lupa sobre gestiones de la senadora Isabel Zuleta",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/entrevista-humanitaria-reune-marcela-reyes-alias-pichi-carcel-tramite-gestion-oficina-senadora-isabel-zuleta-HG44533242",
+      "fecha": "2026-12-06T23:53:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "aa49a1c6f1f65191",
+      "titulo": "El caza F-16 derribado en Irán fue tomado como objetivo por error por otro avión de EE.UU.",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/caza-f-16-de-estados-unidos-en-iran-habria-sido-derribado-por-fuego-amigo-419435",
+      "fecha": "2026-12-06T23:26:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8788580884333126",
+      "titulo": "Video | Reportan nuevas explosiones y hostigamientos en Arenal, sur de Bolívar: comunidad denuncia crisis de seguridad y al menos cuatro detonaciones",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/video-reportan-nuevas-explosiones-y-hostigamientos-en-arenal-sur-de-bolivar-comunidad-denuncia-crisis-de-seguridad-y-al-menos-cuatro-explosiones-3607460",
+      "fecha": "2026-12-06T23:26:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c132647edd06a7c3",
+      "titulo": "Delcy Rodríguez critica uso \"partidista\" de acto religioso por Corina Machado",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/delcy-rodriguez-critica-maria-corina-machado-por-acto-religioso-419431",
+      "fecha": "2026-12-06T22:46:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5f774c2c9d0a01d3",
+      "titulo": "El Betis se impone 6-5 en el campo del Atlético en un partido loco",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/atletico-de-madrid-vs-real-betis-once-goles-en-metropolitano-419430",
+      "fecha": "2026-12-06T22:38:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6d2fe27b170fd8d8",
+      "titulo": "Eisenkot anuncia que formará un \"gobierno de emergencia\" en minoría",
+      "categoria": "Colombia",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/eisenkot-anuncia-que-formará-un-gobierno-de-emergencia-en-minoría/a-80154177?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-06T22:07:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "77f732629f0a1018",
+      "titulo": "El bitcoin se estabiliza tras las garantías recibidas sobre las amenazas al cifrado de IA",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-bitcoin-se-estabiliza-tras-las-garantias-recibidas-sobre-las-amenazas-al-cifrado-mediante-ia-4541959",
+      "fecha": "2026-12-06T22:03:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1b5077d4155c635b",
+      "titulo": "Capturaron a alias Jhon Efer, cabecilla de las disidencias de ‘Iván Mordisco’ y quien peleaba territorio en el Cauca con el ELN",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/capturan-alias-jhon-efer-cabecilla-disidencias-ivan-mordisco-peleaba-territorio-cauca-eln-MG44532295",
+      "fecha": "2026-12-06T21:39:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "41643fa17013bf40",
+      "titulo": "Alcalde de Cartagena prohíbe hinchas de Envigado para la final del ascenso",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/alcalde-cartagena-prohibe-hinchas-envigado-final-ascenso-419429",
+      "fecha": "2026-12-06T21:17:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7d2bd8abcf830a4c",
+      "titulo": "Un aumento del salario mínimo del 10% exigiría a las empresas subir precios un 7,1% para mantener su rentabilidad",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/empleo/un-aumento-del-salario-minimo-del-10-exigiria-a-las-empresas-subir-precios-un-7-1-para-mantener-su-rentabilidad-507839",
+      "fecha": "2026-12-06T21:12:58+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "70adccbba546fa71",
+      "titulo": "Contraloría alerta por $520.000 millones en riesgo en obras de los Puntos de Abastecimiento Solidario",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/contraloria-alerta-por-520-000-millones-en-riesgo-en-obras-de-los-puntos-de-abastecimiento-solidario-507840",
+      "fecha": "2026-12-06T21:11:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "816abfb36961892b",
+      "titulo": "Uribe amenaza con votar contra la reforma tributaria si siguen culpando al Centro Democrático por el aumento del diésel",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/uribe-amenaza-votar-reforma-tributaria-polemica-diesel-GG44532062",
+      "fecha": "2026-12-06T21:02:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9f5f8f6701b3d9ee",
+      "titulo": "Francia, Italia y España podrían reformar la UE, afirma Marine Le Pen",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/francia-italia-y-españa-podrían-reformar-la-ue-afirma-marine-le-pen/a-80154107?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-06T20:52:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b7613b9fc03f77b7",
+      "titulo": "Yannai Kadamani negó vínculos de su madre con los ‘sexocontratos’ y anunció acciones legales contra el director del Dapre",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/yannai-kadamani-niega-nexos-madre-petro-sexocontratos-anuncia-acciones-legales-carlos-rios-NG44531396",
+      "fecha": "2026-12-06T20:47:23+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "99a464804cf77829",
+      "titulo": "Lea estas columnas de opinión del 6 de diciembre",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/lea-estas-columnas-de-opinion-del-6-de-diciembre/",
+      "fecha": "2026-12-06T20:36:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bbff33bc804ccde9",
+      "titulo": "Habló ‘Lilo Chafardet’: las explicaciones sobre su viaje a Venezuela con Petro y las polémicas por sus publicaciones",
+      "categoria": "Internacional",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/hablo-lilo-chafardet-las-explicaciones-sobre-su-viaje-a-venezuela-con-petro-y-las-polemicas-por-sus-publicaciones-NG44531936",
+      "fecha": "2026-12-06T20:30:46+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9ad3899b93d33dea",
+      "titulo": "Colombia da un paso hacia la exportación de carne bovina a Estados Unidos tras 14 años de espera",
+      "categoria": "Internacional",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/colombia-da-un-paso-hacia-la-exportacion-de-carne-bovina-a-estados-unidos-tras-14-anos-de-espera-507837",
+      "fecha": "2026-12-06T20:19:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "172a9ed64e4bcac4",
+      "titulo": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
+      "categoria": "Colombia",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6n90qg8yj2qo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-06T20:15:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4d6b345d369190f2",
+      "titulo": "Imaginábamos a los robots humanoides trabajando en fábricas. Su mercado está creciendo en tiendas y parques temáticos",
+      "categoria": "Economía",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/imaginabamos-a-robots-humanoides-trabajando-fabricas-su-mercado-esta-creciendo-tiendas-parques-tematicos",
+      "fecha": "2026-12-06T20:00:23+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1ba232528fca1af8",
+      "titulo": "¿Cómo se jugará la fase de clasificación para la Eurocopa 2028?",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/sorteo-clasificatorio-eurocopa-2028-419427",
+      "fecha": "2026-12-06T19:57:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c08c24d5c12db3e4",
+      "titulo": "Últimos días en Ikea (rebajada a 19,99 euros) la solución 2 en 1 con la que ganas espacio en la mesa de trabajo a la par que elevas la pantalla del PC",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/ultimos-dias-ikea-rebajada-a-19-99-euros-solucion-2-1-que-ganas-espacio-mesa-trabajo-a-par-que-elevas-pantalla-pc",
+      "fecha": "2026-12-06T19:46:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "24ccc9c13fe5a5a1",
+      "titulo": "Acusan a directivos del Manchester City de inducir a error investigación sobre sus finanzas",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/acusan-a-directivos-del-manchester-city-de-inducir-a-error-investigacion-sobre-sus-finanzas-4541989",
+      "fecha": "2026-12-06T19:45:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "af8b989e549e29a0",
+      "titulo": "Luz Stella Murgas destacó participación de la Andi en la XIII Cumbre Empresarial",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/luz-stella-murgas-destaco-participacion-de-la-andi-en-la-xiii-cumbre-empresarial-4541975",
+      "fecha": "2026-12-06T19:44:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "96acdaded7ab9c29",
+      "titulo": "La FIL de Guadalajara alcanza el millón de visitantes en la edición del 40º aniversario",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/mexico/2026-12-06/la-fil-de-guadalajara-alcanza-el-millon-de-visitantes-en-la-edicion-del-40-aniversario.html",
+      "fecha": "2026-12-06T19:38:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5dd3a2bb9c0911b9",
+      "titulo": "Las siete medidas que propone Bill Gates para regular la inteligencia artificial",
+      "categoria": "Tecnología",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/las-siete-medidas-de-bill-gates-para-regular-la-ia-419426",
+      "fecha": "2026-12-06T19:32:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b9f3ad6a49d296db",
+      "titulo": "Tras ataques de “bodegas”, Uribe iría en contra de quitar subsidio del Acpm",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/tras-ataques-bodegas-uribe-iria-en-contra-de-quitar-subsidio-del-acpm/",
+      "fecha": "2026-12-06T19:30:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f7ecb763f450ca05",
+      "titulo": "Muse en el Reino Unido: agente IA personal disponible",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tecnologia/muse-en-reino-unido/",
+      "fecha": "2026-12-06T19:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f3146fa3f39ac4b6",
+      "titulo": "Un limoncello envenenado mató a mi hija; dos años después, sigo luchando por la justicia",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-06T19:25:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "831eb844266b862e",
+      "titulo": "Video mostró el momento exacto en el que un rayo impactó un árbol de Navidad en medio de una fuerte tormenta eléctrica en el Valle del Cauca",
+      "categoria": "Valle del Cauca",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/video-mostro-el-momento-exacto-en-el-que-un-rayo-impacto-un-arbol-de-navidad-en-medio-de-una-fuerte-tormenta-electrica-en-el-valle-del-cauca-3607425",
+      "fecha": "2026-12-06T19:12:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4fb910b7271d3ad7",
+      "titulo": "Barranquilla | Así es ‘Isaland’, el parque carnavalero inspirado en Isabella Daes que ya abrió sus puertas frente a la Ventana al Mundo",
+      "categoria": "Internacional",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-asi-es-isaland-el-parque-carnavalero-inspirado-en-isabella-daes-que-ya-abrio-sus-puertas-frente-a-la-ventana-al-mundo-3607433",
+      "fecha": "2026-12-06T19:10:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6f3188e10a6dddbb",
+      "titulo": "El Tribunal Supremo de Brasil allana el camino para reducir la condena de Jair Bolsonaro",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-tribunal-supremo-de-brasil-allana-el-camino-para-reducir-la-condena-de-jair-bolsonaro-4541955",
+      "fecha": "2026-12-06T19:03:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8d212d68a6d023c2",
+      "titulo": "Al menos 80 personas han muerto en ataques contra aldeas en Nigeria",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-06T19:02:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6bf303d0357a0f4d",
+      "titulo": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/ecologia-y-naturaleza/para-frenar-incendios-pueblo-80-vecinos-guadalajara-esta-probando-algo-inusual-manada-nueve-bisontes",
+      "fecha": "2026-12-06T19:00:23+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "70c8f6750b05fb64",
+      "titulo": "Inflación de noviembre: expertos anticipan un nuevo incremento del costo de vida antes del dato del Dane",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/inflacion-de-noviembre-expertos-anticipan-un-nuevo-incremento-del-costo-de-vida-antes-del-dato-del-dane-507750",
+      "fecha": "2026-12-06T18:31:47+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6129b327c8940332",
+      "titulo": "El Decreto 1851 convierte la consulta previa en una consulta tardía",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/red-de-expertos/el-decreto-1851-convierte-la-consulta-previa-en-una-consulta-tardia/",
+      "fecha": "2026-12-06T18:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7858dda4429f5eb1",
+      "titulo": "Venezolana Pdvsa reinicia unidad destilación refinería Amuay suspendida tras incendio",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/venezolana-pdvsa-reinicia-unidad-destilacion-refineria-amuay-suspendida-tras-incendio-4541944",
+      "fecha": "2026-12-06T18:29:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7fdd15f25538452c",
+      "titulo": "Colombia entra por primera vez al top 30 mundial de congresos y ya es el segundo mercado de Latinoamérica",
+      "categoria": "Deportes",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/colombia-entra-por-primera-vez-al-top-30-mundial-de-congresos-y-ya-es-el-segundo-mercado-de-latinoamerica-507733",
+      "fecha": "2026-12-06T18:27:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "459015deb7f36c77",
+      "titulo": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
+      "fecha": "2026-12-06T18:27:46+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "384c7e7ba2c16446",
+      "titulo": "Arsenal rescató un empate ante Tottenham y amplió su ventaja en la cima de la Premier League",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/arsenal-rescata-empate-ante-tottenham-tabla-de-posiciones-premier-league-419421",
+      "fecha": "2026-12-06T18:25:56+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7d76e425310a5b92",
+      "titulo": "Así se tasó el polémico lote del Metro de Bogotá: una simulación de 11.266 apartamentos y ventas por $1,82 billones",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/catastro-taso-el-lote-para-el-patio-taller-del-metro-simulando-11-266-apartamentos-con-ventas-por-1-82-billones-507751",
+      "fecha": "2026-12-06T18:24:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7a568a53c786469d",
+      "titulo": "Reforma tributaria: recaudo esperado bajaría de $76 a $55 billones tras los cambios del primer debate",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/reforma-tributaria-recaudo-esperado-bajaria-de-76-a-55-billones-tras-los-cambios-del-primer-debate-507778",
+      "fecha": "2026-12-06T18:18:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7b1a38296d18051a",
+      "titulo": "Ucrania consigue acuerdo de US$1.600 millones con el FMI mientras aumenta el gasto bélico",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/ucrania-consigue-un-acuerdo-de-us-1-600-millones-con-el-fmi-mientras-aumenta-el-gasto-belico-4541942",
+      "fecha": "2026-12-06T18:15:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2c6da6a68d9d1459",
+      "titulo": "“No sé cómo catalogar el diploma”: senador Carlos Meisel respondió tras confirmarse que no se graduó de una especialización",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/carlos-meisel-titulos-universidad-andes-congreso-KH44529425",
+      "fecha": "2026-12-06T18:09:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7b786000febde47b",
+      "titulo": "Feijóo se declara favorable a una coalición con la extrema derecha",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/feijóo-se-declara-favorable-a-una-coalición-con-la-extrema-derecha/a-80153838?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-06T18:05:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bc58b8d625906dda",
+      "titulo": "Contraloría advierte riesgo de pérdida de $520.000 millones por obras de abastecimiento de alimentos que no funcionan",
+      "categoria": "Economía",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/contraloria-advierte-riesgo-perdida-millonaria-de-obras-abastecimiento-alimentos-en-colombia-419419",
+      "fecha": "2026-12-06T18:00:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c3c690278e0f1e8b",
+      "titulo": "Dormir con luz deja el corazón en «modo de estrés» durante toda la noche: así cambia su estructura física con los años",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/medicina-y-salud/dormir-luz-deja-corazon-modo-estres-durante-toda-noche-asi-cambia-su-estructura-fisica-anos",
+      "fecha": "2026-12-06T18:00:29+00:00",
+      "imagen": ""
+    },
     {
       "id": "635c629c055267d1",
       "titulo": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
@@ -8,6 +422,24 @@
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.com/mundo/articles/c6x294ljjz57o?at_medium=RSS&at_campaign=rss",
       "fecha": "2026-12-06T17:46:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3ed49fac100acc1d",
+      "titulo": "Alerta por atentados contra hidroeléctricas: gremio pide intervención urgente del Gobierno",
+      "categoria": "Cali",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/alerta-por-atentados-contra-hidroelectricas-gremio-pide-intervencion-urgente-del-gobierno-507828",
+      "fecha": "2026-12-06T17:43:58+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c0bfa84142e8f6c6",
+      "titulo": "Israel mata al jefe militar de Hamás en Gaza: ¿se han respetado los acuerdos de Paz, firmados con Estados Unidos?",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/israel-mata-jefe-militar-hamas-riesgo-acuerdo-paz-gaza-419418",
+      "fecha": "2026-12-06T17:42:17+00:00",
       "imagen": ""
     },
     {
@@ -108,438 +540,6 @@
       "url": "https://www.xataka.com/magnet/se-suponia-que-vivienda-protegida-debia-democratizar-mercado-almeria-cara-que-hay-familias-renunciando",
       "fecha": "2026-12-06T17:00:25+00:00",
       "imagen": ""
-    },
-    {
-      "id": "72c894c658b7e171",
-      "titulo": "Gustavo Petro plantea un eventual regreso a la Presidencia en 2034, pese a la prohibición constitucional",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/actualidad/gustavo-petro-plantea-un-eventual-regreso-a-la-presidencia-en-2034-pese-a-la-prohibicion-constitucional/",
-      "fecha": "2026-12-06T16:58:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "778f4c56878514a6",
-      "titulo": "Consejo de Estado aclara en qué casos no aplica el retiro forzoso a los 70 años",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/consejo-de-estado-aclara-en-que-casos-no-aplica-el-retiro-forzoso-a-los-70-anos/",
-      "fecha": "2026-12-06T16:44:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f38c26af0e8bf9ee",
-      "titulo": "Triple homicidio en Palmira, Valle: hombres armados ingresaron a un bar y perpetraron el atentado; esto se sabe del crimen",
-      "categoria": "Valle del Cauca",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/triple-homicidio-en-palmira-valle-hombres-armados-ingresaron-a-un-bar-y-perpetraron-el-atentado-esto-se-sabe-del-crimen-3607416",
-      "fecha": "2026-12-06T16:40:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0a718c65329e6373",
-      "titulo": "Dos caras de la moneda: el crédito crece poco pero los bancos colombianos son más rentables",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/dos-caras-de-la-moneda-el-credito-crece-poco-pero-los-bancos-colombianos-son-mas-rentables-507784",
-      "fecha": "2026-12-06T16:36:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2b044a8ba7d7ba0a",
-      "titulo": "Uribe insiste en preocupaciones por la sobretasa a grandes empresas",
-      "categoria": "Economía",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/uribe-insiste-en-preocupaciones-por-la-sobretasa-a-grandes-empresas/",
-      "fecha": "2026-12-06T16:32:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "82f3389ab5d55704",
-      "titulo": "Los parques eólicos marinos son gigantescos, están en mitad del océano y mantenerlos es un infierno. La solución pasa por enviar robots",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/energia/parques-eolicos-marinos-gigantescos-estan-mitad-oceano-mantenerlos-infierno-solucion-pasa-enviar-robots",
-      "fecha": "2026-12-06T16:30:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "33a3f1ba2be4d7bc",
-      "titulo": "Exportaciones de Colombia crecieron 19,1 % en octubre, impulsadas por el petróleo, mientras el café pierde dinamismo",
-      "categoria": "Economía",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/exportaciones-de-colombia-crecieron-191-en-octubre-impulsadas-por-el-petroleo-mientras-el-cafe-pierde-dinamismo/",
-      "fecha": "2026-12-06T16:29:36+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5589a245979a2fcb",
-      "titulo": "James anunció partido que reunirá a las estrellas del FPC: hinchas podrán elegir a los jugadores",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/james-rodriguez-partido-estrellas-fpc-hinchas-elegir-jugadores-419408",
-      "fecha": "2026-12-06T16:12:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec8dade632ff8820",
-      "titulo": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-06T16:04:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "382659400d6e2db9",
-      "titulo": "Atención: Dos soldados murieron en una emboscada con explosivos del ELN en Casanare",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/atencion-dos-soldados-murieron-en-una-emboscada-con-explosivos-del-eln-en-casanare-IH44527609",
-      "fecha": "2026-12-06T16:02:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3b165c91505d01d0",
-      "titulo": "Soledad se suma a las restricciones de pólvora en el Atlántico: prohíben quema de muñecos de año viejo y anuncian controles especiales para menores",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/soledad-se-suma-a-las-restricciones-de-polvora-en-el-atlantico-prohiben-quema-de-munecos-de-ano-viejo-y-anuncian-controles-especiales-para-menores-3607405",
-      "fecha": "2026-12-06T16:01:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "14bba1540408771f",
-      "titulo": "En 1950, le pusieron cuatro termómetros a un perro y crearon el gran un mito sobre los huskies. Lamentablemente, su gran secreto contra el frío no es el pelo",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/mitad-frio-extremo-husky-desarrollo-poderosisima-bufanda-natural-bueno-que-ahora-se-ha-vuelto-problema",
-      "fecha": "2026-12-06T16:00:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d97c21c8961e6f90",
-      "titulo": "Temblor hoy en Colombia: Servicio Geológico Colombiano registra sismo de magnitud menor a 3,0 este domingo 6 de diciembre",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-servicio-geologico-colombiano-registra-sismo-de-magnitud-menor-a-3-0-este-domingo-6-de-diciembre-3607409",
-      "fecha": "2026-12-06T15:55:04+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec9261637109d645",
-      "titulo": "Alertan por proyecto del contralor Jorge Laverde que busca prorrogar 375 cargos por $90.000 millones al año",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/daniel-briceno-proyecto-contralor-jorge-laverde-375-cargos-LH44526269",
-      "fecha": "2026-12-06T15:55:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1560b89d1840ce22",
-      "titulo": "Artistas bogotanos se unen para salvar la Escuela Policarpa Salavarrieta en Andagoya, Chocó",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/artistas-bogotanos-se-unen-para-salvar-la-escuela-policarpa-salavarrieta-en-andagoya-choco/",
-      "fecha": "2026-12-06T15:45:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "713512c95fcdaa1b",
-      "titulo": "Ana Lucía Pineda no será investigada por manejo de donaciones tras el terremoto: Fiscalía archivó el caso",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/ana-lucia-pineda-no-sera-investigada-por-manejo-de-donaciones-tras-el-terremoto-fiscalia-archivo-el-caso-GH44525223",
-      "fecha": "2026-12-06T15:33:35+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9f28e3de2a2c0f5a",
-      "titulo": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
-      "fecha": "2026-12-06T15:30:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2d25148e1a23cdb2",
-      "titulo": "Papa León XIV lanza un urgente llamado por Gaza y Ucrania: pide proteger a la población civil",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/papa-leon-xiv-alza-su-voz-por-paz-en-gaza-y-ucrania-419387",
-      "fecha": "2026-12-06T15:25:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "641dc9cc5d754417",
-      "titulo": "Diana Camila Blanco Hinestroza, Profesional en Finanzas y Comercio Internacional",
-      "categoria": "Internacional",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/diana-camila-blanco-hinestroza-profesional-en-finanzas-y-comercio-internacional/",
-      "fecha": "2026-12-06T15:18:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0fc176e091353e82",
-      "titulo": "Colombia conocerá sus rivales para el Mundial Femenino de Brasil 2027 este 11 de diciembre",
-      "categoria": "Deportes",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/deportes/colombia-conocera-sus-rivales-para-el-mundial-femenino-de-brasil-2027-este-11-de-diciembre/",
-      "fecha": "2026-12-06T15:08:01+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "11d18747aa7af3d3",
-      "titulo": "El enigma más elaborado y misterioso de la historia de internet sigue sin resolverse: la oscura historia de Cicada 3301",
-      "categoria": "Tecnología",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/enigma-elaborado-misterioso-historia-internet-sigue-resolverse-oscura-historia-cicada-3301",
-      "fecha": "2026-12-06T15:00:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e1d66bdf35ef72d9",
-      "titulo": "Exclusivo | El pasado paramilitar de Fernando Garcés, el lobista de Petro en la sombra que mandaba en Presidencia",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/pasado-paramilitar-de-fernando-garces-el-lobista-de-petro-PH44523048",
-      "fecha": "2026-12-06T14:58:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6225ab553a28ab64",
-      "titulo": "Experto en inteligencia artificial advierte sobre los riesgos de su desarrollo sin control humano",
-      "categoria": "Tecnología",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/temas/tecnologia/experto-en-inteligencia-artificial-advierte-sobre-los-riesgos-de-su-desarrollo-sin-control-humano/",
-      "fecha": "2026-12-06T14:40:45+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "714bdaefca20463e",
-      "titulo": "Irán asegura que cinco barcos petroleros se incendiaron en Ormuz",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/irán-asegura-que-cinco-barcos-petroleros-se-incendiaron-en-ormuz/a-80153043?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-06T14:37:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d7539d12bd0681dd",
-      "titulo": "¿Qué busca María Corina Machado con su regreso a Venezuela? Los planes de la oposición contra el chavismo",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/maria-corina-machado-elecciones-venezuela-regreso-planes-de-la-oposicion-419400",
-      "fecha": "2026-12-06T14:35:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ebc744284f93355e",
-      "titulo": "Mintransporte se lava las manos por aumento del diésel y congresistas la cuestionan",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/mintransporte-se-lava-las-manos-por-aumento-del-diesel-y-congresistas-la-cuestionan/",
-      "fecha": "2026-12-06T14:34:11+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "01237d7281d009c5",
-      "titulo": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
-      "categoria": "Internacional",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
-      "fecha": "2026-12-06T14:30:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7e390569386a39cb",
-      "titulo": "Sexto ataque contra el Inpec en Barranquilla: sicarios dispararon cinco veces contra un dragoneante mientras iba en un carro en la Cordialidad",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/sexto-ataque-contra-el-inpec-en-barranquilla-sicarios-dispararon-cinco-veces-contra-un-dragoneante-mientras-iba-en-un-carro-en-la-cordialidad-3607399",
-      "fecha": "2026-12-06T14:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0e88241b1cd1a33e",
-      "titulo": "Google Gemini y Golden State: nueva alianza AI",
-      "categoria": "Tecnología",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/secciones/tecnologia/google-gemini-golden-state-alianza-ai/",
-      "fecha": "2026-12-06T14:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0cb0c58f69cb458b",
-      "titulo": "Núñez Feijóo quiere cerrar el acuerdo programático con Abascal para el 23 de diciembre",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/nunez-feijoo-quiere-cerrar-el-acuerdo-programatico-con-abascal-para-el-23-de-diciembre-4541884",
-      "fecha": "2026-12-06T14:24:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "75ffa4949ec3b5b6",
-      "titulo": "La eliminación del impuesto al patrimonio abre el debate sobre el recaudo fiscal en Colombia",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/la-eliminacion-del-impuesto-al-patrimonio-abre-el-debate-sobre-el-recaudo-fiscal-en-colombia/",
-      "fecha": "2026-12-06T14:23:53+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1edb58b601e6e34d",
-      "titulo": "Más de 400 soldados llegan a Barranquilla tras ataques armados y una escalada de homicidios",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/militarizacion-barranquilla-inseguridad-homicidios-BH44525037",
-      "fecha": "2026-12-06T14:17:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c7b86461ca504393",
-      "titulo": "Proponen exigir el título de bachiller para aspirar al Congreso de la República",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/proponen-exigir-el-titulo-de-bachiller-para-aspirar-al-congreso-de-la-republica/",
-      "fecha": "2026-12-06T14:16:39+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b26ebb3967681f8d",
-      "titulo": "Galicia quiere producir más energía eólica con un 86% menos de aerogeneradores",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/energia/galicia-quiere-producir-energia-eolica-86-aerogeneradores",
-      "fecha": "2026-12-06T14:00:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8ace993689903396",
-      "titulo": "Impuestos saludables en Colombia: su impacto en las tiendas de barrio y el debate sobre su posible eliminación",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/impuestos-saludables-en-colombia-su-impacto-en-las-tiendas-de-barrio-y-el-debate-sobre-su-posible-eliminacion/",
-      "fecha": "2026-12-06T14:00:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fd56f2cde7f36ed5",
-      "titulo": "OpenAI y Anthropic intensifican sus esfuerzos para prevenir ataques criptográficos",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/openai-y-anthropic-intensifican-sus-esfuerzos-para-prevenir-ataques-criptograficos-4541881",
-      "fecha": "2026-12-06T13:56:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e5dbaaa001059efe",
-      "titulo": "“Es la nueva Emilio Tapia”: De la Espriella pide cárcel para Juliana Guerrero tras polémica aparición en evento social",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/es-la-nueva-emilio-tapia-de-la-espriella-pide-carcel-para-juliana-guerrero-tras-polemica-aparicion-en-evento-social-CH44524789",
-      "fecha": "2026-12-06T13:48:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "483e1c884ffd7efd",
-      "titulo": "Mercedes alcanza acuerdo laboral, con lo que se descarta el cierre de plantas en Alemania",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/mercedes-alcanza-acuerdo-laboral-con-lo-que-se-descarta-el-cierre-de-plantas-en-alemania-4541878",
-      "fecha": "2026-12-06T13:38:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "801e3db76bae2f51",
-      "titulo": "Masacre en Rozo, Valle: tres personas fueron asesinadas tras un ataque armado en una discoteca",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/masacre-en-rozo-tres-personas-asesinadas-en-una-discoteca-419399",
-      "fecha": "2026-12-06T13:33:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "557dc248da6a1f6a",
-      "titulo": "Papa condena ataques contra población civil ucraniana y pide ayuda para víctimas en Gaza",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/papa-condena-ataques-contra-poblacion-civil-ucraniana-y-pide-ayuda-para-victimas-en-gaza-4541875",
-      "fecha": "2026-12-06T13:30:47+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4aa0c4805f4e1b43",
-      "titulo": "A Almería le prometieron un AVE en el año 2005. Ahora sabemos que no llegará antes de 2030",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/movilidad/a-almeria-le-prometieron-ave-ano-2005-ahora-sabemos-que-no-llegara-antes-2030",
-      "fecha": "2026-12-06T13:30:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8ed85dc160d3041d",
-      "titulo": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-      "fecha": "2026-12-06T13:02:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "021515aa15180d04",
-      "titulo": "Colombia crea una academia para llevar su investigación administrativa al mundo",
-      "categoria": "Internacional",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-ciencia-e-innovacion/colombia-crea-una-academia-para-llevar-su-investigacion-administrativa-al-mundo/",
-      "fecha": "2026-12-06T13:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "90fd924b5ec39848",
-      "titulo": "Cartagena enciende su alumbrado navideño: 5,6 millones de luces LED iluminarán plazas, barrios e islas",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/cartagena-enciende-alumbrado-navideno-56-millones-de-luces-led-iluminaran-plazas-barrios-e-islas-419394",
-      "fecha": "2026-12-06T12:59:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7d13b7f4b537f6b9",
-      "titulo": "Cinco puntos de renta que golpean mucho más allá del gas",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/carlos-david-alape-gamez-3820864/cinco-puntos-de-renta-que-golpean-mucho-mas-alla-del-gas-4541871",
-      "fecha": "2026-12-06T12:54:45+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "600b447ad68e2b23",
-      "titulo": "Xiaomi cree que seguiremos con el mismo móvil hasta dos años más. La crisis de la memoria tiene mucho que ver",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/empresas-y-economia/xiaomi-cree-que-seguiremos-movil-dos-anos-crisis-memoria-tiene-mucho-que-ver",
-      "fecha": "2026-12-06T12:30:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7dded5dac595b450",
-      "titulo": "Ucrania ataca con drones planta química cercana a Moscú",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-06T12:28:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5d3eacb4cf054841",
-      "titulo": "TikTok borra vídeos que animan a viajar en cayuco a Canarias tras un naufragio con más de 200 migrantes desaparecidos",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/tiktok-borra-videos-que-animan-a-viajar-cayuco-a-canarias-naufragio-200-migrantes-desaparecidos",
-      "fecha": "2026-12-06T12:17:00+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 9
+      "titulares": 8
     },
     {
       "nombre": "El Espectador",
@@ -590,13 +590,13 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 24
+      "titulares": 23
     },
     {
       "nombre": "DW Español",
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "estado": "correcto",
-      "titulares": 22
+      "titulares": 12
     },
     {
       "nombre": "Xataka",
@@ -651,13 +651,14 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 31
+      "titulares": 27
     },
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "correcto",
-      "titulares": 35
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "El feed no contiene entradas."
     },
     {
       "nombre": "Chocó 7 días",
