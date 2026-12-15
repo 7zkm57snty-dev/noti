@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "actualizado": "2026-12-07T08:57:52Z",
+  "actualizado": "2026-12-15T03:43:36Z",
   "categorias": {
     "Cali": [],
     "Valle del Cauca": [
+      {
+        "archivo": "assets/biblioteca-fotos/valle-del-cauca-1.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jorge Láscar from Australia",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Bandeja_paisa_(5082434401).jpg",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+      },
       {
         "archivo": "assets/biblioteca-fotos/valle-del-cauca-1.jpg",
         "fuente": "Wikimedia Commons",
@@ -59,14 +67,6 @@
         "pagina": "https://commons.wikimedia.org/wiki/File:Atardecer_(169385117).jpeg",
         "licencia": "CC BY-SA 3.0",
         "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/valle-del-cauca-8.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Estebanet2",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Atardecer_Valle_del_Cauca.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
     ],
     "Colombia": [
@@ -139,180 +139,180 @@
       {
         "archivo": "assets/biblioteca-fotos/internacional-1.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Christian David",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Brooklyn_Bridge_and_the_Lower_Manhattan_skyline_from_Pebble_Beach,_New_York.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:%22Photograph_made_from_B-17_Flying_Fortress_of_the_8th_AAF_Bomber_Command_on_31_Dec._when_they_attacked_the_vital_CAM_bal_-_NARA_-_535712.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/internacional-2.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Kidfly182",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Jersey_City_Skyline_April_2022_056.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:111-SC-10884_-_An_aerial_view_of_the_city_of_Rheims_-_NARA_-_55182063.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/internacional-3.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Kidfly182",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Jersey_City_Skyline_August_2026_23.jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:111-SC-10884_-_An_aerial_view_of_the_city_of_Rheims_-_NARA_-_55182063_(cropped).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/internacional-4.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Kidfly182",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Jersey_City_Skyline_July_2022_021.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:111-SC-10885_-_An_aerial_view_of_the_city_of_Rheims_-_NARA_-_55182065.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/internacional-5.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "King of Hearts",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_from_Jersey_City_September_2020_panorama.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:111-SC-10888_-_An_aerial_view_of_the_city_of_Rheims_-_NARA_-_55182071.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/internacional-6.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Christian David",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_skyline_and_Brooklyn_Bridge_from_the_East_River,_New_York.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:111-SC-10888_-_An_aerial_view_of_the_city_of_Rheims_-_NARA_-_55182071_(cropped).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/internacional-7.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Christian David",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Lower_Manhattan_skyline_from_under_the_Brooklyn_Bridge_deck,_New_York_City.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:111-SC-10889_-_An_aerial_view_of_the_city_of_Rheims_-_NARA_-_55182073.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/internacional-8.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Kidfly182",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Manhattan_Skyline_from_Jersey_City_194.jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "Unknown authorUnknown author or not provided",
+        "pagina": "https://commons.wikimedia.org/wiki/File:111-SC-10889_-_An_aerial_view_of_the_city_of_Rheims_-_NARA_-_55182073_(WW1).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       }
     ],
     "Deportes": [
       {
         "archivo": "assets/biblioteca-fotos/deportes-1.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Ariel_Borysiuk_2011.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+        "autor": "Unknown authorUnknown author",
+        "pagina": "https://commons.wikimedia.org/wiki/File:1904_Olimpika_maratono.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/deportes-2.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "PattayaPatrol",
-        "pagina": "https://commons.wikimedia.org/wiki/File:DFC_5330_Two_players_battle_for_possession_during_an_evening_soccer_match_at_Klet_Kaeo_field_in_Sattahip_Chon_Buri.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-3.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Dusan_Kuciak_2011.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-4.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Damitry Pukalik",
-        "pagina": "https://commons.wikimedia.org/wiki/File:FC_Krasnodar_vs_Chelsea_supporters_2020-10-30.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-5.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Damitry Pukalik",
-        "pagina": "https://commons.wikimedia.org/wiki/File:FC_Krasnodar_vs_Chelsea_supporters_2020-10-30_(cropped).jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-6.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Robin Glover",
-        "pagina": "https://commons.wikimedia.org/wiki/File:HFX_2025.jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-7.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Inaki_Astiz_2011.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-8.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Ivica_Vrdoljak_2011_(2).jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-9.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:I%C3%B1aki_Astiz_Ventura_(2011).jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-10.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Jakub_Wawrzyniak_2011_(2).jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-11.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Janusz_Gol_2011.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-12.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Maciej_Rybus_2011.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-13.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Srdja_Knezevic_2011.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-14.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Jessie Tarbox Beals",
         "pagina": "https://commons.wikimedia.org/wiki/File:1904_Olympic_Marathon_participants,_Len_Tau_(left)_and_Jan_Mashiani_of_the_Tswana_tribe_of_South_Africa.jpg",
         "licencia": "Public domain",
         "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-3.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Nathan Lazarnick, New York",
+        "pagina": "https://commons.wikimedia.org/wiki/File:1904_Olympics-_Runners_lined_up_at_start_of_Marathon_Race,_receiving_instructions_immediately_prior_to_start.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-4.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jessie Tarbox Beals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Charilaos_Giannakas_at_1904_Olympic_Marathon_Race.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-5.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Nathan Lazarnick, New York",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Christos_Zechouritis_at_1904_Olympic_Marathon.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-6.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Unknown authorUnknown author",
+        "pagina": "https://commons.wikimedia.org/wiki/File:First_runners_leaving_the_stadium_during_the_1904_Olympic_Marathon_Race._(Mellor_and_Spring_in_front_of_referees%27_automobile).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-7.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Unknown authorUnknown author",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Frank_Pierce_at_the_marathon_of_1904_Olympics.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-8.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jessie Tarbox Beals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Christos_Zechouritis_(cropped).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-9.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jessie Tarbox Beals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Christos_Zechouritis_(cropped)_(cropped).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-10.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jessie Tarbox Beals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Felix_Carbajal_de_Soto_of_Cuba_(cropped).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-11.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jessie Tarbox Beals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Greek_competitors_and_Felix_Carbajal_de_Soto_of_Cuba_(-3).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-12.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jessie Tarbox Beals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Jan_Mashiani.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-13.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jessie Tarbox Beals",
+        "pagina": "https://commons.wikimedia.org/wiki/File:John_Furla_at_the_1904_Olympic_Marathon_Race.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-14.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "U.S. Army",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Robert_Cheseret_wins_2010_Army_Ten-Miler.jpg",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0"
       }
     ],
     "Tecnología": [
@@ -517,64 +517,64 @@
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-1.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Jim Mone",
-        "pagina": "https://commons.wikimedia.org/wiki/File:AIM_member_in_bunker_outside_Wounded_Knee_church.jpg",
+        "autor": "Related names:\n\nFanning, John T\nHead and Dowst\nEmerson, J B\nGarland and Brown\nCate and Dickey\nKnox, Frank",
+        "pagina": "https://commons.wikimedia.org/wiki/File:BASEMENT_AND_FOUNDATION_PLAN_-_Harrington-Smith_Block,_18-52_Hanover_Street,_Manchester,_Hillsborough_County,_NH_HABS_NH,6-MANCH,6-15.tif",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-2.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Associated Press",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Economist_Richard_Stone_in_1984.jpg",
+        "autor": "Related names:\n\nFanning, John T\nHead and Dowst\nEmerson, J B\nGarland and Brown\nCate and Dickey\nKnox, Frank",
+        "pagina": "https://commons.wikimedia.org/wiki/File:BASEMENT_OF_WEST_ELL,_LOOKING_SOUTH_-_Harrington-Smith_Block,_18-52_Hanover_Street,_Manchester,_Hillsborough_County,_NH_HABS_NH,6-MANCH,6-9.tif",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-3.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Unknown authorUnknown author",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Harvey_Milk_in_front_of_camera_shop_November_1977_(cropped).jpg",
+        "autor": "Related names:\n\nFanning, John T\nHead and Dowst\nEmerson, J B\nGarland and Brown\nCate and Dickey\nKnox, Frank",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FIRST_FLOOR,_NUTFIELD_CLUB_IN_WEST_ELL,_LOOKING_NORTHWEST,_ENTRANCE_VESTIBULE_WITH_LEADED_GLASS_TRANSOM,_PRESSED_METAL_CEILING_-_Harrington-Smith_Block,_18-52_Hanover_Street,_HABS_NH,6-MANCH,6-10.tif",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-4.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Jim Mone",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Hostages_held_at_Wounded_Knee_Occupation.jpg",
+        "autor": "Related names:\n\nFanning, John T\nHead and Dowst\nEmerson, J B\nGarland and Brown\nCate and Dickey\nKnox, Frank",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FIRST_FLOOR,_NUTFIELD_CLUB_IN_WEST_ELL,_LOOKING_SOUTHEAST,_CAST_IRON_COLUMNS,_PRESSED_METAL_CEILING_-_Harrington-Smith_Block,_18-52_Hanover_Street,_Manchester,_Hillsborough_County_HABS_NH,6-MANCH,6-11.tif",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-5.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Paul Shane",
-        "pagina": "https://commons.wikimedia.org/wiki/File:MOVE_members_1978.jpg",
+        "autor": "Related names:\n\nFanning, John T\nHead and Dowst\nEmerson, J B\nGarland and Brown\nCate and Dickey\nKnox, Frank",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FIRST_FLOOR_PLAN_-_Harrington-Smith_Block,_18-52_Hanover_Street,_Manchester,_Hillsborough_County,_NH_HABS_NH,6-MANCH,6-16.tif",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-6.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Helmuth Lohmann",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Marianne_Bachmeier_1982.jpg",
+        "autor": "Related names:\n\nFanning, John T\nHead and Dowst\nEmerson, J B\nGarland and Brown\nCate and Dickey\nKnox, Frank",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FOURTH_FLOOR_PLAN,_FIFTH_FLOOR_PLAN,_AND_TYPICAL_ROOF_TRUSS_SECTION_-_Harrington-Smith_Block,_18-52_Hanover_Street,_Manchester,_Hillsborough_County,_NH_HABS_NH,6-MANCH,6-19.tif",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-7.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Horst Faas, Associated Press",
-        "pagina": "https://commons.wikimedia.org/wiki/File:South_Vietnamese_paratroopers_drag_demonstrators_away.jpg",
+        "autor": "L. M. Glackens",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Headlines,_Venom,_Attacks_on_honest_officials,_Sensationalism,_Strife,_Personal_grievance,_Appeals_to_passion,_Misrepresentation,_Self_advertisement_-_The_Yellow_Press_by_L.M._Glackens_(cropped).jpg",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/humor-y-opini-n-8.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Horst Faas, Associated Press",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Vietnamese_Soldier_Carries_Comrade.jpg",
+        "autor": "Post of Brazil",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Stamp_of_Brazil_-_1974_-_Colnect_214463_-_Journal.jpeg",
         "licencia": "Public domain",
         "licencia_url": ""
       }
@@ -583,82 +583,82 @@
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-1.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "DESI/Fiske Planetarium/LBL",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Fulldome_view_of_the_Night_Sky_Above_the_Mayall_4-meter_Telescope_at_Kitt_Peak_National_Observatory_(ann23010b).jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA/Aubrey Gemignani",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_Falcon_9_rocket_carrying_the_Dragon_spacecraft_is_launched_on_NASA%E2%80%99s_SpaceX_Crew-10_mission_to_the_International_Space_Station.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-2.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "DESI/Fiske Planetarium/LBL",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Fulldome_view_of_the_Night_Sky_Above_the_Mayall_4-meter_Telescope_at_Kitt_Peak_National_Observatory_(ann23010b).tiff",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "Joel Kowsky",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_(NHQ202211160017).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-3.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_The_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky4-5184x3456-CC).jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Artist_Concept_-_Space_Launch_System_in_Flight.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-4.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_The_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky4-5184x3456-CC).tiff",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA Marshall Space Flight Center / NASA/Eric Bordelon",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Exploration_Upper_Stage_(EUS)_for_future_flights_of_NASA%E2%80%99s_Space_Launch_System_(SLS)_rocket_(MAF_20210209_EUS_testpanels_008).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-5.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky1-5184x3456-CC).jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA/Chris Coleman and Kevin Davis",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-6.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky1-5184x3456-CC).tiff",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA Johnson Space Center",
+        "pagina": "https://commons.wikimedia.org/wiki/File:NASA%27s_Kennedy_Space_Center_with_Artemis_II_on_the_Launch_Pad_(iss074e0150190).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-7.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky2-5184x3456-CC).jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA/MSFC",
+        "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Space_Launch_System_(SLS)_Rocket_(en).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-8.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky2-5184x3456-CC).tiff",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA/MSFC",
+        "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Space_Launch_System_(SLS)_Rocket_(es).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-9.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky3-5184x3456-CC).jpg",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA Marshall Space Flight Center / Terry White/SLS",
+        "pagina": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Evolved_SLS_Block_1B_Crew_Rocket_-_Night_Launch_(B1B_Crew_Night_Launch).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-10.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky3-5184x3456-CC).tiff",
-        "licencia": "CC BY 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+        "autor": "NASA Marshall Space Flight Center / Terry White/SLS",
+        "pagina": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Exploration_Upper_Stage_with_Orion_(Block1B_Orion_InSpace).jpg",
+        "licencia": "Public domain",
+        "licencia_url": ""
       }
     ],
     "Emergencias": [
@@ -871,24 +871,24 @@
       {
         "archivo": "assets/biblioteca-fotos/general-2.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Cogiati",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_02.JPG",
-        "licencia": "CC0",
-        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "autor": "Km Wilhelm",
+        "pagina": "https://commons.wikimedia.org/wiki/File:A_Child_Plays_While_A_Crowd_Protests_(199548081).jpeg",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/general-3.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Cogiati",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_06.JPG",
-        "licencia": "CC0",
-        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        "autor": "See-ming Lee 李思明 SML",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Communication_-_Folsom_Street_East_2007_-_New_York_(589076211).jpg",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/general-4.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Cogiati",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_14.JPG",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_02.JPG",
         "licencia": "CC0",
         "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
       },
@@ -896,7 +896,7 @@
         "archivo": "assets/biblioteca-fotos/general-5.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Cogiati",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_15.JPG",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_06.JPG",
         "licencia": "CC0",
         "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
       },
@@ -904,7 +904,7 @@
         "archivo": "assets/biblioteca-fotos/general-6.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Cogiati",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_16.JPG",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_14.JPG",
         "licencia": "CC0",
         "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
       },
@@ -912,7 +912,7 @@
         "archivo": "assets/biblioteca-fotos/general-7.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Cogiati",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_20.JPG",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_15.JPG",
         "licencia": "CC0",
         "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
       },
@@ -920,7 +920,7 @@
         "archivo": "assets/biblioteca-fotos/general-8.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Cogiati",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_26.JPG",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cosplayers_at_Comicdom_2012_in_Athens,_Greece_grant_interviews_to_the_MTV_television_channel_16.JPG",
         "licencia": "CC0",
         "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
       }
