@@ -1,544 +1,544 @@
 {
-  "ultima_actualizacion": "2026-12-17T07:17:03.013561+00:00",
+  "ultima_actualizacion": "2026-12-17T14:37:28.701716+00:00",
   "titulares_rss": [
     {
-      "id": "e1fade1001c7bf5e",
-      "titulo": "Sanidad anuncia casi seis meses de desabastecimiento para uno de los fármacos más usados en la hipertensión",
+      "id": "16a05c0668ec727a",
+      "titulo": "Gobierno desembolsa $40.895 millones pendientes del programa Orquídeas de Gustavo Petro para mujeres investigadoras",
       "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/sanidad-anuncia-casi-seis-meses-desabastecimiento-para-uno-farmacos-usados-hipertension",
-      "fecha": "2026-12-17T07:06:59+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c2ad00d62cdb5147",
-      "titulo": "La UE advierte de más ciberataques con IA en Navidad: \"Los agentes de IA no se toman vacaciones\"",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
-      "fecha": "2026-12-17T06:39:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b52dac47049d20bb",
-      "titulo": "La semana que viene llega a Lidl (por 14,99 euros) esta mini impresora que te puede salvar el regalo del amigo invisible",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/seleccion/semana-que-viene-llega-a-lidl-14-99-euros-esta-mini-impresora-que-te-puede-salvar-regalo-amigo-invisible",
-      "fecha": "2026-12-17T06:15:56+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a4386a3c8b6e9abd",
-      "titulo": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
-      "categoria": "Internacional",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia",
-      "fecha": "2026-12-17T06:12:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0badc66f10a11997",
-      "titulo": "Ley de Rescate: Senado avanza en artículos sobre tabaco, alojamientos y régimen SIMPLE",
-      "categoria": "Economía",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/senado-ley-rescate-33-articulos-aprobados-y-13-cuestionados-420500",
-      "fecha": "2026-12-17T05:46:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a0810702f0dcb810",
-      "titulo": "Donald Trump veta ley de transparencia en el caso Jeffrey Epstein",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/donald-trump-veta-ley-de-transparencia-en-el-caso-jeffrey-epstein/a-80246791?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-17T05:38:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "82e932b40f247fc2",
-      "titulo": "Así va la tributaria: cajas de compensación ganan y el recorte va a medias",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/asi-va-la-tributaria-cajas-de-compensacion-ganan-y-el-recorte-va-a-medias/",
-      "fecha": "2026-12-17T05:37:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "96e4676597a411af",
-      "titulo": "Intentaron llevarse más de $1.200 millones en mercancía",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/judicial/intentaron-llevarse-mas-de-1-200-millones-en-mercancia/",
-      "fecha": "2026-12-17T05:36:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "84051243953a4b70",
-      "titulo": "Manuel era el hombre asesinado en La Hermosa",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/judicial/manuel-era-el-hombre-asesinado-en-la-hermosa/",
-      "fecha": "2026-12-17T05:34:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "65fe13310b37a5bd",
-      "titulo": "Pasarán Navidad en la cárcel",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/judicial/pasaran-navidad-en-la-carcel/",
-      "fecha": "2026-12-17T05:31:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "99ea6b7a2250ee20",
-      "titulo": "Bomberos piden cero quemas por altas temperaturas de El Niño",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/comunitaria/bomberos-piden-cero-quemas-por-altas-temperaturas-de-el-nino/",
-      "fecha": "2026-12-17T05:20:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a9e7daa982b96f31",
-      "titulo": "Sudamérica tendrá hasta ocho cupos para el Mundial de la FIFA 2030",
-      "categoria": "Deportes",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/deportes/sudamerica-tendra-hasta-ocho-cupos-para-el-mundial-de-la-fifa-2030/",
-      "fecha": "2026-12-17T05:10:42+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "54180b159385dc79",
-      "titulo": "El nuevo hospital de Pereira tendrá escudo antisísmico",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/actualidad/el-nuevo-hospital-de-pereira-tendra-escudo-antisismico/",
-      "fecha": "2026-12-17T05:05:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0bbd5c1dd7b03a37",
-      "titulo": "Barberos que abren caminos y transforman vidas",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/actualidad/barberos-que-abren-caminos-y-transforman-vidas/",
-      "fecha": "2026-12-17T05:03:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f49c73783fe9e4c8",
-      "titulo": "¿Y si se hace un pacto contra la inflación?",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/opinion/editorial/y-si-se-hace-un-pacto-contra-la-inflacion-4548035",
-      "fecha": "2026-12-17T05:02:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a730de185fac8bff",
-      "titulo": "Desde el próximo año contratar un empleado va a costar $3,17 millones mensuales",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/contratar-un-empleado-costara-3-17-millones-al-mes-desde-el-proximo-ano-4548745",
-      "fecha": "2026-12-17T05:02:37+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "49ad979c296ec38c",
-      "titulo": "“Buscamos movilizar US$10.000 millones en Colombia en los próximos cinco años”",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/entrevista-con-carolina-cardenas-representante-de-ifc-en-colombia-4548750",
-      "fecha": "2026-12-17T05:02:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "27878e7fbaf59a36",
-      "titulo": "Pichincha y Banco de Bogotá lideran las tasas de los CDT en la temporada de fin de año",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/pichincha-y-banco-de-bogota-lideran-las-tasas-de-los-cdt-en-la-temporada-de-fin-de-ano-4548037",
-      "fecha": "2026-12-17T05:01:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b40c0c0b306558b5",
-      "titulo": "Educar también es enseñar a agradecer",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/sofia-spaggiari-pineda-4453355/educar-tambien-es-ensenar-a-agradecer-4548542",
-      "fecha": "2026-12-17T05:01:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2f793db500a00606",
-      "titulo": "Humo blanco en la mesa de concertación salarial 2027",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/anif-3478852/humo-blanco-en-la-mesa-de-concertacion-salarial-2027-4548679",
-      "fecha": "2026-12-17T05:01:47+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c5b710c71fc66072",
-      "titulo": "Colombia y EE.UU. sellan un acuerdo para impulsar exportaciones nacionales sin arancel",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/colombia-y-ee-uu-sellan-acuerdo-arancelario-para-impulsar-exportaciones-nacionales-4548737",
-      "fecha": "2026-12-17T05:01:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b8b4c112c3174fc7",
-      "titulo": "Cabalgatas con sentido",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/juan-david-posada-4083526/cabalgatas-con-sentido-4548672",
-      "fecha": "2026-12-17T05:01:45+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8493b3ac5d8ecf72",
-      "titulo": "Dos reyes y un peón sacrificado",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/juan-pablo-pineda-4518245/dos-reyes-y-un-peon-sacrificado-4548554",
-      "fecha": "2026-12-17T05:01:44+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec0cc2dcb5e09eb4",
-      "titulo": "La corrupción también se combate desde la SIC",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/sergio-estarita-jimenez-4542870/la-corrupcion-tambien-se-combate-desde-la-sic-4548556",
-      "fecha": "2026-12-17T05:01:44+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "63ca36625c4efbd7",
-      "titulo": "Destrabar Buenaventura es destrabar la economía colombiana",
-      "categoria": "Valle del Cauca",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/santiago-pardo-salguero-3595338/destrabar-buenaventura-es-destrabar-la-economia-colombiana-4548549",
-      "fecha": "2026-12-17T05:01:42+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f086d07d96d1bcbc",
-      "titulo": "“Vendemos cerca de 500.000 ejemplares al año y unas 50.000 unidades de Aguas de Florida”",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/entrevista-con-julian-romero-director-de-primko-sobre-la-historia-de-bristol-4548031",
-      "fecha": "2026-12-17T05:01:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d18434eaadcb6543",
-      "titulo": "El costo de no resolver",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/guillermo-caez-gomez-500127/el-costo-de-no-resolver-4548707",
-      "fecha": "2026-12-17T05:01:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "73fec46858f6f2ff",
-      "titulo": "El precio del gas en el mercado primario se incrementó 84% en los últimos cuatro años",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/el-precio-del-gas-en-el-mercado-primario-se-incremento-84-en-los-ultimos-cuatro-anos-4548418",
-      "fecha": "2026-12-17T05:01:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f0bf7883ec6bf10c",
-      "titulo": "Turmequé proyecta alcanzar siete sedes en Bogotá para los próximos dos años",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/inside-con-ana-maria-rodriguez-ceo-y-cofundadora-de-turmeque-4548033",
-      "fecha": "2026-12-17T05:01:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "184d9da2e9caf2f8",
-      "titulo": "Las salas VIP entran en la competencia de los bancos por atraer y fidelizar clientes",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/las-salas-vip-entran-en-la-competencia-de-los-bancos-por-atraer-y-fidelizar-clientes-4548565",
-      "fecha": "2026-12-17T05:01:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "510f02499b3d0a79",
-      "titulo": "Semillas que transforman generaciones",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/eduardo-verano-de-la-rosa-500119/semillas-que-transforman-generaciones-4548687",
-      "fecha": "2026-12-17T05:01:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7494586cfa689eed",
-      "titulo": "El Almanaque de Bristol cumple 195 años y su edición 2027 llega con algunas novedades",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/el-almanaque-de-bristol-cumple-195-anos-y-su-edicion-2027-llega-con-novedades-4548610",
-      "fecha": "2026-12-17T05:01:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e34a8bcbd597e251",
-      "titulo": "Marcas de movilidad eléctrica se dieron cita en feria comercial en Bogotá",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/marcas-de-movilidad-electrica-se-dieron-cita-en-feria-comercial-en-bogota-4548488",
-      "fecha": "2026-12-17T05:01:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2cdaa5efea597780",
-      "titulo": "Cultura para servir",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/ernesto-lucena-barrero-3209042/cultura-para-servir-4548722",
-      "fecha": "2026-12-17T05:01:18+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8c83ea68b43b522a",
-      "titulo": "Los cinco libros que Bill Gates pone sobre la mesa",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/caja-fuerte/los-cinco-libros-que-bill-gates-pone-sobre-la-mesa-4548571",
-      "fecha": "2026-12-17T05:01:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2659fa9eef707bb1",
-      "titulo": "El equilibrio que Colombia necesita",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/carlos-meisel-vergara-4514340/el-equilibrio-que-colombia-necesita-4548567",
-      "fecha": "2026-12-17T05:01:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b90a3df51b7102e2",
-      "titulo": "Si su propósito para 2027 es ordenar sus finanzas, los cinco libros que debe leer",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas-personales/libros-para-aprender-a-manejar-el-dinero-y-ordenar-las-finanzas-personales-4547725",
-      "fecha": "2026-12-17T05:01:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "627c74db0afcb93b",
-      "titulo": "Romper con Cuba y Nicaragua: una decisión de seguridad nacional",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/cesar-mauricio-rodriguez-zarate-3545376/romper-con-cuba-y-nicaragua-una-decision-de-seguridad-nacional-4548562",
-      "fecha": "2026-12-17T05:01:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a830ad52df760b29",
-      "titulo": "“Si no se hace nada, hacia 2050 podría crecer otra Bogotá en extensión urbana”",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/entrevista-con-luis-felipe-lota-director-de-la-region-metropolitana-bogota-cundinamarca-4548039",
-      "fecha": "2026-12-17T05:01:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "da0ee8690da979b0",
-      "titulo": "Lecciones del pasado",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/eric-tremolada-506119/lecciones-del-pasado-4548718",
-      "fecha": "2026-12-17T05:01:01+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8d3801c6daacba9a",
-      "titulo": "Búsquedas que marcaron las tendencias de Google durante 2026 en Colombia y el mundo",
-      "categoria": "Tecnología",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/busquedas-que-marcaron-las-tendencias-de-google-durante-2026-en-colombia-y-el-mundo-4548553",
-      "fecha": "2026-12-17T05:01:01+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8e709496f9f4660f",
-      "titulo": "Gobierno De la Espriella no ha logrado atajar el riesgo de apagón",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/silla-nacional/gobierno-de-la-espriella-no-ha-logrado-atajar-el-riesgo-de-apagon/",
-      "fecha": "2026-12-17T05:01:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d82459297c182d19",
-      "titulo": "Enel y Celsia, las compañías energéticas que concentran 43% de la capacidad solar",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/enel-y-celsia-las-companias-energeticas-que-concentran-43-de-la-capacidad-solar-4548661",
-      "fecha": "2026-12-17T05:01:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "86611803e408050a",
-      "titulo": "EL Rialto y la gesta histórica.",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/el-rialto-y-la-gesta-historica-2/",
-      "fecha": "2026-12-17T05:00:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "390194e0c3f5d6a4",
-      "titulo": "RUGE: ¿QUIÉN GANA Y QUIÉN PAGA?",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/ruge-quien-gana-y-quien-paga/",
-      "fecha": "2026-12-17T05:00:35+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c072dfec335ad665",
-      "titulo": "Llega la mejora programación navideña a Pereira – Prográmese",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/arte/llega-la-mejora-programacion-navidena-a-pereira-programese/",
-      "fecha": "2026-12-17T05:00:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e34fc57dd01eeb63",
-      "titulo": "Brindis navideños y otra remembranzas decembrinas",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/brindis-navidenos-y-otra-remembranzas-decembrinas/",
-      "fecha": "2026-12-17T05:00:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "dc6998fdf06885ae",
-      "titulo": "La dieta de Navidad",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/la-dieta-de-navidad/",
-      "fecha": "2026-12-17T05:00:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "05d7c79047b692ff",
-      "titulo": "LA SOCIEDAD DE MEJORAS DE PEREIRA, Y SU CRUCIAL PAPEL EN LA ATENCIÓN DE LOS DAMNIFICADOS",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/la-sociedad-de-mejoras-de-pereira-y-su-crucial-papel-en-la-atencion-de-los-damnificados/",
-      "fecha": "2026-12-17T05:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e20b0b2bc3f4c095",
-      "titulo": "Almuerzo de fin de año",
-      "categoria": "Colombia",
-      "fuente": "La Patria — Caldas",
-      "url": "https://www.lapatria.com/galerias/almuerzo-de-fin-de-ano-0",
-      "fecha": "2026-12-17T05:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3d7e59e5d35cd6db",
-      "titulo": "15 años de Confuturo Lawyers Group",
-      "categoria": "Colombia",
-      "fuente": "La Patria — Caldas",
-      "url": "https://www.lapatria.com/galerias/15-anos-de-confuturo-lawyers-group",
-      "fecha": "2026-12-17T05:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "edca8c2fac3b6102",
-      "titulo": "Fallecimiento de samaneña",
-      "categoria": "Colombia",
-      "fuente": "La Patria — Caldas",
-      "url": "https://www.lapatria.com/galerias/fallecimiento-de-samanena-0",
-      "fecha": "2026-12-17T05:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "862bc5b8985535f3",
-      "titulo": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
-      "categoria": "Colombia",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-17T04:20:45+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "421bc824da4dec69",
-      "titulo": "Filipinas: Senado vota veredicto en juicio político de Sara Duterte",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/filipinas-senado-vota-veredicto-en-juicio-político-de-sara-duterte/a-80246534?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-17T04:17:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c1fff88dbc3df6ac",
-      "titulo": "Santa Fe se corona campeón del fútbol colombiano",
-      "categoria": "Deportes",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-12-17/santa-fe-se-corona-campeon-del-futbol-colombiano.html",
-      "fecha": "2026-12-17T04:00:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec4ea4e010e2b225",
-      "titulo": "Nicolás Maduro buscará que se desestime el caso en su contra en EE.UU.",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/nicolás-maduro-buscará-que-se-desestime-el-caso-en-su-contra-en-ee-uu/a-80246504?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-17T03:36:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "26b057802c1a9a30",
-      "titulo": "Así quedó el ranking de campeones de la Liga Betplay tras el título de Independiente Santa Fe",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/ranking-campeones-liga-betplay-titulo-santa-fe-420481",
-      "fecha": "2026-12-17T03:20:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "45a1120a331a1cf3",
-      "titulo": "Cali busca atraer inversionistas para su reconstrucción: estos son los proyectos y beneficios",
-      "categoria": "Cali",
       "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/cali-busca-atraer-inversionistas-para-su-reconstruccion-estos-son-los-proyectos-y-beneficios-508488",
-      "fecha": "2026-12-17T03:19:57+00:00",
+      "url": "https://www.portafolio.co/economia/gobierno/gobierno-desembolsa-40-895-millones-pendientes-del-programa-orquideas-de-gustavo-petro-para-mujeres-investigadoras-508520",
+      "fecha": "2026-12-17T14:28:46+00:00",
       "imagen": ""
     },
     {
-      "id": "afb1f67c9021c87e",
-      "titulo": "Va de agache artículo que deja a los más ricos prestar sin banco",
-      "categoria": "Economía",
+      "id": "a6d3f862c6610a9c",
+      "titulo": "Las aseguradoras han pagado más de $2,87 billones tras el terremoto de agosto",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/las-aseguradoras-han-pagado-2-87-billones-tras-el-terremoto-del-10-de-agosto-4548995",
+      "fecha": "2026-12-17T14:19:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b8625d4acbe08ea7",
+      "titulo": "Atención | Reportan varias explosiones en Yumbo, cerca del cementerio y la zona industrial",
+      "categoria": "Valle del Cauca",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/atencion-reportan-varias-explosiones-en-yumbo-cerca-del-cementerio-y-la-zona-industrial-3610016",
+      "fecha": "2026-12-17T14:19:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "93c37791e5cfc609",
+      "titulo": "Portada 17 de diciembre del 2026",
+      "categoria": "Colombia",
+      "fuente": "La Patria — Caldas",
+      "url": "https://www.lapatria.com/publicacion/portada-17-de-diciembre-del-2026",
+      "fecha": "2026-12-17T14:18:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "17fe2515f8f46e22",
+      "titulo": "Cinco regalos para padres primerizos (que no son ni ropita ni peluches) y les salvarán el día a día",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/cinco-regalos-para-padres-primerizos-que-no-ropita-peluches-les-salvaran-dia-a-dia",
+      "fecha": "2026-12-17T14:16:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3351020313684b5f",
+      "titulo": "Gestación por sustitución: ¿qué dicen los feminismos?",
+      "categoria": "Colombia",
       "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/va-de-agache-articulo-que-deja-a-los-mas-ricos-prestar-sin-banco/",
-      "fecha": "2026-12-17T03:11:10+00:00",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-las-mujeres/gestacion-por-sustitucion-que-dicen-los-feminismos/",
+      "fecha": "2026-12-17T14:15:00+00:00",
       "imagen": ""
     },
     {
-      "id": "7510dcb4338855ea",
-      "titulo": "Hasta las lágrimas: así festejó Rodallega el título de liga de Santa Fe en Bucaramanga",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/santa-fe-campeon-liga-betplay-asi-celebro-rodallega-la-victoria-ante-bucaramanga-420498",
-      "fecha": "2026-12-17T03:07:31+00:00",
+      "id": "1554220d19019c0c",
+      "titulo": "El dólar en Colombia inicia debajo de los $3.450 ante la expectativa por decisión clave del Banco de la República",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/finanzas/el-dolar-en-colombia-inicia-debajo-de-los-3-450-ante-la-expectativa-por-decision-clave-del-banco-de-la-republica-508519",
+      "fecha": "2026-12-17T14:10:30+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "44b5a30336c8d494",
+      "titulo": "Gremios del agro cuestionan acuerdo comercial con Washington",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/gremios-del-agro-cuestionan-el-acuerdo-comercial-con-washington/",
+      "fecha": "2026-12-17T14:07:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "29947c4aecb9fe8d",
+      "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-17T14:02:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "914dee64ea14d291",
+      "titulo": "La IA puede cerrar brechas y llevar abundancia al campo",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-rural/la-ia-puede-cerrar-brechas-y-llevar-abundancia-al-campo/",
+      "fecha": "2026-12-17T14:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "683df95940c115cf",
+      "titulo": "Resumen de agosto",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/especiales/resumen-del-ano-2026/resumen-de-agosto-4549009",
+      "fecha": "2026-12-17T13:59:15+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "091a25009870b6ae",
+      "titulo": "¿Planea hacer un viaje en moto? estos son cinco errores que debe evitar",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/errores-comunes-viajes-moto-carretera-AP44962570",
+      "fecha": "2026-12-17T13:59:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9c14a7039bcc7d2d",
+      "titulo": "Prodesa entregó seis apartamentos a familias afectadas por el sismo en Cali",
+      "categoria": "Cali",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/prodesa-entrego-seis-apartamentos-a-familias-afectadas-por-el-terremoto-en-cali-4549019",
+      "fecha": "2026-12-17T13:54:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ebd0ee3e57f70e15",
+      "titulo": "Alcalde de Sincelejo, Yahir Acuña, irá esta tarde a audiencia de legalización de captura por el caso de los convenios con Bomberos",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/alcalde-de-sincelejo-yahir-acuna-ira-esta-tarde-a-audiencia-de-legalizacion-de-captura-por-el-caso-de-los-convenios-con-bomberos-3610009",
+      "fecha": "2026-12-17T13:52:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1c8015b8cb6ee067",
+      "titulo": "Cambio histórico: Burnham apostará por la abolición de la Cámara de los Lores y un Senado electo por voto popular",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/andy-burnham-primer-ministro-reino-unido-propone-abolicion-camara-lores-420525",
+      "fecha": "2026-12-17T13:50:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "df51a3db0ec2dacd",
+      "titulo": "400 euros de descuento en este portátil LG con Windows 11. Pesa poco, tiene muy buena batería y está de oferta en los Súper Tecnoprecios",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/400-euros-descuento-este-portatil-lg-windows-11-pesa-poco-tiene-muy-buena-bateria-esta-oferta-super-tecnoprecios",
+      "fecha": "2026-12-17T13:46:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8cc2768be26bc29d",
+      "titulo": "Golpe al licor adulterado en el Valle: incautan 69 botellas en Palmira en plena temporada decembrina",
+      "categoria": "Valle del Cauca",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/golpe-al-licor-adulterado-en-el-valle-incautan-69-botellas-en-palmira-en-plena-temporada-decembrina-3610001",
+      "fecha": "2026-12-17T13:41:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ac16b101935c7232",
+      "titulo": "Exministro alemán de Transporte, condenado por mentir sobre peaje",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/exministro-alemán-de-transporte-condenado-por-mentir-sobre-peaje/a-80253276?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-17T13:38:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4071d027f6dd9ec0",
+      "titulo": "Patrullas, canal confidencial y camisetas balísticas: las medidas para proteger a los guardianes del Inpec en Barranquilla tras siete ataques",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/patrullas-canal-confidencial-y-camisetas-balisticas-las-medidas-para-proteger-a-los-guardianes-del-inpec-en-barranquilla-tras-siete-ataques-3609996",
+      "fecha": "2026-12-17T13:35:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "116789dd3e2cb665",
+      "titulo": "De las 10 estrellas que los científicos sospechaban que podían ser megaestructuras artificiales, solo quedan 2 cuyas señales aún no tienen explicación",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/espacio/10-estrellas-que-cientificos-sospechaban-que-podian-ser-megaestructuras-artificiales-solo-quedan-2-cuyas-senales-no-tienen-explicacion",
+      "fecha": "2026-12-17T13:34:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "891d1a1fd8c1febf",
+      "titulo": "EE.UU. conserva arancel de 15% con la UE y asiáticos como Japón y Corea",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/ee-uu-conserva-arancel-de-15-con-la-ue-y-asiaticos-como-japon-y-corea-4548955",
+      "fecha": "2026-12-17T13:34:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6d03098ce0bc11f6",
+      "titulo": "Oposición cubana propone una transición de dos años y elecciones libres para acabar con el régimen",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/oposicion-cubana-transicion-dos-anos-elecciones-libres-acabar-regimen-420519",
+      "fecha": "2026-12-17T13:32:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e4c4b95bc5596301",
+      "titulo": "Ecopetrol invertirá hasta US$13.000 millones anuales para impulsar su crecimiento",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/ecopetrol-invertira-hasta-us-13-000-millones-anuales-para-impulsar-su-crecimiento-4548999",
+      "fecha": "2026-12-17T13:32:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "07a9d75587ebab59",
+      "titulo": "‘Recuperamos la competitividad y protegemos 240.000 empleos’: Asocolflores tras eliminación de aranceles de EE. UU.",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/agro/recuperamos-la-competitividad-y-protegemos-240-000-empleos-asocolflores-tras-eliminacion-de-aranceles-de-ee-uu-508508",
+      "fecha": "2026-12-17T13:32:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cc44c5d51a616643",
+      "titulo": "El Campín enfrenta nueva traba para su renovación: heredera de Nemesio Camacho demanda a Bogotá por licencia",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/el-campin-enfrenta-nueva-traba-para-su-renovacion-heredera-de-nemesio-camacho-demanda-a-bogota-por-licencia-508510",
+      "fecha": "2026-12-17T13:30:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d71364eeaab2eda2",
+      "titulo": "Dragado del puerto de Barranquilla sigue sin adjudicar a dos semanas de la fecha de inicio del nuevo contrato",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/dragado-del-puerto-de-barranquilla-sigue-sin-adjudicar-a-dos-semanas-de-la-fecha-de-inicio-del-nuevo-contrato-508507",
+      "fecha": "2026-12-17T13:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "09c8d20d1230dd06",
+      "titulo": "Precio del dólar hoy en Colombia: Así está la moneda el 17 de diciembre",
+      "categoria": "Economía",
+      "fuente": "90 Minutos",
+      "url": "https://90minutos.co/vida-moderna/precio-del-dolar-hoy-en-colombia-asi-esta-la-moneda-17-12-2026/",
+      "fecha": "2026-12-17T13:29:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b717a1f2aa14f033",
+      "titulo": "Asocolflores revela qué cambia para las flores colombianas con el arancel cero en Estados Unidos",
+      "categoria": "Internacional",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/aranceles-eeuu-colombia-asocolflores-revela-cambios-mercado-420521",
+      "fecha": "2026-12-17T13:24:45+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "035320fcede04676",
+      "titulo": "¿Qué clima tendrá Cali este jueves? Pronóstico para este 17 de diciembre",
+      "categoria": "Cali",
+      "fuente": "90 Minutos",
+      "url": "https://90minutos.co/vida-moderna/ecologia/que-clima-tendra-cali-este-jueves-17-12-2026/",
+      "fecha": "2026-12-17T13:24:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a34626f251fe3651",
+      "titulo": "Colombia firmará una acuerdo comercial con El Salvador de Bukele este diciembre y prevé pacto con Ecuador en marzo",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/colombia-firmara-una-acuerdo-comercial-con-el-salvador-de-bukele-este-diciembre-y-preve-pacto-con-ecuador-en-marzo-508512",
+      "fecha": "2026-12-17T13:24:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2cdbd12c9eaf3de5",
+      "titulo": "Más de 78% del articulado de la tributaria queda por debatirse con el reloj en contra",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/mas-de-78-del-articulado-queda-por-debatirse-con-el-reloj-en-contra-4548949",
+      "fecha": "2026-12-17T13:22:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "08126181ac663db3",
+      "titulo": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/crz6q220yx50o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-17T13:16:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1a2199903d59293a",
+      "titulo": "Amazon todavía vende el Fire TV Stick que permite instalar apps externas. Y además se puede comprar de oferta",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/amazon-todavia-vende-fire-tv-stick-que-permite-instalar-apps-externas-se-puede-comprar-oferta",
+      "fecha": "2026-12-17T13:15:59+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "13c08bfe91cebda3",
+      "titulo": "🔴 Transmilenio EN VIVO: Fallas en recargas, última hora y caos en movilidad hoy 17 de diciembre de 2026",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/transmilenio-fallas-recargas-movilidad-bogota-hoy-17-diciembre-2026-420514",
+      "fecha": "2026-12-17T13:12:53+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0f8a24844361cc7d",
+      "titulo": "Mesa Fiscal pide mantener el ajuste fiscal inicial de la Ley de Rescate y no retirar medidas del proyecto",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/mesa-fiscal-pide-mantener-el-ajuste-fiscal-inicial-de-la-ley-de-rescate-y-no-retirar-medidas-del-proyecto-508506",
+      "fecha": "2026-12-17T13:05:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "027c7f7b5b2c544e",
+      "titulo": "Recuperan chips de Nvidia robados con valor de cientos de millones",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/recuperan-chips-de-nvidia-robados-con-valor-de-cientos-de-millones/a-80252712?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-17T13:05:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "301c1a42d4a563a3",
+      "titulo": "Cámara aprueba facultades extraordinarias para que el presidente recorte el Estado: entre “peligrosísimas” y “de confianza”, así se dividen las reacciones",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-reforma-tributaria-camara-de-representantes-HP44962353",
+      "fecha": "2026-12-17T13:04:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "75dce178a683886b",
+      "titulo": "El precio del dólar cotiza $25 por debajo de la TRM del día, a un valor promedio de $3.450",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-17-de-diciembre-4548937",
+      "fecha": "2026-12-17T13:04:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "82cecc288265e0a8",
+      "titulo": "La SIC aclara cuándo se puede calibrar medidores de agua en lugar de hacer ensayos",
+      "categoria": "Cali",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/la-sic-aclara-cuando-se-puede-calibrar-medidores-de-agua-en-lugar-de-hacer-ensayos-4548964",
+      "fecha": "2026-12-17T13:03:57+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d64b8b80ea58b1ef",
+      "titulo": "Search Live suma respuestas visuales en tiempo real",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tecnologia/search-live/",
+      "fecha": "2026-12-17T13:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0fb57b1070c78e1a",
+      "titulo": "SIC reportó multas por más de $37.532 millones a Claro, Tigo y Movistar durante este año",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/sic-reporto-multas-por-mas-de-37-532-millones-a-claro-tigo-y-movistar-durante-este-ano-4548922",
+      "fecha": "2026-12-17T12:57:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "47d5ed0fe3910a7b",
+      "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-17T12:57:07+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7c11a35a613283f9",
+      "titulo": "Estos son los artículos de la Ley de Rescate que se cayeron tras los debates en plenarias",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/los-articulos-de-la-ley-de-rescate-que-se-cayeron-tras-los-debates-en-plenarias-4548905",
+      "fecha": "2026-12-17T12:56:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bc21175c32c38882",
+      "titulo": "Multa multimillonaria: la UE castiga a TikTok por su diseño adictivo",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/multa-multimillonaria-la-ue-castiga-a-tiktok-por-su-diseño-adictivo/a-80251435?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-17T12:56:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "804b62b668fae804",
+      "titulo": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
+      "categoria": "Tendencias",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
+      "fecha": "2026-12-17T12:55:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "042f4e1e05fe0dc5",
+      "titulo": "Trump veta ley que buscaba revelar más archivos del caso Epstein",
+      "categoria": "Internacional",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/internacionales/trump-veta-ley-que-buscaba-revelar-mas-archivos-del-caso-epstein/",
+      "fecha": "2026-12-17T12:53:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "29a001fae86b44c9",
+      "titulo": "Las devoluciones del Black Friday llegan a Amazon con portátiles, auriculares y consolas rebajados",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seleccion/devoluciones-black-friday-llegan-a-amazon-portatiles-auriculares-consolas-rebajados",
+      "fecha": "2026-12-17T12:51:58+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "518007ab74440ad6",
+      "titulo": "“Veía complicado lo de Santa Fe”: De la Espriella dudó, el León hizo el milagro y el vicepresidente lo celebró a su lado",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/abelardo-de-la-espriella-habla-sobre-santa-fe-campeon-liga-CP44961892",
+      "fecha": "2026-12-17T12:50:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "04be016349e85168",
+      "titulo": "De la Espriella anuncia acuerdo de cero arancel recíproco con EE. UU.",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/economia/de-la-espriella-anuncia-acuerdo-de-cero-arancel-reciproco-con-ee-uu/",
+      "fecha": "2026-12-17T12:47:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c741dc9da0b68429",
+      "titulo": "Brent en senda alcista cotiza arriba de US$88 por tensiones en Medio Oriente",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/brent-en-senda-alcista-cotiza-arriba-de-us-88-por-tensiones-en-medio-oriente-4548946",
+      "fecha": "2026-12-17T12:46:58+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8d78616b2aa5438c",
+      "titulo": "“Nos daban por muertos y nos levantamos”: Pablo Repetto tras conquistar el título con Santa Fe",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/deportes/nos-daban-por-muertos-y-nos-levantamos-pablo-repetto-tras-conquistar-el-titulo-con-santa-fe/",
+      "fecha": "2026-12-17T12:44:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b74c6a13f9701244",
+      "titulo": "Reforma tributaria: IVA del 19% a paneles solares desde 2028 impactaría a hogares y pequeños negocios en Colombia",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/reforma-tributaria-iva-del-19-a-paneles-solares-desde-2028-impactaria-a-hogares-y-pequenos-negocios-en-colombia-508504",
+      "fecha": "2026-12-17T12:40:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bfc65361972ab3da",
+      "titulo": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+      "fecha": "2026-12-17T12:40:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "257007228e4e28d0",
+      "titulo": "La Comisión Europea multa a TikTok con 1.910 millones de euros por el diseño adictivo de su app",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/empresas-y-economia/comision-europea-multa-a-tiktok-1-910-millones-euros-diseno-adictivo-su-app",
+      "fecha": "2026-12-17T12:38:11+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f8b0bb43140d81c3",
+      "titulo": "Ley de Rescate Económico avanza en el Congreso: se mantienen descuentos del SOAT y se avalan recortes al gasto público",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/actualidad/ley-de-rescate-economico-avanza-en-el-congreso-se-mantienen-descuentos-del-soat-y-se-avalan-recortes-al-gasto-publico/",
+      "fecha": "2026-12-17T12:37:43+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "40ea17ff649e69eb",
+      "titulo": "19 jóvenes se gradúaron como técnicos profesionales a través de DigiCampus",
+      "categoria": "Valle del Cauca",
+      "fuente": "90 Minutos",
+      "url": "https://90minutos.co/valle-del-cauca/19-jovenes-graduaron-tecnicos-profesionales-digicampus-17-12-2026/",
+      "fecha": "2026-12-17T12:36:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c004499a7514e79d",
+      "titulo": "Desayune informado con las movidas de este 17 de diciembre de 2026",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/desayune-informado-con-las-movidas-de-este-17-de-diciembre-de-2026/",
+      "fecha": "2026-12-17T12:35:12+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c2c444c21b450624",
+      "titulo": "\"No solo se va a firmar un acuerdo con EE.UU., sino con El Salvador\"",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/no-solamente-se-va-a-firmar-nuevo-acuerdo-con-ee-uu-sino-tambien-con-el-salvador-4548925",
+      "fecha": "2026-12-17T12:34:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "62457bfa89ceaa7b",
+      "titulo": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+      "fecha": "2026-12-17T12:31:59+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "278034aec21e1eb5",
+      "titulo": "Estos son los compromisos que asumirá Colombia en el acuerdo",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/estos-son-los-compromisos-que-asumira-colombia-en-el-acuerdo-comercial-con-ee-uu-4548898",
+      "fecha": "2026-12-17T12:31:21+00:00",
       "imagen": ""
     }
   ],
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 8
+      "titulares": 7
     },
     {
       "nombre": "El Espectador",
@@ -590,13 +590,13 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 28
+      "titulares": 27
     },
     {
       "nombre": "DW Español",
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "estado": "correcto",
-      "titulares": 19
+      "titulares": 20
     },
     {
       "nombre": "Xataka",
