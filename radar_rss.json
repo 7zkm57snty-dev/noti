@@ -1,6 +1,222 @@
 {
-  "ultima_actualizacion": "2026-12-19T05:08:59.024847+00:00",
+  "ultima_actualizacion": "2026-12-19T10:45:20.612426+00:00",
   "titulares_rss": [
+    {
+      "id": "ada2d2bd2c47f15f",
+      "titulo": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
+      "fecha": "2026-12-19T10:31:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "93f2ed2a401697e6",
+      "titulo": "Notarías ajustarán sus horarios durante Navidad y Año Nuevo",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/notarias-ajustaran-sus-horarios-durante-navidad-y-ano-nuevo-420710",
+      "fecha": "2026-12-19T10:25:07+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "064391c1a65dd468",
+      "titulo": "Trump espera reunirse con el líder norcoreano Kim Jong-un en 2027",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-19T10:07:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0b26f0ec3225a5b0",
+      "titulo": "“No vamos a perder ninguna pelea”: en la mente del agente de la Patrulla Fronteriza que disparó a una mujer de Chicago",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/us/migracion/2026-12-19/no-vamos-a-perder-ninguna-pelea-en-la-mente-del-agente-de-la-patrulla-fronteriza-que-disparo-a-una-mujer-de-chicago.html",
+      "fecha": "2026-12-19T10:05:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fbfc1af7dbce5a8f",
+      "titulo": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6lyw041y30zo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-19T10:04:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "53d97b8d1a1f8ced",
+      "titulo": "La IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+      "fecha": "2026-12-19T10:03:11+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2999ea2af04646e5",
+      "titulo": "La Corte Constitucional alerta de un retroceso en la prevención del desplazamiento forzado en Colombia",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-19/la-corte-constitucional-alerta-de-un-retroceso-en-la-prevencion-del-desplazamiento-forzado-en-colombia.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fd2f5486c19e92be",
+      "titulo": "La Colombia olvidada",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-19/la-colombia-olvidada.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cf8023368bed0cd5",
+      "titulo": "La música electrónica colombiana avanza en busca de otros mundos",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-19/la-electronica-colombiana-avanza-en-busca-de-otros-mundos.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fd90ea253dfaeffa",
+      "titulo": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d30461d02f2794e9",
+      "titulo": "Más cárceles para tapar el fracaso en seguridad",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america/2026-12-19/mas-carceles-para-tapar-el-fracaso-en-seguridad.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e712799e016c16a4",
+      "titulo": "Alicia Bárcena: “La nueva ley ecológica nos da más dientes contra las empresas infractoras”",
+      "categoria": "Economía",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/mexico/2026-12-19/alicia-barcena-la-nueva-ley-ecologica-nos-da-mas-dientes-contras-las-empresas-infractoras.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1e4071dee984aedc",
+      "titulo": "Janeese Lewis George, la nueva alcaldesa que gira a Washington más a la izquierda",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/us/2026-12-19/janeese-lewis-george-la-nueva-alcaldesa-que-gira-a-washington-mas-a-la-izquierda.html",
+      "fecha": "2026-12-19T09:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9247025da0c2acd8",
+      "titulo": "La bestial subida de los precios en la cesta de la compra tras la pandemia, en un mapa",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/bestial-subida-precios-cesta-compra-pandemia-mapa",
+      "fecha": "2026-12-19T09:01:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "36a97e2a17166961",
+      "titulo": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
+      "categoria": "Tecnología",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+      "fecha": "2026-12-19T08:25:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4afee9c2a018625a",
+      "titulo": "El manuscrito que puso a unos monjes en pie de guerra llega a Almagro 868 años después",
+      "categoria": "Internacional",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/manuscrito-que-puso-a-unos-monjes-pie-guerra-llega-a-almagro-868-anos-despues",
+      "fecha": "2026-12-19T07:03:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0b426ffa3e696e39",
+      "titulo": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
+      "categoria": "Tecnología",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
+      "fecha": "2026-12-19T06:52:18+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "04bf403b5656c306",
+      "titulo": "'Somos frutos del baile': Bumbayé 2026 cruza electrónica global y talento local con una apuesta por reducir plásticos",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/somos-frutos-del-baile-bumbaye-2026-cruza-electronica-global-y-talento-local-con-una-apuesta-por-reducir-plasticos-3610593",
+      "fecha": "2026-12-19T06:12:30+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cbe5407c7a5915ad",
+      "titulo": "110 años de una melodía llamada Pereira",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/110-anos-de-una-melodia-llamada-pereira/",
+      "fecha": "2026-12-19T05:52:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cf2ca7eae6a7b20a",
+      "titulo": "El caso Mangione ya tiene su primera condena",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/caja-fuerte/el-caso-mangione-ya-tiene-su-primera-condena-4550551",
+      "fecha": "2026-12-19T05:45:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9281697746289a15",
+      "titulo": "La Cámara de Representantes aprueba la reforma tributaria de De la Espriella con más declarantes de renta y un impuesto a los megarricos",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-19/la-camara-de-representantes-aprueba-la-reforma-tributaria-de-de-la-espriella-con-mas-declarantes-de-renta-y-un-impuesto-a-los-megarricos.html",
+      "fecha": "2026-12-19T05:42:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "472608f1a4fe5ec9",
+      "titulo": "Así quedó la tributaria de Abelardo: cuánto recoge y cuánto le toca a usted",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/silla-nacional/asi-quedo-la-tributaria-de-abelardo-cuanto-recoge-y-cuanto-le-toca-a-usted/",
+      "fecha": "2026-12-19T05:16:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a2b0c9ee77509bda",
+      "titulo": "Lo bueno, lo malo y lo feo de la Ley de rescate",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/lo-bueno-lo-malo-y-lo-feo-de-la-ley-de-rescate/",
+      "fecha": "2026-12-19T05:15:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "94a7a185c8dc4400",
+      "titulo": "¡Volvieron a levantar la copa de campeones los héroes del Deportivo Pereira!",
+      "categoria": "Deportes",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/deportes/volvieron-a-levantar-la-copa-de-campeones-los-heroes-del-deportivo-pereira/",
+      "fecha": "2026-12-19T05:10:30+00:00",
+      "imagen": ""
+    },
     {
       "id": "290fe2363bd214e6",
       "titulo": "Rescatar las finanzas no puede significar renunciar al debate democrático",
@@ -92,20 +308,20 @@
       "imagen": ""
     },
     {
-      "id": "bc1877970ebc59a2",
-      "titulo": "\"Blinka sirve a 45 países en el mundo y proyectamos procesar US$200 millones el próximo año\"",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/blinka-sirve-a-45-paises-en-el-mundo-y-proyectamos-procesar-us-200-millones-el-proximo-ano-4549686",
-      "fecha": "2026-12-19T05:01:49+00:00",
-      "imagen": ""
-    },
-    {
       "id": "045c96d0e814cd35",
       "titulo": "Habrá algún día",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/analisis/gustavo-moreno-montalvo-2565659/habra-algun-dia-4550368",
+      "fecha": "2026-12-19T05:01:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bc1877970ebc59a2",
+      "titulo": "\"Blinka sirve a 45 países en el mundo y proyectamos procesar US$200 millones el próximo año\"",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/blinka-sirve-a-45-paises-en-el-mundo-y-proyectamos-procesar-us-200-millones-el-proximo-ano-4549686",
       "fecha": "2026-12-19T05:01:49+00:00",
       "imagen": ""
     },
@@ -137,20 +353,20 @@
       "imagen": ""
     },
     {
-      "id": "50a2b42efecb214a",
-      "titulo": "Vía libre al verdadero ahorro estatal",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/opinion/editorial/via-libre-al-verdadero-ahorro-estatal-4549681",
-      "fecha": "2026-12-19T05:01:27+00:00",
-      "imagen": ""
-    },
-    {
       "id": "e764482cebce3a50",
       "titulo": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
       "categoria": "Economía",
       "fuente": "La República",
       "url": "https://www.larepublica.co/economia/la-economia-crecio-solo-0-59-anual-en-octubre-por-un-rezago-en-el-agro-y-la-industria-4550333",
+      "fecha": "2026-12-19T05:01:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "50a2b42efecb214a",
+      "titulo": "Vía libre al verdadero ahorro estatal",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/opinion/editorial/via-libre-al-verdadero-ahorro-estatal-4549681",
       "fecha": "2026-12-19T05:01:27+00:00",
       "imagen": ""
     },
@@ -174,7 +390,7 @@
     },
     {
       "id": "524fac0e2c6f9df8",
-      "titulo": "¿Funcionan los dispositivos para mejorar el sueño, en medio de una crisis del descanso?",
+      "titulo": "En medio de una crisis del descanso ¿Dispositivos para mejorar el sueño funcionan?",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/internet-economy/funcionan-los-dispositivos-para-mejorar-el-sueno-en-medio-de-una-crisis-del-descanso-4550147",
@@ -263,20 +479,20 @@
       "imagen": ""
     },
     {
-      "id": "dba921fce7f2f801",
-      "titulo": "Muévelo lanzó su modelo de arrendamiento operativo de vehículos",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/muevelo-lanzo-su-modelo-de-arrendamiento-operativo-de-vehiculos-4550129",
-      "fecha": "2026-12-19T05:01:09+00:00",
-      "imagen": ""
-    },
-    {
       "id": "37788455533af39f",
       "titulo": "Estas son las aseguradoras que ofrecen seguros contra las enfermedades graves",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/finanzas/estas-son-las-aseguradoras-que-ofrecen-seguros-contra-las-enfermedades-graves-4550190",
+      "fecha": "2026-12-19T05:01:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "dba921fce7f2f801",
+      "titulo": "Muévelo lanzó su modelo de arrendamiento operativo de vehículos",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/muevelo-lanzo-su-modelo-de-arrendamiento-operativo-de-vehiculos-4550129",
       "fecha": "2026-12-19T05:01:09+00:00",
       "imagen": ""
     },
@@ -324,222 +540,6 @@
       "url": "https://www.eldiario.com.co/judicial/lo-atacaron-a-tiros-en-el-anden-de-la-casa/",
       "fecha": "2026-12-19T05:00:40+00:00",
       "imagen": ""
-    },
-    {
-      "id": "26aca65787f43cb3",
-      "titulo": "Cayeron por el robo a turistas extranjeros",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/judicial/cayeron-por-el-robo-a-turistas-extranjeros/",
-      "fecha": "2026-12-19T05:00:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "32bf72c30391ceb7",
-      "titulo": "EDUCACIÓN PÚBLICA: UNA DEUDA CON LA IGUALDAD SOCIAL",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/educacion-publica-una-deuda-con-la-igualdad-social/",
-      "fecha": "2026-12-19T05:00:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0228c3b014c7221f",
-      "titulo": "Cuando la Navidad nace entre escombros",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/cuando-la-navidad-nace-entre-escombros/",
-      "fecha": "2026-12-19T05:00:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3b034b1e3156698b",
-      "titulo": "PTAR: mantenemos las alertas",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/ptar-mantenemos-las-alertas/",
-      "fecha": "2026-12-19T05:00:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "470588fb1f1f9dec",
-      "titulo": "Temblor hoy en Colombia | Reportan sismo de magnitud 2,8 en Timaná, Huila, la noche de este viernes 18 de diciembre: epicentro, profundidad y detalles",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-hoy-en-colombia-reportan-sismo-de-magnitud-2-8-en-timana-huila-la-noche-de-este-viernes-18-de-diciembre-epicentro-profundidad-y-detalles-3610578",
-      "fecha": "2026-12-19T03:06:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "26a877d57fcf40d5",
-      "titulo": "🔴 EN VIVO | Terremoto hoy en Colombia 18 de diciembre: último reporte de magnitud y epicentro",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/en-vivo-terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-reporte-420641",
-      "fecha": "2026-12-19T03:04:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8767808d07f65f25",
-      "titulo": "Grupo Aval llama a reforzar seguridad financiera y usar corresponsales en destino",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/grupo-aval-llama-a-reforzar-la-seguridad-financiera-en-fin-de-ano-y-a-usar-corresponsales-en-destino-4550135",
-      "fecha": "2026-12-19T03:02:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "89b48fedadd62287",
-      "titulo": "Creditop llega a medio millón de usuarios con su red de financiación en tiendas",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/creditop-llega-a-medio-millon-de-usuarios-con-su-red-de-financiacion-en-tiendas-4550100",
-      "fecha": "2026-12-19T02:58:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5b23c1766c5f7e31",
-      "titulo": "Feria a la Arena encenderá el fin de año en Cali con cuatro noches de salsa: así celebrará la Arena USC sus dos años",
-      "categoria": "Cali",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/feria-a-la-arena-encendera-el-fin-de-ano-en-cali-con-cuatro-noches-de-salsa-asi-celebrara-la-arena-usc-sus-dos-anos-3610568",
-      "fecha": "2026-12-19T02:55:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "61e498c5805715ce",
-      "titulo": "Buchón de agua y pez león, dos amenazas para la biodiversidad que es necesario controlar",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/buchon-de-agua-y-pez-leon-dos-amenazas-para-la-biodiversidad-que-es-necesario-controlar/",
-      "fecha": "2026-12-19T02:48:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "dbaed9378d7deafc",
-      "titulo": "Juez declara ilegal plan de Trump para retener migrantes en Guantánamo",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/juez-declara-ilegal-plan-de-trump-para-retener-migrantes-en-guantánamo/a-80265456?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-19T02:28:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "37a05d2b1d01bd92",
-      "titulo": "Cali amplía la vacunación gratuita contra el dengue: conozca quiénes pueden acceder y dónde vacunarse",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/vacunacion-gratuita-contra-el-dengue/",
-      "fecha": "2026-12-19T02:16:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "11aebe6234e17067",
-      "titulo": "Simón Gutiérrez, campeón mundial juvenil de MMA: esta es la historia del colombiano",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/simon-gutierrez-colombi-campeon-mundial-mma-en-turquia-420708",
-      "fecha": "2026-12-19T02:13:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5dbc394219d74694",
-      "titulo": "¿Cuándo volverá a funcionar el MIO Cable en Cali? Metro Cali revela su cronograma de reapertura",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/mio-cable-en-cali/",
-      "fecha": "2026-12-19T02:12:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f39db255b02dfcbe",
-      "titulo": "“¡Échenle agua al sol!”: los memes más divertidos del calor que tiene a Colombia sudando",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/echenle-agua-al-sol-memes-divertidos-calor-colombia-bogota-OG45075812",
-      "fecha": "2026-12-19T02:08:58+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b0cb57ffc758f0cc",
-      "titulo": "Cali tendrá cierres viales por la implosión de dos edificios, estas son las vías afectadas",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/implosion-de-edificios-en-cali/",
-      "fecha": "2026-12-19T02:04:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7b2dca9e3c25a5b3",
-      "titulo": "Saade busca salir de prisión antes de su cumpleaños: familia de Nancy Mestre pide al Inpec frenar permiso y denuncia millonaria reparación pendiente",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/saade-busca-salir-de-prision-antes-de-su-cumpleanos-familia-de-nancy-mestre-pide-al-inpec-frenar-permiso-y-denuncia-millonaria-reparacion-pendiente-3610543",
-      "fecha": "2026-12-19T02:01:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7aa8d2767d2e48e0",
-      "titulo": "María Fernanda Cabal alertó por cinco riesgos para la economía colombiana y propuso recortar el gasto público",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/maria-fernanda-cabal-alerto-por-cinco-riesgos-para-la-economia-colombiana-y-propuso-recortar-el-gasto-publico-508637",
-      "fecha": "2026-12-19T01:58:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cbe7a353d8876800",
-      "titulo": "Ley de Rescate Económico en Colombia: estos son los impuestos que podrían subir en 2027 y afectar su bolsillo",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/colombia/ley-de-rescate-economico/",
-      "fecha": "2026-12-19T01:54:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7b2d5af5b5e92dcc",
-      "titulo": "Trump lanza advertencia sobre Cuba: anuncia un cambio \"dramático y positivo\" en los próximos dos años",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/trump-aumenta-presion-sobre-cuba-cambio-dramatico-positivo-dos-anos-420707",
-      "fecha": "2026-12-19T01:38:02+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2cbd00cb2be27f69",
-      "titulo": "'Cali se viste de Salsa' confirma su cartel: cinco referentes del género se presentarán el 26 de diciembre en el Diamante de Béisbol",
-      "categoria": "Cali",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/cali-se-viste-de-salsa-confirma-su-cartel-cinco-referentes-del-genero-se-presentaran-el-26-de-diciembre-en-el-diamante-de-beisbol-3610554",
-      "fecha": "2026-12-19T01:35:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c1d4c6a8ecbd8509",
-      "titulo": "Ejército avanza en compra de seis ‘aviones’ no tripulados en plena escalada terrorista",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/ejercito-avanza-en-compra-de-aviones-no-tripulados-para-vigilar-EG45074550",
-      "fecha": "2026-12-19T01:32:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ad59ec12f8c1b4d5",
-      "titulo": "La pólvora sigue cobrando víctimas en Colombia: ya supera los 570 lesionados, casi 200 son niños",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/polvora-victimas-colombia-570-heridos-200-ninos-menores-LG45074197",
-      "fecha": "2026-12-19T01:25:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2341f586331c09f1",
-      "titulo": "Nuevo impuesto al carbono podría encarecer los fertilizantes: alerta del sector agropecuario",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/gobierno/nuevo-impuesto-al-carbono-podria-encarecer-los-fertilizantes-alerta-del-sector-agropecuario-508636",
-      "fecha": "2026-12-19T01:17:08+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 5
+      "titulares": 4
     },
     {
       "nombre": "El Espectador",
