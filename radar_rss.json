@@ -1,6 +1,366 @@
 {
-  "ultima_actualizacion": "2026-12-19T19:49:54.635490+00:00",
+  "ultima_actualizacion": "2026-12-19T23:00:08.696496+00:00",
   "titulares_rss": [
+    {
+      "id": "0d8c4e9c0fac6b22",
+      "titulo": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6pw4wezp1zjo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-19T22:57:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "da75ee7676ef45fa",
+      "titulo": "El presidente de Uruguay se sumó a las condolencias por la muerte de Luis Landriscina",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-presidente-de-uruguay-se-sumo-a-las-condolencias-por-la-muerte-de-luis-landriscina-4550818",
+      "fecha": "2026-12-19T22:49:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "aa8061f016277b9e",
+      "titulo": "Fuerte terremoto sacudió Turquía en la madrugada: esta fue su magnitud",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/terremoto-turquia-hoy-iran-420761",
+      "fecha": "2026-12-19T22:47:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "537b1b8594e9e92c",
+      "titulo": "El desplome de los bonos argentinos vuelve a seducir a la gestora francesa Carmignac",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-desplome-de-los-bonos-argentinos-vuelve-a-seducir-a-la-gestora-francesa-carmignac-4550809",
+      "fecha": "2026-12-19T22:38:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f963aac638d0e91f",
+      "titulo": "Medios: EE.UU. apunta a agentes rusos por explosiones en Serbia",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/medios-ee-uu-apunta-a-agentes-rusos-por-explosiones-en-serbia/a-80267163?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-19T22:32:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4e18ecb9ef5b145d",
+      "titulo": "La siderúrgica brasileña CSN está en conversaciones con bancos para obtener un préstamo",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/la-siderurgica-brasilena-csn-esta-en-conversaciones-con-bancos-para-obtener-un-prestamo-de-hasta-us-1-000-millones-4550803",
+      "fecha": "2026-12-19T22:29:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "dfb529190252664d",
+      "titulo": "Presidente del Icetex le respondió a Lesly, la joven que estalló ante el Congreso y comparó a la entidad con el “diablo”",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/presidente-icetex-responde-lesly-segura-expulsada-congreso-insultos-OJ45086459",
+      "fecha": "2026-12-19T22:13:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b78e7c90c9dbe4da",
+      "titulo": "Edicto 2do. aviso Melaite Chori Dumasa",
+      "categoria": "Colombia",
+      "fuente": "Chocó 7 días",
+      "url": "https://choco7dias.com/edicto-2do-aviso-melaite-chori-dumasa/",
+      "fecha": "2026-12-19T22:11:23+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "41ba98d6605a4ea5",
+      "titulo": "“Miente” y “tremenda sorpresa”: así se prendió la pelea entre Uribe y congresista verde por impuesto al patrimonio",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/reforma-tributaria-alvaro-uribe-mauricio-toro-centro-democratico-GJ45085627",
+      "fecha": "2026-12-19T22:07:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b922feb185cbdf4a",
+      "titulo": "Centro Democrático pone condiciones para respaldar la Ley de Rescate en la recta final del trámite legislativo",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/reforma-tributaria/centro-democratico-pone-condiciones-para-respaldar-la-ley-de-rescate-en-la-recta-final-del-tramite-legislativo-508664",
+      "fecha": "2026-12-19T22:06:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8e7409065b539250",
+      "titulo": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
+      "categoria": "Cali",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/el-nino-dios-se-anticipo-en-el-instituto-para-ninos-ciegos-y-sordos-del-valle-130-pequenos-festejaron-la-navidad-y-el-cierre-de-ano-en-cali-3610672",
+      "fecha": "2026-12-19T22:06:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1144718fc76f3aed",
+      "titulo": "La JEP imputó a exgobernador del Caquetá por crímenes relacionados con el paramilitarismo",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/jep-imputa-exgobernador-caqueta-paramilitarismo-420755",
+      "fecha": "2026-12-19T21:59:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "26a877d57fcf40d5",
+      "titulo": "🔴 EN VIVO | Terremoto hoy en Colombia 19 de diciembre: último reporte de magnitud y epicentro",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/en-vivo-terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-reporte-420641",
+      "fecha": "2026-12-19T21:55:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a6d3b905634b27d9",
+      "titulo": "SIC lanza advertencia a conjuntos residenciales: no pueden exigirle esto a sus residentes",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/conjuntos-residenciales-sic-reconocimiento-facial-advertencia-420757",
+      "fecha": "2026-12-19T21:48:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d3b41748d443dbe1",
+      "titulo": "Video | Billetes arrojados por un congresista generaron polémica en la Cámara; no es el primer show del representante",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/billetes-hernan-muriel-generan-polemica-congreso-ley-rescate-EJ45084462",
+      "fecha": "2026-12-19T21:39:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6ef3f833cd65b920",
+      "titulo": "Petrolera china invertirá US$400 millones para explotar el Lote 207 en Piura",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/petrolera-china-invertira-us-400-millones-para-explotar-el-lote-207-en-piura-4550799",
+      "fecha": "2026-12-19T21:33:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f35c00444e93bbc1",
+      "titulo": "Francia: autoridades cifran en 73.000 los participantes en protesta",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/francia-autoridades-cifran-en-73-000-los-participantes-en-protesta/a-80267056?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-19T21:33:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "87ca44183f03850a",
+      "titulo": "Confecámaras pide mantener la propuesta sobre tarifas mercantiles en la conciliación de la reforma tributaria",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/reforma-tributaria/confecamaras-pide-mantener-la-propuesta-sobre-tarifas-mercantiles-en-la-conciliacion-de-la-reforma-tributaria-508662",
+      "fecha": "2026-12-19T21:28:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "98c00300bc603462",
+      "titulo": "Vuelve el MIOCable a volar sobre la ladera de Cali: así fueron los arreglos tras cuatro meses de suspensión por el terremoto y así retomó su operación",
+      "categoria": "Cali",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/vuelve-el-miocable-a-volar-sobre-la-ladera-de-cali-asi-fueron-los-arreglos-tras-cuatro-meses-de-suspension-por-el-terremoto-y-asi-retomo-su-operacion-3610662",
+      "fecha": "2026-12-19T21:23:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "72d67e93d0ed1c7a",
+      "titulo": "Banco de España mantiene sin cambios sus previsiones económicas para 2026 y 2027",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-banco-de-espana-mantiene-sin-cambios-sus-previsiones-economicas-para-2026-y-2027-4550797",
+      "fecha": "2026-12-19T21:15:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5f32b00759b067f9",
+      "titulo": "Confianza del consumidor paraguayo se desploma a mínimos de cinco años",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/confianza-del-consumidor-paraguayo-se-desploma-a-minimos-de-cinco-anos-4550790",
+      "fecha": "2026-12-19T20:59:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7234238969c0769c",
+      "titulo": "Ley de Rescate Económico: guía completa de los nuevos impuestos, uno a uno, que vendrán para los colombianos",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/reforma-tributaria-guia-nuevos-impuestos-ley-rescate-fiscal-gobierno-abelardo-FJ45084405",
+      "fecha": "2026-12-19T20:58:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ae967556c015c7c5",
+      "titulo": "A quiénes impacta de verdad el alza del salario mínimo de 2027",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/a-quienes-impacta-de-verdad-el-alza-del-salario-minimo-de-2027/",
+      "fecha": "2026-12-19T20:55:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3ea0eb3b07756695",
+      "titulo": "En noviembre, la demanda de energía aumentó 5,54 % frente a el mismo mes de 2025",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/demanda-de-energia-noviembre-2026-4550791",
+      "fecha": "2026-12-19T20:51:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "241f73a5b32278c6",
+      "titulo": "Cuba advierte que convertirá en un “infierno en la tierra” cualquier agresión de Estados Unidos",
+      "categoria": "Internacional",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/cuba-advierte-que-convertira-en-un-infierno-en-la-tierra-cualquier-agresion-de-estados-unidos/",
+      "fecha": "2026-12-19T20:51:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b2daa9d29938b947",
+      "titulo": "Listos los conciliadores de Senado y Cámara para la reforma tributaria",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/listos-los-conciliadores-de-senado-y-camara-para-la-reforma-tributaria/",
+      "fecha": "2026-12-19T20:47:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f50865994819ef34",
+      "titulo": "¿Por qué el primer ministro de Israel descarta acuerdos con Hamás? Lo acusan de mostrar \"desprecio flagrante\" por la tregua en Gaza",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/hamas-acusa-eisenkot-desafiar-acuerdos-tregua-gaza-trump-420753",
+      "fecha": "2026-12-19T20:44:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8b0c7706cf4c7798",
+      "titulo": "De la Espriella ordena trasladar a Sneyder Pinilla a cárcel de Cómbita: “Aíslelo por completo”",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-sneyder-pinilla-traslado-la-picota-combita-AJ45083636",
+      "fecha": "2026-12-19T20:43:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "70420239ea2e873c",
+      "titulo": "Expareja de Alex Flórez dice que el senador no quiere pagar la matrícula de su hijo; él responde que “cumple sin falta”",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/expareja-alex-florez-dice-senador-no-quiere-pagar-matricula-hijo-responde-PJ45084128",
+      "fecha": "2026-12-19T20:39:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "61b7abf385b82ae1",
+      "titulo": "Grupos armados habrían presionado a toda una vereda para marcharse en Antioquia: 'Tenemos el éxodo de 110 familias sumado al ataque en Anorí'",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/grupos-armados-habrian-presionado-a-toda-una-vereda-para-marcharse-en-antioquia-tenemos-el-exodo-de-110-familias-sumado-al-ataque-en-anori-3610658",
+      "fecha": "2026-12-19T20:36:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e62838d574ec4036",
+      "titulo": "Policía detiene a cientos de personas tras ola de protestas contra el gobierno francés",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/policia-detiene-a-cientos-de-personas-tras-estallido-de-protestas-contra-el-gobierno-en-francia-4550761",
+      "fecha": "2026-12-19T20:29:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d4300eec7520cb89",
+      "titulo": "Video | El golpe a cabecillas que quedaron en Buenaventura luego de caer 'Diego Optra' y 'Mapaya': megatoma ordenada por el presidente De La Espriella",
+      "categoria": "Valle del Cauca",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/asi-cayeron-los-cabecillas-que-quedaron-en-buenaventura-luego-de-caer-diego-optra-y-mapaya-megatoma-ordenada-por-el-presidente-de-la-espriella-3610629",
+      "fecha": "2026-12-19T20:29:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "432527ff95ebc749",
+      "titulo": "Tensión en manifestaciones en Francia en vísperas de Navidad",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/manifestaciones-en-francia-en-visperas-de-navidad-420752",
+      "fecha": "2026-12-19T20:26:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f5ec4898a9200a68",
+      "titulo": "Mario Hernández y Disney cierran su alianza con las raíces del Pacífico",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/mario-hernandez-y-disney-cierran-su-alianza-con-las-raices-del-pacifico-4550758",
+      "fecha": "2026-12-19T20:23:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "eee3be9860f09d2a",
+      "titulo": "Denuncian contratos por $84.000 millones con Foncolombia: son 28 convenios y ninguno tuvo licitación",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/denuncian-contratos-por-84-000-millones-con-foncolombia-son-28-convenios-y-ninguno-tuvo-licitacion-508660",
+      "fecha": "2026-12-19T20:17:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "44e278e1909ffaa6",
+      "titulo": "La ANI proyecta que más de 9,5 millones de pasajeros se movilicen por 14 aeropuertos",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/la-ani-proyecta-que-mas-de-9-5-millones-de-pasajeros-se-movilicen-por-14-aeropuertos-4550751",
+      "fecha": "2026-12-19T20:07:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3a162ed94dc8b621",
+      "titulo": "Díaz-Canel advierte a Estados Unidos que encontrará \"el infierno en la tierra\" si agrede a Cuba",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/cuba-amenaza-con-responder-ante-una-eventual-ofensiva-estadounidense-420750",
+      "fecha": "2026-12-19T20:02:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7445ce328c553e4d",
+      "titulo": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
+      "fecha": "2026-12-19T20:01:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "87564a20a266530a",
+      "titulo": "Por primera vez ruedan buses de TransMilenio en tres tramos de la carrera 68: estas son las estaciones habilitadas",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/por-primera-vez-ruedan-buses-de-transmilenio-en-tres-tramos-de-la-carrera-68-estas-son-las-estaciones-habilitadas-508658",
+      "fecha": "2026-12-19T19:58:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "679dea39245885ea",
+      "titulo": "Colombia registra 589 lesionados por pólvora: 193 son menores de edad y dos niños murieron",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/colombia/colombia-registra-589-lesionados-por-polvora-193-son-menores-de-edad-y-dos-ninos-murieron/",
+      "fecha": "2026-12-19T19:52:05+00:00",
+      "imagen": ""
+    },
     {
       "id": "ec24363cdb8188b0",
       "titulo": "Atentado con explosivo contra empresa acuícola en Campoalegre, Huila: gremio alerta por aumento de amenazas y extorsiones contra productores",
@@ -83,6 +443,15 @@
       "imagen": ""
     },
     {
+      "id": "68d3d2acd2fb40f7",
+      "titulo": "Muse para empresas con nuevas conexiones",
+      "categoria": "Economía",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tecnologia/muse-para-empresas/",
+      "fecha": "2026-12-19T19:00:00+00:00",
+      "imagen": ""
+    },
+    {
       "id": "8e2f9a0e6a9f7fce",
       "titulo": "Ordenan a Anglo cerrar una mina en Chile durante 10 días tras un nuevo derrame",
       "categoria": "Colombia",
@@ -146,15 +515,6 @@
       "imagen": ""
     },
     {
-      "id": "55b2aced95d5f549",
-      "titulo": "Ley de Rescate Fiscal pasa a conciliación tras más de cuatro días de debate en Senado y Cámara",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-pasa-a-conciliacion-tras-mas-de-cuatro-dias-de-debate-en-senado-y-camara-508644",
-      "fecha": "2026-12-19T18:29:01+00:00",
-      "imagen": ""
-    },
-    {
       "id": "427ec0aeee3f5076",
       "titulo": "Bbva apunta a financiar al menos 35% de los planos de infraestructura de México",
       "categoria": "Colombia",
@@ -180,366 +540,6 @@
       "url": "https://www.larepublica.co/economia/alcaldia-anuncio-la-habilitacion-de-los-grupos-tres-cuatro-y-cinco-de-trasnmilenio-de-la-av-68-4550688",
       "fecha": "2026-12-19T18:17:13+00:00",
       "imagen": ""
-    },
-    {
-      "id": "696bafe1925ec1fd",
-      "titulo": "¿Cuándo se jugará la Superliga Betplay Dimayor de Colombia 2027 y quién cierra en casa?",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/superliga-2027-junior-santa-fe-fecha-de-los-partidos-420742",
-      "fecha": "2026-12-19T18:14:37+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5cf9c1fce90fc6c1",
-      "titulo": "Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada",
-      "fecha": "2026-12-19T18:01:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "30fab7312743b328",
-      "titulo": "Aeropuerto Matecaña: tragedia anunciada, millonarias deudas y silencio oficial",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/aeropuerto-matecana-tragedia-anunciada-millonarias-deudas-y-silencio-oficial/",
-      "fecha": "2026-12-19T18:00:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "609edb0bd898ba23",
-      "titulo": "🔴 En vivo: Final Copa Betplay; Once Caldas vs. América de Cali",
-      "categoria": "Cali",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/en-vivo-final-copa-betplay-once-caldas-vs-america-se-define-el-campeon-420739",
-      "fecha": "2026-12-19T18:00:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "92a8b89e2999e568",
-      "titulo": "CRA aplazó hasta julio de 2027 la entrada en vigencia del nuevo marco tarifario de aseo",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/cra-aplazo-hasta-julio-de-2027-la-entrada-en-vigencia-del-nuevo-marco-tarifario-de-aseo-4550674",
-      "fecha": "2026-12-19T18:00:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7e5611de05511338",
-      "titulo": "Rival de Zelensky renuncia de cara a su candidatura a presidencia de Ucrania",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/rival-de-zelensky-renuncia-de-cara-a-su-candidatura-a-presidencia-de-ucrania-4550690",
-      "fecha": "2026-12-19T17:57:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "29bb2954f04c5d4c",
-      "titulo": "Ley de Rescate: Álvaro Uribe y Centro Democrático critican impuesto al patrimonio revivido por la Cámara: “Espanta la riqueza”",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/alvaro-uribe-centro-democratico-critica-impuesto-patrimonio-ley-rescate-KJ45081182",
-      "fecha": "2026-12-19T17:55:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a7b5a3350c8c6fc1",
-      "titulo": "Oposición cuestiona poderes extra de Abelardo para recortar el Estado",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/oposicion-cuestiona-poderes-extra-de-abelardo-para-recortar-el-estado/",
-      "fecha": "2026-12-19T17:40:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a163a9ad93be1a9e",
-      "titulo": "\"No vamos a vivir aquí, hemos comprado para alquilar\": nuevos barrios en el sureste de Madrid, mismos problemas",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/no-vamos-a-vivir-aqui-hemos-comprado-para-alquilar-nuevos-barrios-sureste-madrid-mismos-problemas",
-      "fecha": "2026-12-19T17:31:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "829f1a29e0f53a2c",
-      "titulo": "Rumania acusa a Rusia de ataques a tres buques en el mar Negro",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/rumania-acusa-a-rusia-de-ataques-a-tres-buques-en-el-mar-negro/a-80266793?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-19T17:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cdad83e716a525d4",
-      "titulo": "Mangione recibe 35 años de prisión por el asesinato del director de UnitedHealth",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/mangione-recibe-35-anos-de-prision-por-el-asesinato-del-director-ejecutivo-de-unitedhealth-4550679",
-      "fecha": "2026-12-19T17:29:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "01c1556ebde86e7c",
-      "titulo": "4x1.000 tendría cambios en Colombia: así funcionaría la nueva exención",
-      "categoria": "Colombia",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/4x1000-exencion-fiscal-cambios-ley-rescate-reforma-tributaria-420736",
-      "fecha": "2026-12-19T17:28:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b80f035d96fc2eae",
-      "titulo": "Yo no odio la Navidad pero Vigo me ha obligado a hacerlo",
-      "categoria": "Deportes",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/opinion/yo-no-odio-navidad-vigo-me-ha-obligado-a-hacerlo",
-      "fecha": "2026-12-19T17:01:11+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "06be95c903b79c48",
-      "titulo": "El Cybertruck de Tesla tiene un nuevo y potente modo, ser un auto coleccionable",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/el-cybertruck-de-tesla-tiene-un-nuevo-y-potente-modo-coleccionable-4550673",
-      "fecha": "2026-12-19T17:00:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f302b716c4030900",
-      "titulo": "Andeg apoyó la decisión de cobrar una sobretasa de $25,25 en la factura de energía",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/andeg-apoya-la-decision-de-cobrar-sobretasa-de-25-25-de-energia-4550641",
-      "fecha": "2026-12-19T16:43:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9fbfa42f59a161e1",
-      "titulo": "Aplazan hasta julio de 2027 la entrada en vigor del nuevo marco tarifario del servicio público de aseo en Colombia",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/aplazan-hasta-julio-de-2027-la-entrada-en-vigor-del-nuevo-marco-tarifario-del-servicio-publico-de-aseo-en-colombia-508653",
-      "fecha": "2026-12-19T16:42:53+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0203c50dd6bbdee2",
-      "titulo": "Autoridades realizaron explosiones controladas de cilindros que estaban en vía de Norte de Santander: esto es lo que se sabe",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/autoridades-realizaron-explosiones-controladas-de-cilindros-que-estaban-en-via-de-norte-de-santander-esto-es-lo-que-se-sabe-3610630",
-      "fecha": "2026-12-19T16:42:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d4300eec7520cb89",
-      "titulo": "Video | El golpe a cabecillas que quedaron en Buenaventura luego de caer 'Diego Optra' y 'Mapaya': megatoma ordenada por el presidente De La Espriella",
-      "categoria": "Valle del Cauca",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/asi-cayeron-los-cabecillas-que-quedaron-en-buenaventura-luego-de-caer-diego-optra-y-mapaya-megatoma-ordenada-por-el-presidente-de-la-espriella-3610629",
-      "fecha": "2026-12-19T16:34:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e1684a0296a8a6b0",
-      "titulo": "Corea del Norte abolió los impuestos en 1974, así que Kim Jong-un ha encontrado otra fuente para financiar 10 barcos de guerra en cinco años: el móvil de sus ciudadanos",
-      "categoria": "Internacional",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos",
-      "fecha": "2026-12-19T16:31:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "15c2c6df19f7ed96",
-      "titulo": "Ideam advierte por altas temperaturas en Colombia este fin de semana: así estará el clima en Bogotá",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/ideam-advierte-por-altas-temperaturas-en-colombia-este-fin-de-semana-asi-estara-el-clima-en-bogota-508652",
-      "fecha": "2026-12-19T16:30:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8070d30b9f667586",
-      "titulo": "La ONU extiende un año más la misión de paz en RDC",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/la-onu-extiende-un-año-más-la-misión-de-paz-en-rdc/a-80266779?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-19T16:28:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cf085b1f9dabf08e",
-      "titulo": "Senado convocó a sesión el domingo para avanzar en conciliación de la Ley de Rescate",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/senado-convoco-a-sesion-el-domingo-para-avanzar-en-la-conciliacion-de-la-ley-de-rescate-4550647",
-      "fecha": "2026-12-19T16:23:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7f310e33c1512172",
-      "titulo": "BUNDESLIGA: escuche el partido RB Leipzig vs. Borussia Dortmund",
-      "categoria": "Deportes",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/bundesliga-escuche-el-partido-rb-leipzig-vs-borussia-dortmund/a-80266780?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-19T16:17:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a96777a1e989a5ec",
-      "titulo": "Hallan sin vida a colombiana de 39 años en un río de España: esto se sabe del caso",
-      "categoria": "Colombia",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/colombiana-hallada-sin-vida-espana-rio-urmea-420731",
-      "fecha": "2026-12-19T15:53:01+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a2b0c9ee77509bda",
-      "titulo": "Lo bueno, lo malo y lo feo de la Ley de rescate",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/lo-bueno-lo-malo-y-lo-feo-de-la-ley-de-rescate/",
-      "fecha": "2026-12-19T15:44:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1d82ebfddc6536d2",
-      "titulo": "Cámara de Representantes revivió impuesto al patrimonio eliminado por Senado",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/camara-de-representantes-revivio-impuesto-al-patrimonio-eliminado-por-senado/",
-      "fecha": "2026-12-19T15:40:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "45cf7926f1bbf5f1",
-      "titulo": "Encontraron sin vida a una niña indígena de 2 años que estaba desaparecida en Dabeiba, Antioquia: fue hallada en un río; esto se sabe",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/que-le-sucedio-a-marly-la-nina-indigena-de-2-anos-desaparecida-en-dabeiba-antioquia-fue-encontrada-sin-vida-en-un-rio-3610615",
-      "fecha": "2026-12-19T15:36:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "48e6f9dd03e4ce54",
-      "titulo": "“Duramos meses durmiendo desnudos”: colombo-venezolano cuenta cómo fue pasar cinco años preso en Venezuela",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/1-colombiano-relata-cinco-anos-de-torturas-durante-su-cautiverio-en-venezuela-420726",
-      "fecha": "2026-12-19T15:35:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1753f1a1d186f7bb",
-      "titulo": "Comer mejor o 2.000 pasos más al día: si solo pudieras mejorar una cosa, la ciencia tiene una candidata",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/dieta-ejercicio-ciencia-sugiere-que-pesa-para-vivir-anos",
-      "fecha": "2026-12-19T15:31:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6f2c233b066b6b0e",
-      "titulo": "La exfiscal Angélica Monsalve fue trasladada a una cárcel de máxima seguridad",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/exfiscal-angelica-monsalve-trasladada-carcel-maxima-seguridad-PG45079017",
-      "fecha": "2026-12-19T15:27:57+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bee242c88b011457",
-      "titulo": "China advierte a Japón sobre las líneas rojas en Taiwán",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/china-advierte-a-japón-sobre-las-líneas-rojas-en-taiwán/a-80265952?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-19T15:18:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "667ba72f36637210",
-      "titulo": "¿Qué tanto influyó el aumento del salario mínimo en la decisión del Banco de la República de subir las tasas?",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/que-tanto-influyo-el-aumento-del-salario-minimo-en-la-decision-del-banco-de-la-republica-de-subir-las-tasas-508649",
-      "fecha": "2026-12-19T15:07:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e030f5bbd1675854",
-      "titulo": "¿Por qué Venezuela pide en extradición a Angélica Monsalve? Esta es la denuncia en su contra",
-      "categoria": "Internacional",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/angelica-monsalve-extradicion-venezuela-caso-fiscalia-general-de-la-nacion-420729",
-      "fecha": "2026-12-19T15:04:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1f484ef0d0288a6d",
-      "titulo": "Vuelo de Latam Cúcuta-Bogotá: revelan qué provocó la emergencia y por qué se activaron las máscaras de oxígeno",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/vuelo-de-latam-cucuta-bogota-causa-de-la-emergencia-aerea-420722",
-      "fecha": "2026-12-19T15:03:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8fde066e5562afb8",
-      "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
-      "fecha": "2026-12-19T15:01:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "42f0a49f3b7c691e",
-      "titulo": "La UE prohibirá en 2027 vender champús, geles y otros cosméticos con aclarado que contengan ciertos microplásticos",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/ue-prohibira-2027-vender-champus-geles-otros-cosmeticos-aclarado-que-contengan-ciertos-microplasticos",
-      "fecha": "2026-12-19T14:45:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "020b72ee2942ae73",
-      "titulo": "Siria y Nepal: ONU debe investigar ataque israelí que dejó 4 muertos",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/siria-y-nepal-onu-debe-investigar-ataque-israelí-que-dejó-4-muertos/a-80266557?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-19T14:37:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "59dbc0377a94fe0a",
-      "titulo": "Con alza del salario mínimo para 2027, mipymes podrían perder hasta 49,5 % de sus utilidades, dice nuevo análisis",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/empleo/con-alza-del-salario-minimo-para-2027-mipymes-podrian-perder-hasta-49-5-de-sus-utilidades-dice-nuevo-analisis-508646",
-      "fecha": "2026-12-19T14:35:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fcca3f0c69858e2b",
-      "titulo": "Las herramientas tecnológicas que se están usando para el aseo navideño",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/internet-economy/las-herramientas-tecnologicas-que-se-estan-usando-para-el-aseo-navideno-4550629",
-      "fecha": "2026-12-19T14:35:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3e40eacd77bc11bc",
-      "titulo": "Presidenta de la Andi reconoce que acuerdo comercial con EE. UU. anticiparía eliminación de los aranceles al arroz",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/agro/presidenta-de-la-andi-reconoce-que-acuerdo-comercial-con-ee-uu-anticiparia-eliminacion-de-los-aranceles-al-arroz-508647",
-      "fecha": "2026-12-19T14:34:48+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 6
+      "titulares": 5
     },
     {
       "nombre": "El Espectador",
@@ -632,7 +632,7 @@
       "nombre": "La FM Internacional",
       "url": "https://www.lafm.com.co/rss/internacional.xml",
       "estado": "correcto",
-      "titulares": 18
+      "titulares": 20
     },
     {
       "nombre": "La FM Actualidad",
