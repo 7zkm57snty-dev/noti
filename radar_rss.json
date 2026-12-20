@@ -1,13 +1,229 @@
 {
-  "ultima_actualizacion": "2026-12-20T01:55:07.338423+00:00",
+  "ultima_actualizacion": "2026-12-20T08:08:25.264190+00:00",
   "titulares_rss": [
+    {
+      "id": "6c851fdf0226cef6",
+      "titulo": "Ucrania lanza ataque con drones y misiles contra el puente de Kerch",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/ucrania-lanza-ataque-con-drones-y-misiles-contra-el-puente-de-kerch/a-80267414?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-20T07:59:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b33cfd3262dd6e69",
+      "titulo": "Noches de Feria 2026: El InterContinental Cali vuelve a ser el epicentro del lujo, la salsa y la tradición decembrina",
+      "categoria": "Cali",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/noches-de-feria-2026-el-intercontinental-cali-vuelve-a-ser-el-epicentro-del-lujo-la-salsa-y-la-tradicion-decembrina-3610720",
+      "fecha": "2026-12-20T07:06:20+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6e1f40c4eafa3388",
+      "titulo": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+      "fecha": "2026-12-20T07:02:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1811ae3479ca0a19",
+      "titulo": "Canarias busca electricidad a 3.000 metros bajo tierra: Tenerife ya ha encontrado fluidos a 150 grados",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados",
+      "fecha": "2026-12-20T07:01:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8d47db99f981c007",
+      "titulo": "Claves políticas de una tributaria que acercó al gobierno y al Congreso",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/silla-nacional/claves-politicas-de-una-tributaria-que-acerco-al-gobierno-y-al-congreso/",
+      "fecha": "2026-12-20T06:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "555eb79165bcf91e",
+      "titulo": "Carta de Santa al Niño Dios 2026",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/analisis/ramiro-santa-513971/carta-de-santa-al-nino-dios-2026-4550645",
+      "fecha": "2026-12-20T05:03:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "16089fc5f41cebbd",
+      "titulo": "¿Qué países tendrán más días festivos en 2027? Así queda el calendario mundial",
+      "categoria": "Deportes",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/que-paises-tendran-mas-dias-festivos-en-2027-asi-queda-el-calendario-mundial-4550784",
+      "fecha": "2026-12-20T05:02:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "de182556e1491913",
+      "titulo": "Guatemala, La Paz y Los Ángeles, entre los destinos más buscados para viajar en 2027",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/guatemala-la-paz-y-los-angeles-entre-los-destinos-mas-buscados-para-viajar-en-2027-4550885",
+      "fecha": "2026-12-20T05:01:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "caf8260a8026aa7f",
+      "titulo": "Musk, Altman, Amodei y Huang, los líderes tecnológicos de cara a 2027",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/musk-altman-amodei-y-huang-los-lideres-tecnologicos-de-cara-a-2027-4550807",
+      "fecha": "2026-12-20T05:01:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b0aa53c920967a28",
+      "titulo": "Los datos curiosos de la industria aérea mundial ad portas de cierre de año",
+      "categoria": "Deportes",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/los-datos-curiosos-de-la-industria-aerea-mundial-ad-portas-de-cierre-de-ano-4550846",
+      "fecha": "2026-12-20T05:01:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c437816b7d9e6e22",
+      "titulo": "¿Indeciso por la cena de Navidad? Así se prepara el lomo con salsa de ciruelas",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/recetas-para-la-cena-de-navidad-4550839",
+      "fecha": "2026-12-20T05:01:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2ac16927375c2392",
+      "titulo": "Colombia en el top 15 de mercados más grandes de Airbnb con 100.000 anuncios",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/colombia-en-el-top-15-de-mercados-mas-grandes-de-airbnb-100-000-anuncios-4550802",
+      "fecha": "2026-12-20T05:01:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1abf301b26b5edd3",
+      "titulo": "El mundo se transforma con menos nacimientos, ciudades grandes y cambios económicos",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-mundo-se-transforma-con-menos-nacimientos-ciudades-grandes-y-cambios-economicos-4550757",
+      "fecha": "2026-12-20T05:01:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "68b542f639b0c895",
+      "titulo": "Tendencias y predicciones de viaje para el próximo año según Booking.com",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/ocio/tendencias-y-predicciones-de-viaje-para-el-proximo-ano-segun-booking-com-4550827",
+      "fecha": "2026-12-20T05:01:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b733904e1e533586",
+      "titulo": "La IA, la geopolítica y El Niño marcarán las tendencias económicas de 2027",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/la-ia-la-geopolitica-y-el-nino-marcaran-las-tendencias-economicas-de-2027-4550766",
+      "fecha": "2026-12-20T05:01:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e799937d3b2c37da",
+      "titulo": "Nueve años celebrando su cumpleaños en el cielo: el mensaje de un padre para su hijo",
+      "categoria": "Colombia",
+      "fuente": "La Patria — Caldas",
+      "url": "https://www.lapatria.com/galerias/nueve-anos-celebrando-su-cumpleanos-en-el-cielo-el-mensaje-de-un-padre-para-su-hijo",
+      "fecha": "2026-12-20T05:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9fc41c865ff98173",
+      "titulo": "Laura Gómez y Carlos José Castro Ruiz sellaron su historia de amor en la parroquia San Pío X",
+      "categoria": "Colombia",
+      "fuente": "La Patria — Caldas",
+      "url": "https://www.lapatria.com/galerias/laura-gomez-y-carlos-jose-castro-ruiz-sellaron-su-historia-de-amor-en-la-parroquia-san-pio",
+      "fecha": "2026-12-20T05:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b8c982d82f3cf663",
+      "titulo": "Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-20T04:54:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8a7a6ede25624973",
+      "titulo": "Nueve personas ejecutadas en Jordania por cargos de terrorismo",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/nueve-personas-ejecutadas-en-jordania-por-cargos-de-terrorismo/a-80267285?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-20T04:13:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c084fea16f40ced7",
+      "titulo": "Inzá, el pueblo bajo fuego, drones y zozobra en el Cauca: así fue la madrugada en que la fiesta acabó en caos y llegaron dos niños al mundo",
+      "categoria": "Internacional",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/inza-el-pueblo-bajo-fuego-drones-y-zozobra-en-el-cauca-asi-fue-la-madrugada-en-que-la-fiesta-acabo-en-caos-y-nacieron-dos-vidas-3610643",
+      "fecha": "2026-12-20T04:05:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b27e1c17573a634c",
+      "titulo": "El terremoto que fracturó medio país: cuatro meses entre dolor y esperanza",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-terremoto-que-fracturo-medio-pais-cuatro-meses-entre-dolor-y-esperanza-3610666",
+      "fecha": "2026-12-20T04:01:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "17c3773df7cff169",
+      "titulo": "Tres personas sobrevivieron a ataque de EE. UU. a narcolancha en el Pacífico, ¿por qué siguen ocurriendo?",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/bombardeo-narcolancha-estados-unidos-colombia-sobrevivientes-narcotrafico-EJ45088286",
+      "fecha": "2026-12-20T03:06:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1a1e884b6cded2f4",
+      "titulo": "Los otros hechos que fueron noticia en el país",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/los-otros-hechos-que-fueron-noticia-en-el-pais-3610654",
+      "fecha": "2026-12-20T03:05:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "dd1ba00ec4336bab",
+      "titulo": "EE.UU. atacó otra lancha en el Pacífico y tres personas sobrevivieron",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/ee-uu-atacó-otra-lancha-en-el-pacífico-y-tres-personas-sobrevivieron/a-80267235?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-20T02:24:00+00:00",
+      "imagen": ""
+    },
     {
       "id": "11e6add627e54c90",
       "titulo": "El Presidente de la República pidió respeto por la Policía Nacional tras choque entre alcaldesa de San Onofre y uniformados, en carretera de Sucre",
       "categoria": "Colombia",
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-presidente-de-la-republica-pidio-respeto-por-la-policia-nacional-tras-choque-entre-alcaldesa-de-san-onofre-y-uniformados-en-carretera-de-sucre-3610688",
-      "fecha": "2026-12-20T01:42:48+00:00",
+      "fecha": "2026-12-20T01:59:02+00:00",
       "imagen": ""
     },
     {
@@ -17,6 +233,24 @@
       "fuente": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-alcaldesa-san-onofre-sucre-policias-OJ45087944",
       "fecha": "2026-12-20T01:42:47+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "77473c5f92ae5ce0",
+      "titulo": "Once Caldas gana la Copa BetPlay 2026: premio y torneo internacional que jugará en 2027",
+      "categoria": "Cali",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/once-caldas-campeon-copa-betplay-2026-premio-y-jugara-copa-sudamericana-420765",
+      "fecha": "2026-12-20T01:38:20+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e13ee37b7e9ac78e",
+      "titulo": "“Por cada cuatro pesos para la reconstrucción, tengo uno”: Luis Felipe Henao, gerente del Fondo Milagro responde por su gestión",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/luis-felipe-henao-gerente-del-fondo-milagro-responde-por-su-gestion-recursos-disponibles-reconstruccion-terremoto-AJ45086996",
+      "fecha": "2026-12-20T01:05:00+00:00",
       "imagen": ""
     },
     {
@@ -173,15 +407,6 @@
       "imagen": ""
     },
     {
-      "id": "b78e7c90c9dbe4da",
-      "titulo": "Edicto 2do. aviso Melaite Chori Dumasa",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/edicto-2do-aviso-melaite-chori-dumasa/",
-      "fecha": "2026-12-19T22:11:23+00:00",
-      "imagen": ""
-    },
-    {
       "id": "41ba98d6605a4ea5",
       "titulo": "“Miente” y “tremenda sorpresa”: así se prendió la pelea entre Uribe y congresista verde por impuesto al patrimonio",
       "categoria": "Colombia",
@@ -315,231 +540,6 @@
       "url": "https://www.elcolombiano.com/colombia/reforma-tributaria-guia-nuevos-impuestos-ley-rescate-fiscal-gobierno-abelardo-FJ45084405",
       "fecha": "2026-12-19T20:58:09+00:00",
       "imagen": ""
-    },
-    {
-      "id": "ae967556c015c7c5",
-      "titulo": "A quiénes impacta de verdad el alza del salario mínimo de 2027",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/a-quienes-impacta-de-verdad-el-alza-del-salario-minimo-de-2027/",
-      "fecha": "2026-12-19T20:55:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3ea0eb3b07756695",
-      "titulo": "En noviembre, la demanda de energía aumentó 5,54 % frente a el mismo mes de 2025",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/demanda-de-energia-noviembre-2026-4550791",
-      "fecha": "2026-12-19T20:51:42+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "241f73a5b32278c6",
-      "titulo": "Cuba advierte que convertirá en un “infierno en la tierra” cualquier agresión de Estados Unidos",
-      "categoria": "Internacional",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/cuba-advierte-que-convertira-en-un-infierno-en-la-tierra-cualquier-agresion-de-estados-unidos/",
-      "fecha": "2026-12-19T20:51:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b2daa9d29938b947",
-      "titulo": "Listos los conciliadores de Senado y Cámara para la reforma tributaria",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/listos-los-conciliadores-de-senado-y-camara-para-la-reforma-tributaria/",
-      "fecha": "2026-12-19T20:47:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f50865994819ef34",
-      "titulo": "¿Por qué el primer ministro de Israel descarta acuerdos con Hamás? Lo acusan de mostrar \"desprecio flagrante\" por la tregua en Gaza",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/hamas-acusa-eisenkot-desafiar-acuerdos-tregua-gaza-trump-420753",
-      "fecha": "2026-12-19T20:44:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8b0c7706cf4c7798",
-      "titulo": "De la Espriella ordena trasladar a Sneyder Pinilla a cárcel de Cómbita: “Aíslelo por completo”",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/gobierno-abelardo-de-la-espriella-sneyder-pinilla-traslado-la-picota-combita-AJ45083636",
-      "fecha": "2026-12-19T20:43:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "70420239ea2e873c",
-      "titulo": "Expareja de Alex Flórez dice que el senador no quiere pagar la matrícula de su hijo; él responde que “cumple sin falta”",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/expareja-alex-florez-dice-senador-no-quiere-pagar-matricula-hijo-responde-PJ45084128",
-      "fecha": "2026-12-19T20:39:39+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "61b7abf385b82ae1",
-      "titulo": "Grupos armados habrían presionado a toda una vereda para marcharse en Antioquia: 'Tenemos el éxodo de 110 familias sumado al ataque en Anorí'",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/grupos-armados-habrian-presionado-a-toda-una-vereda-para-marcharse-en-antioquia-tenemos-el-exodo-de-110-familias-sumado-al-ataque-en-anori-3610658",
-      "fecha": "2026-12-19T20:36:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e62838d574ec4036",
-      "titulo": "Policía detiene a cientos de personas tras ola de protestas contra el gobierno francés",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/policia-detiene-a-cientos-de-personas-tras-estallido-de-protestas-contra-el-gobierno-en-francia-4550761",
-      "fecha": "2026-12-19T20:29:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d4300eec7520cb89",
-      "titulo": "Video | El golpe a cabecillas que quedaron en Buenaventura luego de caer 'Diego Optra' y 'Mapaya': megatoma ordenada por el presidente De La Espriella",
-      "categoria": "Valle del Cauca",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/asi-cayeron-los-cabecillas-que-quedaron-en-buenaventura-luego-de-caer-diego-optra-y-mapaya-megatoma-ordenada-por-el-presidente-de-la-espriella-3610629",
-      "fecha": "2026-12-19T20:29:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "432527ff95ebc749",
-      "titulo": "Tensión en manifestaciones en Francia en vísperas de Navidad",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/manifestaciones-en-francia-en-visperas-de-navidad-420752",
-      "fecha": "2026-12-19T20:26:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f5ec4898a9200a68",
-      "titulo": "Mario Hernández y Disney cierran su alianza con las raíces del Pacífico",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/mario-hernandez-y-disney-cierran-su-alianza-con-las-raices-del-pacifico-4550758",
-      "fecha": "2026-12-19T20:23:48+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "eee3be9860f09d2a",
-      "titulo": "Denuncian contratos por $84.000 millones con Foncolombia: son 28 convenios y ninguno tuvo licitación",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/gobierno/denuncian-contratos-por-84-000-millones-con-foncolombia-son-28-convenios-y-ninguno-tuvo-licitacion-508660",
-      "fecha": "2026-12-19T20:17:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "44e278e1909ffaa6",
-      "titulo": "La ANI proyecta que más de 9,5 millones de pasajeros se movilicen por 14 aeropuertos",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/la-ani-proyecta-que-mas-de-9-5-millones-de-pasajeros-se-movilicen-por-14-aeropuertos-4550751",
-      "fecha": "2026-12-19T20:07:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3a162ed94dc8b621",
-      "titulo": "Díaz-Canel advierte a Estados Unidos que encontrará \"el infierno en la tierra\" si agrede a Cuba",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/cuba-amenaza-con-responder-ante-una-eventual-ofensiva-estadounidense-420750",
-      "fecha": "2026-12-19T20:02:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7445ce328c553e4d",
-      "titulo": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
-      "fecha": "2026-12-19T20:01:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "87564a20a266530a",
-      "titulo": "Por primera vez ruedan buses de TransMilenio en tres tramos de la carrera 68: estas son las estaciones habilitadas",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/infraestructura/por-primera-vez-ruedan-buses-de-transmilenio-en-tres-tramos-de-la-carrera-68-estas-son-las-estaciones-habilitadas-508658",
-      "fecha": "2026-12-19T19:58:01+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "679dea39245885ea",
-      "titulo": "Colombia registra 589 lesionados por pólvora: 193 son menores de edad y dos niños murieron",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/noticias/colombia/colombia-registra-589-lesionados-por-polvora-193-son-menores-de-edad-y-dos-ninos-murieron/",
-      "fecha": "2026-12-19T19:52:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec24363cdb8188b0",
-      "titulo": "Atentado con explosivo contra empresa acuícola en Campoalegre, Huila: gremio alerta por aumento de amenazas y extorsiones contra productores",
-      "categoria": "Cali",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/atentado-con-explosivo-contra-empresa-acuicola-en-campoalegre-huila-gremio-alerta-por-aumento-de-amenazas-y-extorsiones-contra-productores-3610657",
-      "fecha": "2026-12-19T19:45:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5ccd65878a767643",
-      "titulo": "Ley de rescate fiscal: Presidente tendría 6 meses para fusionar ministerios, entidades y reorganizar el Estado",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-presidente-tendria-6-meses-para-fusionar-ministerios-entidades-y-reorganizar-el-estado-508659",
-      "fecha": "2026-12-19T19:43:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5530940dd74d4438",
-      "titulo": "Cuba Libre",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/opinion/cuba-libre/",
-      "fecha": "2026-12-19T19:40:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c5cd0caae95c2a9e",
-      "titulo": "Colombia es el segundo productor de açaí del mundo: su participación en un mercado de US$1.900 millones",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/agro/colombia-es-el-segundo-productor-de-acai-del-mundo-su-participacion-en-un-mercado-de-us-1-900-millones-508656",
-      "fecha": "2026-12-19T19:19:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3f7cf46dad9f65a5",
-      "titulo": "Pólvora en Bogotá: descubren más de 60 kilos ocultos en una piñatería",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/autoridades-descubren-polvora-escondida-centro-bogota-420746",
-      "fecha": "2026-12-19T19:04:56+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "af5dbf00cd06df8e",
-      "titulo": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre",
-      "fecha": "2026-12-19T19:01:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5a10341eb19054b9",
-      "titulo": "Las lluvias en Ecuador dejan más de 74 fallecidos y cerca de 142.000 damnificados",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/las-lluvias-en-ecuador-dejan-mas-de-74-fallecidos-y-cerca-de-142-000-damnificados-4550722",
-      "fecha": "2026-12-19T19:00:54+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -590,7 +590,7 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 26
+      "titulares": 27
     },
     {
       "nombre": "DW Español",
@@ -656,14 +656,16 @@
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "correcto",
-      "titulares": 35
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "El feed no contiene entradas."
     },
     {
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
-      "estado": "correcto",
-      "titulares": 10
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "415 Client Error: Unsupported Media Type for url: https://choco7dias.com/feed/"
     },
     {
       "nombre": "La Patria — Caldas",
