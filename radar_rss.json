@@ -1,13 +1,319 @@
 {
-  "ultima_actualizacion": "2026-12-20T18:51:30.546781+00:00",
+  "ultima_actualizacion": "2026-12-20T22:22:11.354418+00:00",
   "titulares_rss": [
+    {
+      "id": "1604d0f1b4dddfba",
+      "titulo": "Anglo American acató orden de detener mina chilena de cobre Los Bronces",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/anglo-american-acato-orden-de-detener-mina-chilena-de-cobre-los-bronces-4551030",
+      "fecha": "2026-12-20T22:15:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c4819387df113607",
+      "titulo": "ANDI pide al Congreso mantener eliminación del impuesto al patrimonio en la reforma tributaria",
+      "categoria": "Colombia",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/andi-pide-eliminar-impuesto-patrimonio-conciliacion-ley-rescate-economico-420807",
+      "fecha": "2026-12-20T22:13:40+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f0030267d356c33a",
+      "titulo": "Crece misterio por muerte de niña indígena en Antioquia: ofrecen $ 200 millones, mientras otra menor de la zona y de mismo apellido sigue desaparecida",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/crece-misterio-por-muerte-de-nina-indigena-en-antioquia-ofrecen-200-millones-mientras-otra-menor-de-la-zona-y-de-mismo-apellido-sigue-desaparecida-3610777",
+      "fecha": "2026-12-20T22:09:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "452e8dab50dcc6de",
+      "titulo": "Ucrania asegura US$3.150 millones de Canadá para el presupuesto de 2027",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/ucrania-asegura-us-3-150-millones-de-canada-para-el-presupuesto-de-2027-dice-zelenski-4551016",
+      "fecha": "2026-12-20T22:08:45+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "96beedb6423583ea",
+      "titulo": "Senado de EE.UU. aprueba ley de control de exportaciones ante temor sobre Nvidia",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/senado-de-ee-uu-aprueba-ley-de-control-de-exportaciones-ante-preocupaciones-sobre-nvidia-4551008",
+      "fecha": "2026-12-20T22:02:53+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d22b62f8b31c85e5",
+      "titulo": "Caputo aclara que el swap de Argentina con EE.UU. no se usará para recompras de deuda",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/caputo-aclara-que-el-swap-de-argentina-con-ee-uu-no-se-usara-para-recompras-de-deuda-4551000",
+      "fecha": "2026-12-20T21:47:56+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2fa21b63a1bf3403",
+      "titulo": "Estos son los primeros jugadores que saldrán de América tras perder la final de Copa Betplay",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/jugadores-que-saldran-america-perder-final-copa-betplay-420808",
+      "fecha": "2026-12-20T21:44:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "aa818ba59b6ff849",
+      "titulo": "Masacre en Risaralda: los asesinos llegaron en moto y con armas largas, luego obligaron a sus víctimas a acostarse en el piso",
+      "categoria": "Deportes",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/masacre-en-risaralda-los-asesinos-llegaron-en-moto-y-con-armas-largas-luego-obligaron-a-sus-victimas-a-acostarse-en-el-piso-3610780",
+      "fecha": "2026-12-20T21:39:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "59a49632e26cbff1",
+      "titulo": "La Andi pide sacar el impuesto al patrimonio de la ley fiscal por su impacto sobre la inversión empresarial",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/la-andi-pide-sacar-el-impuesto-al-patrimonio-de-la-ley-fiscal-por-su-impacto-sobre-la-inversion-empresarial-508695",
+      "fecha": "2026-12-20T21:36:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "446fb9660963a6b5",
+      "titulo": "EEUU: Senado aprueba control a venta de chips tras escándalo de Nvidia",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/eeuu-senado-aprueba-control-a-venta-de-chips-tras-escándalo-de-nvidia/a-80268587?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-20T21:36:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7e3b557f04bda6bf",
+      "titulo": "Andi pide que en conciliación de Ley de Rescate se elimine el impuesto a patrimonio",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/impuesto-al-patrimonio-4550991",
+      "fecha": "2026-12-20T21:34:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0635b55f26ca18a2",
+      "titulo": "Chocolate Sol 'pide disculpas' por exceso de sol en Bogotá: así convirtió el clima en una estrategia de marketing",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/chocolate-sol-pide-disculpas-por-exceso-de-sol-en-bogota-asi-convirto-el-clima-en-una-estrategia-de-marketing-508693",
+      "fecha": "2026-12-20T21:15:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f578283ebbdd5ee1",
+      "titulo": "Plan de vivienda de Bogotá suma 42.000 subsidios y la Alcaldía busca ampliar la cobertura el próximo año",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/plan-de-vivienda-de-bogota-suma-42-000-subsidios-y-la-alcaldia-busca-ampliar-la-cobertura-el-proximo-ano-508694",
+      "fecha": "2026-12-20T21:14:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fdb0967a8f0d085c",
+      "titulo": "Hutíes reivindican ataques contra puertos e instalaciones sauditas",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/hutíes-reivindican-ataques-contra-puertos-e-instalaciones-sauditas/a-80268479?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-20T21:01:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fcc38cb5a8074358",
+      "titulo": "Fertilizantes quedarían por fuera del impuesto al carbono: Minagricultura anunció acuerdo con congresistas",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/agro/fertilizantes-quedarian-por-fuera-del-impuesto-al-carbono-minagricultura-anuncio-acuerdo-con-congresistas-508692",
+      "fecha": "2026-12-20T20:51:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c011f76edf95b4b1",
+      "titulo": "¿Petro buscaría conquistar a Oviedo para las elecciones de 2027? Y otros secretos en De Buena Fuente",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/juan-daniel-oviedo-seria-ficha-petro-elecciones-secretos-de-buena-fuente-JJ45082865",
+      "fecha": "2026-12-20T20:49:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "06254e2e00474baa",
+      "titulo": "Anuncian suspensión del Pico y Placa en Medellín del 23 de diciembre al 11 de enero",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/anuncian-suspension-del-pico-y-placa-en-medellin-del-23-de-diciembre-al-11-de-enero-4550981",
+      "fecha": "2026-12-20T20:47:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3e4a880ca0741944",
+      "titulo": "La temperatura más alta en diciembre fue de 42,2 °C registrada en Anichique en el Tolima",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/temperaturas-maximas-diciembre-de-2026-4550984",
+      "fecha": "2026-12-20T20:39:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "86aa4b1d3995de02",
+      "titulo": "Ofrecen $60 millones por responsables de masacre en la vía Manizales-Medellín que dejó ocho muertos, entre ellos dos menores",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/masacre-quinchia-irra-risaralda-muertos-gobernacion-recompensa-60-millones-MI45094686",
+      "fecha": "2026-12-20T20:21:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d97e13c4d5242da8",
+      "titulo": "El cantante encuatoriano \"Daniel Beta\" falleció a los 46 años: esto se sabe de su muerte",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/murio-daniel-beta-cantante-ecuatoriano-46-anos-causa-fallecimiento-420804",
+      "fecha": "2026-12-20T20:18:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "849446992e67ab33",
+      "titulo": "La empresa brasileña que destronó a Dior y Armani en la venta de perfumes en minoristas",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/la-empresa-brasilena-que-destrono-a-dior-y-armani-en-perfumes-4550977",
+      "fecha": "2026-12-20T20:18:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d2dee5890816dad6",
+      "titulo": "Gobierno cerró 2026 con emisiones de TES por $82,1 billones y prepara nuevas subastas para enero de 2027",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno-cerro-2026-con-emisiones-de-tes-por-82-1-billones-y-prepara-nuevas-subastas-para-enero-de-508691",
+      "fecha": "2026-12-20T20:06:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c454a001ee74f108",
+      "titulo": "Alguien ha utilizado tus datos para pedir un préstamo a tu nombre. La AEPD nos explica qué hacer",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/seguridad/alguien-ha-utilizado-tus-datos-para-pedir-prestamo-a-tu-nombre-aepd-nos-explica-que-hacer",
+      "fecha": "2026-12-20T20:01:12+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4c75fe29bba7eb7b",
+      "titulo": "Abelardo abre concurso para embajadas en Irlanda, Tailandia e Indonesia",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/en-vivo/de-la-espriella-abre-concurso-para-embajadas-en-irlanda-tailandia-e-indonesia/",
+      "fecha": "2026-12-20T19:59:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e4e0fd4e029899a0",
+      "titulo": "Estos barrios de Bogotá tendrán cortes de agua de hasta 24 horas este lunes 21 de diciembre por obras de la EAAB",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/estos-barrios-de-bogota-tendran-cortes-de-agua-de-hasta-24-horas-este-lunes-21-de-diciembre-por-obras-de-la-eaab-508690",
+      "fecha": "2026-12-20T19:58:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "26a877d57fcf40d5",
+      "titulo": "🔴 EN VIVO | Terremoto hoy en Colombia 20 de diciembre: último reporte de magnitud y epicentro",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/en-vivo-terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-reporte-420641",
+      "fecha": "2026-12-20T19:51:04+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7c3cf7e42aeb9374",
+      "titulo": "Grupo Aval alerta por fraudes en temporada de prima y vacaciones y recomienda proteger claves y datos bancarios",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/grupo-aval-alerta-por-fraudes-en-temporada-de-prima-y-vacaciones-y-recomienda-proteger-claves-y-datos-bancarios-508689",
+      "fecha": "2026-12-20T19:49:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "192c9c6b6eb6a7e3",
+      "titulo": "Cuando la infraestructura y el desarrollo inmobiliario se encuentran, la ciudad gana",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/infraestructura/cuando-la-infraestructura-y-el-desarrollo-inmobiliario-se-encuentran-la-ciudad-gana-508688",
+      "fecha": "2026-12-20T19:40:03+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0193d3d132c9294e",
+      "titulo": "Ecuador deportó a colombiano señalado de tener vínculos con Comandos de la Frontera",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/ecuador-deporto-a-colombiano-senalado-de-tener-vinculos-con-los-comandos-de-la-frontera-4550974",
+      "fecha": "2026-12-20T19:31:46+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8344e4c0d67d90cd",
+      "titulo": "Carga de arroz de EE. UU. llegaría $13.000 más barata que la colombiana, calcula Minagricultura ante cambios al TLC",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/agro/carga-de-arroz-de-ee-uu-llegaria-13-000-mas-barata-que-la-colombiana-calcula-minagricultura-ante-cambios-al-tlc-508682",
+      "fecha": "2026-12-20T19:13:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "02ce0843e8d3c807",
+      "titulo": "¿Qué sigue para el futuro de Teófilo Gutiérrez y Junior tras su despedida del fútbol en Barranquilla?",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/futuro-teofilo-gutierrez-junior-tras-partido-despedida-420800",
+      "fecha": "2026-12-20T19:03:13+00:00",
+      "imagen": ""
+    },
     {
       "id": "53b4744200db76e1",
       "titulo": "Colombia mueve dinero en segundos, pero es lento y caro cuando se transfiere hacia el exterior",
       "categoria": "Colombia",
       "fuente": "Portafolio",
       "url": "https://www.portafolio.co/economia/finanzas/colombia-mueve-dinero-en-segundos-pero-es-lento-y-caro-cuando-se-transfiere-hacia-el-exterior-508681",
-      "fecha": "2026-12-20T18:38:43+00:00",
+      "fecha": "2026-12-20T19:01:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fb03558a256cdd10",
+      "titulo": "Despertarse de golpe con un calambre en el gemelo es un clásico. La ciencia tiene malas noticias si tomas magnesio para evitarlo",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/medicina-y-salud/despertarse-golpe-calambre-gemelo-clasico-ciencia-tiene-malas-noticias-tomas-magnesio-para-evitarlo",
+      "fecha": "2026-12-20T19:01:13+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "293945f8f4060759",
+      "titulo": "Frustran ataque terrorista con un camión bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
+      "fecha": "2026-12-20T18:58:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b6721aa4dc0de518",
+      "titulo": "'La estación de Policía está blindada, pero la Alcaldía no y vamos a seguir siendo víctimas; esta guerra no es nuestra': alcalde de Inzá tras ataque",
+      "categoria": "Internacional",
+      "fuente": "El Tiempo Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/la-estacion-de-policia-esta-blindada-pero-la-alcaldia-no-y-vamos-a-seguir-siendo-victimas-esta-guerra-no-es-nuestra-alcalde-de-inza-tras-ataque-3610738",
+      "fecha": "2026-12-20T18:51:28+00:00",
       "imagen": ""
     },
     {
@@ -35,15 +341,6 @@
       "fuente": "Xataka",
       "url": "https://www.xataka.com/magnet/que-diablos-plato-romano-hace-casi-2-000-anos-tumba-japonesa-siglo-v",
       "fecha": "2026-12-20T18:31:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a7db205bbc042aaf",
-      "titulo": "Sobretasa a empresas, renta y 4x1.000: puntos claves que estarían en juego en la conciliación de la Ley de Rescate",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/reforma-tributaria/sobretasa-a-empresas-renta-y-4x1-000-puntos-claves-que-estarian-en-juego-en-la-conciliacion-de-la-ley-de-rescate-508679",
-      "fecha": "2026-12-20T18:30:53+00:00",
       "imagen": ""
     },
     {
@@ -93,56 +390,11 @@
     },
     {
       "id": "07b6fa72edc581a3",
-      "titulo": "Venta de entradas para 'Avengers: Doomsday' rompió récord en fin de semana de estreno",
+      "titulo": "Entradas de 'Avengers: Doomsday' rompieron récord en fin de semana de estreno",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/ocio/venta-de-entradas-para-avengers-doomsday-rompio-record-en-fin-de-semana-de-estreno-4550960",
       "fecha": "2026-12-20T17:43:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "293945f8f4060759",
-      "titulo": "Frustran ataque terrorista con un carro bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
-      "fecha": "2026-12-20T17:43:37+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a52680ff7cd65030",
-      "titulo": "La OPS evaluó 22 centros de salud del Chocó tras el terremoto y priorizó siete para dotación y tres para rehabilitación",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/la-ops-evaluo-22-centros-de-salud-del-choco-tras-el-terremoto-y-priorizo-siete-para-dotacion-y-tres-para-rehabilitacion/",
-      "fecha": "2026-12-20T17:34:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "40e13644fe55dc99",
-      "titulo": "Contrabando de cigarrillos y alcohol: el negocio ilegal que amenaza el recaudo y la salud de los colombianos",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/contrabando-de-cigarrillos-y-alcohol-el-negocio-ilegal-que-amenaza-el-recaudo-y-la-salud-de-los-colombianos-508620",
-      "fecha": "2026-12-20T17:24:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4922ecc7c4848280",
-      "titulo": "Hay capital, pero faltan proyectos: Colombia sacaría dos o tres obras al año y la mayoría son 'viejos conocidos'",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/infraestructura/hay-capital-pero-faltan-proyectos-colombia-sacaria-dos-o-tres-obras-al-ano-y-la-mayoria-son-viejos-conocidos-508625",
-      "fecha": "2026-12-20T17:20:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d23f1872af95b6f3",
-      "titulo": "¿A cambio de qué? Arroz, leche y pollo, en alerta por los compromisos comerciales de Colombia con Estados Unidos",
-      "categoria": "Internacional",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/agro/a-cambio-de-que-arroz-leche-y-pollo-en-alerta-por-los-compromisos-comerciales-de-colombia-con-estados-unidos-508623",
-      "fecha": "2026-12-20T17:18:26+00:00",
       "imagen": ""
     },
     {
@@ -164,24 +416,6 @@
       "imagen": ""
     },
     {
-      "id": "7e906c60192e211e",
-      "titulo": "Puerto Nuevo alista inversión de US$45 millones para ampliar operaciones y ser una terminal multipropósito",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/infraestructura/puerto-nuevo-alista-inversion-de-us-45-millones-para-ampliar-operaciones-y-ser-una-terminal-multiproposito-508677",
-      "fecha": "2026-12-20T16:47:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "328d63e7cc3b0f6c",
-      "titulo": "CDT, cheques y dividendos sin cobrar pasarían al Fondo de Justicia con la Ley de Rescate: ¿después de qué plazo?",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/reforma-tributaria/cdt-cheques-y-dividendos-sin-cobrar-pasarian-al-fondo-de-justicia-con-la-ley-de-rescate-despues-de-que-plazo-508675",
-      "fecha": "2026-12-20T16:46:04+00:00",
-      "imagen": ""
-    },
-    {
       "id": "4b0e2454f1c759f7",
       "titulo": "Romper con Cuba y Nicaragua sacrifica el pragmatismo en el Caribe",
       "categoria": "Colombia",
@@ -200,30 +434,12 @@
       "imagen": ""
     },
     {
-      "id": "342eb5309946a0ef",
-      "titulo": "Alza salarial presiona la inflación y podría elevar el techo del ciclo de tasas por encima del 12,50% actual",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/alza-salarial-presiona-la-inflacion-y-podria-elevar-el-techo-del-ciclo-de-tasas-por-encima-del-12-50-actual-508676",
-      "fecha": "2026-12-20T16:37:39+00:00",
-      "imagen": ""
-    },
-    {
       "id": "37166448a01e2e5d",
       "titulo": "Incertidumbre por el futuro de Dayro Moreno en Once Caldas tras el título: \"Yo amo este equipo...\"",
       "categoria": "Deportes",
       "fuente": "La FM Deportes",
       "url": "https://www.lafm.com.co/deportes/dayro-moreno-once-caldas-titulo-copa-incertidumbre-futuro-420792",
       "fecha": "2026-12-20T16:26:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "df93594a8ed02621",
-      "titulo": "Quibdó: Feria Gastronómica y Cultural del 24 al 30 de diciembre",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/quibdo-feria-gastronomica-y-cultural-del-24-al-30-de-diciembre/",
-      "fecha": "2026-12-20T16:20:42+00:00",
       "imagen": ""
     },
     {
@@ -299,24 +515,6 @@
       "imagen": ""
     },
     {
-      "id": "2fbf85928b67d6c8",
-      "titulo": "Impuesto a plásticos de un solo uso cuesta $2,62 por gramo: Congreso aprobó eliminarlo en la Ley de Rescate",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/reforma-tributaria/impuesto-a-plasticos-de-un-solo-uso-cuesta-2-62-por-gramo-congreso-aprobo-eliminarlo-en-la-ley-de-rescate-508671",
-      "fecha": "2026-12-20T15:53:39+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4a3f883d8bf9f737",
-      "titulo": "La obra por impuestos más grande de Colombia ya arrancó en el Urabá: invierten $112.743 millones en alcantarillado",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/infraestructura/la-obra-por-impuestos-mas-grande-de-colombia-ya-arranco-tendra-una-inversion-de-112-743-millones-508673",
-      "fecha": "2026-12-20T15:51:09+00:00",
-      "imagen": ""
-    },
-    {
       "id": "183f38f9d1e410fe",
       "titulo": "Masacre en Irra, Quinchía: ocho muertos y cinco heridos en ataque armado sobre la vía Manizales-Medellín",
       "categoria": "Colombia",
@@ -342,204 +540,6 @@
       "url": "https://www.larepublica.co/globoeconomia/senado-rechazo-nominacion-de-nate-morris-como-embajador-en-colombia-4550919",
       "fecha": "2026-12-20T15:32:48+00:00",
       "imagen": ""
-    },
-    {
-      "id": "565d00b99e0ac18d",
-      "titulo": "Sudafricanos refugiados en EE.UU.: esperanza y arrepentimiento",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/sudafricanos-refugiados-en-ee-uu-esperanza-y-arrepentimiento/a-80267826?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-20T15:32:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d621130fb16f5ac9",
-      "titulo": "Resulta que hay una forma muy humana de ralentizar los ataques basados en agentes de IA: entretenerlos con videojuegos",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/resulta-que-hay-forma-muy-humana-para-ralentizar-ataques-basados-agentes-ia-entretenerlos-videojuegos",
-      "fecha": "2026-12-20T15:31:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c9b65b4953b224b8",
-      "titulo": "Atención a la atención",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-12-20/atencion-a-la-atencion.html",
-      "fecha": "2026-12-20T15:18:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e00e854636d1b323",
-      "titulo": "Senado estadounidense hunde la nominación de Nate Morris como embajador en Colombia",
-      "categoria": "Colombia",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/senado-eeuu-rechaza-nate-morris-embajador-colombia-hugo-guevara-420783",
-      "fecha": "2026-12-20T15:13:39+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "dfb8477141cad329",
-      "titulo": "\"Ya no compites solo con las plataformas\": Cinesa nos cuenta por qué las salas de cine son cada vez más complejos centros de ocio",
-      "categoria": "Tendencias",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/cine-y-tv/no-compites-solo-plataformas-cinesa-nos-cuenta-que-salas-cine-cada-vez-complejos-centros-ocio",
-      "fecha": "2026-12-20T15:01:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7ffa0233f604db8d",
-      "titulo": "Así fueron implosionados, de forma simultánea, dos edificios en Cali afectados por el terremoto",
-      "categoria": "Cali",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/asi-fueron-implosionados-forma-simultanea-dos-edificios-cali-afectados-terremoto-420786",
-      "fecha": "2026-12-20T14:59:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2ae87bf43bf15e61",
-      "titulo": "Lo que se sabe de los ataques con drones cargados con explosivos en Tibú, El Tarra y Santiago: noche de terror por 14 detonaciones en el Catatumbo",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/alerta-maxima-en-tibu-el-tarra-y-santiago-tras-noche-de-terror-por-14-explosiones-con-drones-en-el-catatumbo-3610745",
-      "fecha": "2026-12-20T14:56:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0654eda5d6334753",
-      "titulo": "Chocó: un día como hoy … 20 de diciembre",
-      "categoria": "Colombia",
-      "fuente": "Chocó 7 días",
-      "url": "https://choco7dias.com/choco-un-dia-como-hoy-20-de-diciembre/",
-      "fecha": "2026-12-20T14:55:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5f7c6a2f8e9cae4c",
-      "titulo": "Ucrania ataca por segunda vez en pocos días un puente clave en Crimea",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/ucrania-ataca-por-segunda-vez-en-pocos-dias-un-puente-clave-en-crimea-4550913",
-      "fecha": "2026-12-20T14:55:18+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5b9bb9e48c3bd23d",
-      "titulo": "Video | Alcaldesa de San Onofre llamó “bandidos” a policías y desató la reacción de Abelardo de la Espriella",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/alcaldesa-san-onofre-bandidos-policias-reaccion-dela-espriella-420785",
-      "fecha": "2026-12-20T14:47:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "871f45458a8aa960",
-      "titulo": "Explosión de vehículo deja dos muertos en las afueras de Teherán",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/explosión-de-vehículo-deja-dos-muertos-en-las-afueras-de-teherán/a-80268096?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-20T14:45:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "19d98652026e8157",
-      "titulo": "75 años de Roberto Gálvez Montealegre",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/seccion-d/cronica/75-anos-de-roberto-galvez-montealegre/",
-      "fecha": "2026-12-20T14:36:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "baebb91da5cbd727",
-      "titulo": "Trump desclasificará informe de fraude electoral e interferencia extranjera",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/trump-anuncio-que-desclasificara-informe-sobre-fraude-electoral-e-interferencia-extranjera-4550911",
-      "fecha": "2026-12-20T14:34:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a11d6eae699b7355",
-      "titulo": "Comprar con inteligencia: menos impulsos, más pensamiento crítico",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/comprar-con-inteligencia-menos-impulsos-mas-pensamiento-critico/",
-      "fecha": "2026-12-20T14:31:36+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "389bd89503c44979",
-      "titulo": "Cartagena será puerto base de cruceros: invertirán $60.000 millones para ampliar su terminal",
-      "categoria": "Economía",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/cruceros-en-cartagena-tendran-una-terminal-mas-amplia-con-nueva-inversion-420784",
-      "fecha": "2026-12-20T14:31:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f0fda0b667556174",
-      "titulo": "Los geólogos lo confirman: un sondeo de 93 metros en Doñana revela que un tsunami inundó las marismas hace al menos 44.000 años",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/ecologia-y-naturaleza/geologos-analizan-sondeo-93-metros-donana-revela-tsunami-que-inundo-marismas-hace-al-44-000-anos",
-      "fecha": "2026-12-20T14:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "647fe95ffd9e4c29",
-      "titulo": "Masacre en Quinchía, Risaralda: ocho personas fueron asesinadas en medio de un ataque armado en el corregimiento de Irra",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/alarma-por-masacre-en-irra-risaralda-que-habria-dejado-ocho-personas-asesinadas-y-varios-heridos-en-la-via-manizales-medellin-3610743",
-      "fecha": "2026-12-20T14:27:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d5960f960c7af7a0",
-      "titulo": "Senado de EE.UU. rechaza la nominación de Nate Morris como embajador en Colombia",
-      "categoria": "Internacional",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/en-vivo/senado-de-estados-unidos-rechaza-la-nominacion-de-nate-morris-como-embajador-en-colombia/",
-      "fecha": "2026-12-20T14:24:52+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5f8b4a4baeba7aae",
-      "titulo": "Cumbre G20 sin consenso",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/cumbre-g20-sin-consenso/",
-      "fecha": "2026-12-20T14:20:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b6721aa4dc0de518",
-      "titulo": "'La estación de Policía está blindada, pero la Alcaldía no y vamos a seguir siendo víctimas; esta guerra no es nuestra': alcalde de Inzá tras ataque",
-      "categoria": "Internacional",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/la-estacion-de-policia-esta-blindada-pero-la-alcaldia-no-y-vamos-a-seguir-siendo-victimas-esta-guerra-no-es-nuestra-alcalde-de-inza-tras-ataque-3610738",
-      "fecha": "2026-12-20T14:20:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "77f1bf23756b5deb",
-      "titulo": "PEREIRA: LA HISTORIA SE VUELVE A ESCRIBIR.",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/opinion/pereira-la-historia-se-vuelve-a-escribir/",
-      "fecha": "2026-12-20T14:18:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9e159b4c2a5864ec",
-      "titulo": "Se cae postulación de Nate Morris como embajador de EE. UU. en Colombia; Senado estadounidense rechazó nombramiento",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/cae-postulacion-nate-morris-embajador-estados-unidos-en-colombia-MJ45089014",
-      "fecha": "2026-12-20T14:15:31+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 5
+      "titulares": 6
     },
     {
       "nombre": "El Espectador",
@@ -590,7 +590,7 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 26
+      "titulares": 25
     },
     {
       "nombre": "DW Español",
@@ -608,7 +608,7 @@
       "nombre": "El País Colombia",
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america-colombia/portada",
       "estado": "correcto",
-      "titulares": 33
+      "titulares": 32
     },
     {
       "nombre": "Diario Occidente",
@@ -632,7 +632,7 @@
       "nombre": "La FM Internacional",
       "url": "https://www.lafm.com.co/rss/internacional.xml",
       "estado": "correcto",
-      "titulares": 18
+      "titulares": 19
     },
     {
       "nombre": "La FM Actualidad",
@@ -651,19 +651,21 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 32
+      "titulares": 28
     },
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "correcto",
-      "titulares": 35
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "El feed no contiene entradas."
     },
     {
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
-      "estado": "correcto",
-      "titulares": 10
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "415 Client Error: Unsupported Media Type for url: https://choco7dias.com/feed/"
     },
     {
       "nombre": "La Patria — Caldas",
