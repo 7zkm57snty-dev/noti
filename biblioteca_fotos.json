@@ -1,17 +1,9 @@
 {
   "version": 1,
-  "actualizado": "2026-12-15T03:43:36Z",
+  "actualizado": "2026-12-21T16:55:18Z",
   "categorias": {
     "Cali": [],
     "Valle del Cauca": [
-      {
-        "archivo": "assets/biblioteca-fotos/valle-del-cauca-1.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jorge Láscar from Australia",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Bandeja_paisa_(5082434401).jpg",
-        "licencia": "CC BY 2.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/2.0"
-      },
       {
         "archivo": "assets/biblioteca-fotos/valle-del-cauca-1.jpg",
         "fuente": "Wikimedia Commons",
@@ -67,6 +59,14 @@
         "pagina": "https://commons.wikimedia.org/wiki/File:Atardecer_(169385117).jpeg",
         "licencia": "CC BY-SA 3.0",
         "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/valle-del-cauca-8.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Estebanet2",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Atardecer_Valle_del_Cauca.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
     ],
     "Colombia": [
@@ -205,119 +205,143 @@
       {
         "archivo": "assets/biblioteca-fotos/deportes-1.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Unknown authorUnknown author",
-        "pagina": "https://commons.wikimedia.org/wiki/File:1904_Olimpika_maratono.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ariel_Borysiuk_2011.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/deportes-2.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "PattayaPatrol",
+        "pagina": "https://commons.wikimedia.org/wiki/File:DFC_5330_Two_players_battle_for_possession_during_an_evening_soccer_match_at_Klet_Kaeo_field_in_Sattahip_Chon_Buri.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-3.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Dusan_Kuciak_2011.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-4.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Damitry Pukalik",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FC_Krasnodar_vs_Chelsea_supporters_2020-10-30.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-5.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Damitry Pukalik",
+        "pagina": "https://commons.wikimedia.org/wiki/File:FC_Krasnodar_vs_Chelsea_supporters_2020-10-30_(cropped).jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-6.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Robin Glover",
+        "pagina": "https://commons.wikimedia.org/wiki/File:HFX_2025.jpg",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-7.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Inaki_Astiz_2011.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-8.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Ivica_Vrdoljak_2011_(2).jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-9.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:I%C3%B1aki_Astiz_Ventura_(2011).jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-10.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Jakub_Wawrzyniak_2011_(2).jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-11.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Janusz_Gol_2011.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-12.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Maciej_Rybus_2011.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-13.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Юлия Новикова/Yulia Novikova/Julia Nowikowa",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Michal_Kucharczyk_2011.jpg",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/deportes-14.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Jessie Tarbox Beals",
         "pagina": "https://commons.wikimedia.org/wiki/File:1904_Olympic_Marathon_participants,_Len_Tau_(left)_and_Jan_Mashiani_of_the_Tswana_tribe_of_South_Africa.jpg",
         "licencia": "Public domain",
         "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-3.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Nathan Lazarnick, New York",
-        "pagina": "https://commons.wikimedia.org/wiki/File:1904_Olympics-_Runners_lined_up_at_start_of_Marathon_Race,_receiving_instructions_immediately_prior_to_start.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-4.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jessie Tarbox Beals",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Charilaos_Giannakas_at_1904_Olympic_Marathon_Race.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-5.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Nathan Lazarnick, New York",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Christos_Zechouritis_at_1904_Olympic_Marathon.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-6.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Unknown authorUnknown author",
-        "pagina": "https://commons.wikimedia.org/wiki/File:First_runners_leaving_the_stadium_during_the_1904_Olympic_Marathon_Race._(Mellor_and_Spring_in_front_of_referees%27_automobile).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-7.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Unknown authorUnknown author",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Frank_Pierce_at_the_marathon_of_1904_Olympics.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-8.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jessie Tarbox Beals",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Christos_Zechouritis_(cropped).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-9.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jessie Tarbox Beals",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Christos_Zechouritis_(cropped)_(cropped).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-10.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jessie Tarbox Beals",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Felix_Carbajal_de_Soto_of_Cuba_(cropped).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-11.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jessie Tarbox Beals",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Group_of_runners_in_the_1904_Olympic_Marathon_Race._Greek_competitors_and_Felix_Carbajal_de_Soto_of_Cuba_(-3).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-12.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jessie Tarbox Beals",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Jan_Mashiani.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-13.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Jessie Tarbox Beals",
-        "pagina": "https://commons.wikimedia.org/wiki/File:John_Furla_at_the_1904_Olympic_Marathon_Race.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/deportes-14.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "U.S. Army",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Robert_Cheseret_wins_2010_Army_Ten-Miler.jpg",
-        "licencia": "CC BY 2.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/2.0"
       }
     ],
     "Tecnología": [
       {
         "archivo": "assets/biblioteca-fotos/tecnolog-a-1.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jacek Halicki",
+        "pagina": "https://commons.wikimedia.org/wiki/File:2023_P%C5%82yta_g%C5%82%C3%B3wna_ASRock_A320M-DVS.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/tecnolog-a-2.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Jacek Halicki",
+        "pagina": "https://commons.wikimedia.org/wiki/File:2023_P%C5%82yta_g%C5%82%C3%B3wna_Asus_ROG_STRIX_Z690-A_GAMING_WIFI.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/tecnolog-a-3.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Darkone (talk · contribs)",
+        "pagina": "https://commons.wikimedia.org/wiki/File:ASRock_K7VT4A_Pro_Mainboard.jpg",
+        "licencia": "CC BY-SA 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/tecnolog-a-4.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Raimond Spekking",
         "pagina": "https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)_-_motherboard-0557.jpg",
@@ -325,7 +349,7 @@
         "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       {
-        "archivo": "assets/biblioteca-fotos/tecnolog-a-2.jpg",
+        "archivo": "assets/biblioteca-fotos/tecnolog-a-5.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Podstawko",
         "pagina": "https://commons.wikimedia.org/wiki/File:Amiga_3000T_motherboard_without_annotations.jpg",
@@ -333,7 +357,7 @@
         "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
       },
       {
-        "archivo": "assets/biblioteca-fotos/tecnolog-a-3.jpg",
+        "archivo": "assets/biblioteca-fotos/tecnolog-a-6.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Podstawko",
         "pagina": "https://commons.wikimedia.org/wiki/File:Amiga_4000T_motherboard,_revision_4,_back_side.jpg",
@@ -341,7 +365,7 @@
         "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       {
-        "archivo": "assets/biblioteca-fotos/tecnolog-a-4.jpg",
+        "archivo": "assets/biblioteca-fotos/tecnolog-a-7.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Podstawko",
         "pagina": "https://commons.wikimedia.org/wiki/File:Amiga_4000T_motherboard,_revision_4,_front_side.jpg",
@@ -349,49 +373,17 @@
         "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       {
-        "archivo": "assets/biblioteca-fotos/tecnolog-a-5.jpg",
+        "archivo": "assets/biblioteca-fotos/tecnolog-a-8.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Evan-Amos",
         "pagina": "https://commons.wikimedia.org/wiki/File:Atari-800-Motherboard-Flat-Top.jpg",
         "licencia": "Public domain",
         "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/tecnolog-a-6.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "ComputerUserUser",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Caviar_2340_Hard_Drive_Circuit_Board_Side_1.jpg",
-        "licencia": "CC0",
-        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/tecnolog-a-7.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "ComputerUserUser",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Caviar_2340_Hard_Drive_Circuit_Board_Side_2.jpg",
-        "licencia": "CC0",
-        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/tecnolog-a-8.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Marcin Wieclaw (pcsite.co.uk)",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Computer-motherboard.jpg",
-        "licencia": "CC BY-SA 4.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
     ],
     "Economía": [
       {
         "archivo": "assets/biblioteca-fotos/econom-a-1.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Ken Lund from Reno, Nevada, USA",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Exchange_Tower,_Toronto_Stock_Exchange,_Toronto,_Ontario_(21219467213).jpg",
-        "licencia": "CC BY-SA 2.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/econom-a-2.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Secretaria de Agricultura e Abastecimento do Estado de São Paulo Agriculturasp",
         "pagina": "https://commons.wikimedia.org/wiki/File:Battery_hens_-Bastos,_Sao_Paulo,_Brazil-31March2007.jpg",
@@ -399,39 +391,7 @@
         "licencia_url": "https://creativecommons.org/licenses/by/2.0"
       },
       {
-        "archivo": "assets/biblioteca-fotos/econom-a-3.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Cec-clp",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Factory-farming.jpg",
-        "licencia": "CC0",
-        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/econom-a-4.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Oikeutta eläimille",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Factory_farmed_chickens_in_Finland.jpg",
-        "licencia": "CC BY 2.0",
-        "licencia_url": "https://creativecommons.org/licenses/by/2.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/econom-a-5.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Reem Bar",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Factory_farming_of_poultry_for_meat_in_Kfar_Yehoshua,_Israel.jpg",
-        "licencia": "CC BY-SA 3.0",
-        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/econom-a-6.jpg",
-        "fuente": "Wikimedia Commons",
-        "autor": "Larry Rana",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Florida_chicken_house.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
-      },
-      {
-        "archivo": "assets/biblioteca-fotos/econom-a-7.jpg",
+        "archivo": "assets/biblioteca-fotos/econom-a-2.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Unknown authorUnknown author",
         "pagina": "https://commons.wikimedia.org/wiki/File:Hog_confinement_barn_interior.jpg",
@@ -439,12 +399,52 @@
         "licencia_url": ""
       },
       {
-        "archivo": "assets/biblioteca-fotos/econom-a-8.jpg",
+        "archivo": "assets/biblioteca-fotos/econom-a-3.jpg",
         "fuente": "Wikimedia Commons",
         "autor": "Government of the Autonomous Province of Vojvodina",
         "pagina": "https://commons.wikimedia.org/wiki/File:Industrial_pastry_cake_production.jpg",
         "licencia": "CC BY-SA 3.0",
         "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/econom-a-4.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Shixart1985",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Industrial_production_line_operating_in_a_large_modern_factory.jpg",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/econom-a-5.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Dosseman",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Kastamonu_helva_factory_1191.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/econom-a-6.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Dosseman",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Kastamonu_helva_factory_1235.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/econom-a-7.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Dosseman",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Kastamonu_helva_factory_1239.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "archivo": "assets/biblioteca-fotos/econom-a-8.jpg",
+        "fuente": "Wikimedia Commons",
+        "autor": "Dosseman",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Kastamonu_helva_factory_1240.jpg",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
       }
     ],
     "Tendencias": [
@@ -475,8 +475,8 @@
       {
         "archivo": "assets/biblioteca-fotos/tendencias-4.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Internet Archive Book Images",
-        "pagina": "https://commons.wikimedia.org/wiki/File:General_guide_to_the_exhibition_halls_of_the_American_Museum_of_Natural_History_(1934)_(14595317749).jpg",
+        "autor": "AnonymousUnknown author",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Francis_Picabia_exhibition,_Galeries_Dalmau,_Barcelona,_1922.jpg",
         "licencia": "Public domain",
         "licencia_url": ""
       },
@@ -583,82 +583,82 @@
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-1.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA/Aubrey Gemignani",
-        "pagina": "https://commons.wikimedia.org/wiki/File:A_Falcon_9_rocket_carrying_the_Dragon_spacecraft_is_launched_on_NASA%E2%80%99s_SpaceX_Crew-10_mission_to_the_International_Space_Station.jpg",
+        "autor": "NASA",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_planetarium_projector.jpeg",
         "licencia": "Public domain",
         "licencia_url": ""
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-2.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "Joel Kowsky",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_Launch_(NHQ202211160017).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "DESI/Fiske Planetarium/LBL",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Fulldome_view_of_the_Night_Sky_Above_the_Mayall_4-meter_Telescope_at_Kitt_Peak_National_Observatory_(ann23010b).jpg",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-3.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Artist_Concept_-_Space_Launch_System_in_Flight.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "DESI/Fiske Planetarium/LBL",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Fulldome_view_of_the_Night_Sky_Above_the_Mayall_4-meter_Telescope_at_Kitt_Peak_National_Observatory_(ann23010b).tiff",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-4.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA Marshall Space Flight Center / NASA/Eric Bordelon",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Exploration_Upper_Stage_(EUS)_for_future_flights_of_NASA%E2%80%99s_Space_Launch_System_(SLS)_rocket_(MAF_20210209_EUS_testpanels_008).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_The_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky4-5184x3456-CC).jpg",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-5.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA/Chris Coleman and Kevin Davis",
-        "pagina": "https://commons.wikimedia.org/wiki/File:Full_speed_ahead_-_Artemis_1_launch_as_seen_from_the_launch_tower.jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_The_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky4-5184x3456-CC).tiff",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-6.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA Johnson Space Center",
-        "pagina": "https://commons.wikimedia.org/wiki/File:NASA%27s_Kennedy_Space_Center_with_Artemis_II_on_the_Launch_Pad_(iss074e0150190).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky1-5184x3456-CC).jpg",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-7.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA/MSFC",
-        "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Space_Launch_System_(SLS)_Rocket_(en).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky1-5184x3456-CC).tiff",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-8.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA/MSFC",
-        "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Space_Launch_System_(SLS)_Rocket_(es).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky2-5184x3456-CC).jpg",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-9.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA Marshall Space Flight Center / Terry White/SLS",
-        "pagina": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Evolved_SLS_Block_1B_Crew_Rocket_-_Night_Launch_(B1B_Crew_Night_Launch).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky2-5184x3456-CC).tiff",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       },
       {
         "archivo": "assets/biblioteca-fotos/ciencia-y-espacio-10.jpg",
         "fuente": "Wikimedia Commons",
-        "autor": "NASA Marshall Space Flight Center / Terry White/SLS",
-        "pagina": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Exploration_Upper_Stage_with_Orion_(Block1B_Orion_InSpace).jpg",
-        "licencia": "Public domain",
-        "licencia_url": ""
+        "autor": "KPNO/NOIRLab/NSF/AURA/P. Marenfeld",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Night_Sky_Over_the_Nicholas_U_Mayall_4-meter_Telescope_(Mayall-Night-Sky3-5184x3456-CC).jpg",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0"
       }
     ],
     "Emergencias": [
