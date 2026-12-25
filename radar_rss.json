@@ -1,6 +1,231 @@
 {
-  "ultima_actualizacion": "2026-12-25T01:50:57.010494+00:00",
+  "ultima_actualizacion": "2026-12-25T08:59:15.981974+00:00",
   "titulares_rss": [
+    {
+      "id": "98cfd9df81e78967",
+      "titulo": "En 2009, un centén segoviano se vendió por 800.000 euros. Ahora es la moneda más cara de toda Europa",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/2009-centen-segoviano-se-vendio-800-000-euros-ahora-moneda-cara-toda-europa",
+      "fecha": "2026-12-25T07:00:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9b5e4b127d604e6e",
+      "titulo": "Gobernador de Cundinamarca, Jorge Emilio Rey, reportó un control del 95 % en el incendio forestal que afecta una zona de reserva del municipio de Sopó",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/gobernador-de-cundinamarca-jorge-emilio-rey-reporto-un-control-del-95-en-el-incendio-forestal-que-afecta-una-zona-de-reserva-del-municipio-de-sopo-3611865",
+      "fecha": "2026-12-25T06:53:11+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d8852026beaf3e60",
+      "titulo": "Ataque con drones contra una vivienda de la vereda La Paz, en El Tarra, Norte de Santander, dejó heridos a una joven y a un menor de edad",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-una-vivienda-de-la-vereda-la-paz-en-el-tarra-norte-de-santander-dejo-heridos-a-una-joven-y-a-un-menor-de-edad-3611864",
+      "fecha": "2026-12-25T06:16:04+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "22d95e47c130f9b0",
+      "titulo": "Los principios y valores de la navidad",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/los-principios-y-valores-de-la-navidad/",
+      "fecha": "2026-12-25T05:03:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "79772ecabc30cf8b",
+      "titulo": "Colombia despide al pintor David Manzur",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/actualidad/colombia-despide-al-pintor-david-manzur/",
+      "fecha": "2026-12-25T05:03:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "378ef7f0908b7e23",
+      "titulo": "La Ley de Rescate tendría un impacto fiscal de $204 billones entre 2027 y 2030",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/la-ley-de-rescate-tendria-un-impacto-fiscal-de-204-billones-entre-2027-y-2030-4554161",
+      "fecha": "2026-12-25T05:02:57+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f92ba64eb4d5f1c2",
+      "titulo": "Inversiones con beneficios tributarios para reducir el impuesto de renta",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/las-inversiones-que-generan-beneficios-tributarios-4554108",
+      "fecha": "2026-12-25T05:01:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "294fb427277413d6",
+      "titulo": "Manzur se despidió desde Barichara",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/caja-fuerte/manzur-se-despidio-desde-barichara-4554394",
+      "fecha": "2026-12-25T05:01:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f6fa1e6731b9306e",
+      "titulo": "Los avances compactos, alertas de seguridad y textos generados redefinen la IA",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/internet-economy/los-avances-compactos-alertas-de-seguridad-y-textos-generados-redefinen-la-ia-4554355",
+      "fecha": "2026-12-25T05:01:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d2777d064588e75f",
+      "titulo": "Conozca los siete factores que pondrán a prueba la economía colombiana en 2027",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/conozca-los-siete-factores-que-pondran-a-prueba-la-economia-colombiana-en-2027-4554151",
+      "fecha": "2026-12-25T05:01:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f75aa3aece1085f3",
+      "titulo": "Cerca de tres de cada 10 colombianos cayó en una estafa por compras en internet online",
+      "categoria": "Tecnología",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/internet-economy/colombianos-estafados-en-internet-4554396",
+      "fecha": "2026-12-25T05:01:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6b1967800dabb06d",
+      "titulo": "Dislicores apunta a crecer 5% el próximo año pese al impacto de los nuevos impuestos",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/dislicores-apunta-a-crecer-5-en-2027-pese-al-impacto-de-los-nuevos-impuestos-4553911",
+      "fecha": "2026-12-25T05:01:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7ad8fa9a8c0b8486",
+      "titulo": "Así quedarían los precios de los 10 carros eléctricos más vendidos con el IVA de 19%",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/asi-quedarian-los-precios-de-los-10-carros-electricos-mas-vendidos-con-el-iva-de-19-4554276",
+      "fecha": "2026-12-25T05:01:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ddd591ea99ba78bf",
+      "titulo": "Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/personas-que-ganan-un-salario-minimo-en-el-pais-son-cerca-de-1-1-millones-4554191",
+      "fecha": "2026-12-25T05:01:04+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4cedd1085eff7531",
+      "titulo": "Navidad lejos de casa: los trabajadores que no descansan el 25 de diciembre",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/colombia/navidad-lejos-de-casa-los-trabajadores-que-no-descansan-el-25-de-diciembre/",
+      "fecha": "2026-12-25T05:00:59+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8f5525ba67e8653f",
+      "titulo": "La NBA no descansa en Navidad: cinco partidos para disfrutar este 25 de diciembre",
+      "categoria": "Deportes",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/deportes/la-nba-no-descansa-en-navidad-cinco-partidos-para-disfrutar-este-25-de-diciembre/",
+      "fecha": "2026-12-25T05:00:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "909630e387f3826e",
+      "titulo": "Entre regalos, reuniones y tradiciones: así se vive el 25 de diciembre en Colombia",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/colombia/entre-regalos-reuniones-y-tradiciones-asi-se-vive-el-25-de-diciembre-en-colombia/",
+      "fecha": "2026-12-25T05:00:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8c5be4cea5fb6218",
+      "titulo": "¿Malestar después de la cena navideña? Recomendaciones para cuidar su salud digestiva",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/temas/salud/malestar-despues-de-la-cena-navidena-recomendaciones-para-cuidar-su-salud-digestiva/",
+      "fecha": "2026-12-25T05:00:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2dd6fa8a9578989a",
+      "titulo": "Después de la Nochebuena: ¿cómo cuidar a las mascotas afectadas por la pólvora?",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/seccion-d/de-interes/despues-de-la-nochebuena-como-cuidar-a-las-mascotas-afectadas-por-la-polvora/",
+      "fecha": "2026-12-25T05:00:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8531cb95346e4aa8",
+      "titulo": "Paseos de olla, fincas y naturaleza: planes para disfrutar la Navidad en el Eje Cafetero",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/risaralda/paseos-de-olla-fincas-y-naturaleza-planes-para-disfrutar-la-navidad-en-el-eje-cafetero/",
+      "fecha": "2026-12-25T05:00:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2101626613bf98f4",
+      "titulo": "El papa León XIV hace un llamado a la unidad en medio de las tensiones mundiales",
+      "categoria": "Deportes",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/internacionales/el-papa-leon-xiv-hace-un-llamado-a-la-unidad-en-medio-de-las-tensiones-mundiales/",
+      "fecha": "2026-12-25T05:00:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7ad172dc84700044",
+      "titulo": "El recalentado: la tradición que no puede faltar el 25 de diciembre",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/actualidad/el-recalentado-la-tradicion-que-no-puede-faltar-el-25-de-diciembre/",
+      "fecha": "2026-12-25T05:00:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "55a8ddc3e0925e78",
+      "titulo": "¿Qué establecimientos abren este 25 de diciembre en Colombia?",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/noticias/economia/que-establecimientos-abren-este-25-de-diciembre-en-colombia/",
+      "fecha": "2026-12-25T05:00:13+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "254043637f60bc28",
+      "titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-25T04:58:43+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1ff67da15395d389",
+      "titulo": "De la Espriella sancionó la Ley de Rescate Económico que incluye recorte de gasto",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/de-la-espriella-sanciono-la-ley-de-rescate-economico-que-incluye-recorte-de-gasto-4554498",
+      "fecha": "2026-12-25T03:08:59+00:00",
+      "imagen": ""
+    },
     {
       "id": "c369ad9e5681ad2a",
       "titulo": "Trump descarta vetar proyecto que restringe las exportaciones de chips",
@@ -17,6 +242,15 @@
       "fuente": "La República",
       "url": "https://www.larepublica.co/globoeconomia/trump-afirmo-que-estados-unidos-gana-miles-de-millones-con-el-petroleo-venezolano-4554486",
       "fecha": "2026-12-25T01:17:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "03c6863403b09be2",
+      "titulo": "Abelardo De La Espriella sancionó la Ley de Rescate Fiscal: estos son sus alcances",
+      "categoria": "Economía",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/sancionan-ley-rescate-fiscal-cambios-tributarios-ajustes-salud-tras-sancion-presidencial-421271",
+      "fecha": "2026-12-25T01:13:26+00:00",
       "imagen": ""
     },
     {
@@ -305,240 +539,6 @@
       "fuente": "Portafolio",
       "url": "https://www.portafolio.co/economia/banco-de-la-republica-el-emisor-proyecta-un-2027-complejo-en-varios-frentes-509000",
       "fecha": "2026-12-24T20:58:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f936d525d2537977",
-      "titulo": "Uruguay eleva la tasa de interés clave a 6,25% en medio de una inflación superior a la prevista",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/uruguay-eleva-la-tasa-de-interes-clave-a-6-25-en-medio-de-una-inflacion-superior-a-la-prevista-4554232",
-      "fecha": "2026-12-24T20:57:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ff957089158b1fbc",
-      "titulo": "Se reporta un gran incendio forestal detrás de la Cabaña Alpina en Sopó, Cundinamarca",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/se-reporta-un-gran-incendio-forestal-detras-de-la-cabana-alpina-en-sopo-4554338",
-      "fecha": "2026-12-24T20:56:08+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "28eb0aa65bbb6e9e",
-      "titulo": "SIC investiga posible repartición de contratos por $257.843 millones del Inder Medellín en la alcaldía de Quintero",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/sic-investiga-posible-reparticion-de-contratos-por-257-843-millones-del-inder-medellin-en-la-alcaldia-de-quintero-509010",
-      "fecha": "2026-12-24T20:54:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "637baccc1ff23b65",
-      "titulo": "Santa Marta cierra los lavaderos de carros y motos los miércoles y restringe el cambio de agua en piscinas por la sequía, en plena temporada turística",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/santa-marta-cierra-los-lavaderos-de-carros-y-motos-los-miercoles-y-restringe-el-cambio-de-agua-en-piscinas-por-la-sequia-en-plena-temporada-turistica-3611835",
-      "fecha": "2026-12-24T20:40:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c2d07e767d16c162",
-      "titulo": "En video | Intolerancia en Antioquia: un grupo de personas atacó a machetazos un furgón en Bello",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/en-video-intolerancia-en-antioquia-un-grupo-de-personas-ataco-a-machetazos-un-furgon-en-bello-3611826",
-      "fecha": "2026-12-24T20:38:26+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "511cafd6ca799c2a",
-      "titulo": "Fondo Milagro revisará contrato de demoliciones tras cuestionamientos a la experiencia de la empresa contratista",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/fondo-milagro-se-pronuncia-por-empresa-contratista-421256",
-      "fecha": "2026-12-24T20:31:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ae25787c6d1a886d",
-      "titulo": "Dos contratos por $163 millones: la experiencia de la cuestionada empresa asesora en demoliciones del Fondo Milagro",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/gobierno/dos-contratos-por-163-millones-la-experiencia-de-la-cuestionada-empresa-asesora-en-demoliciones-del-fondo-milagro-509009",
-      "fecha": "2026-12-24T20:29:30+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a39e0377252aed70",
-      "titulo": "Policías cambian las patrullas por muñecos para llevar mensajes navideños y prevención al Valle del Cauca: gira con la gobernadora del Valle",
-      "categoria": "Valle del Cauca",
-      "fuente": "El Tiempo Cali",
-      "url": "https://www.eltiempo.com/colombia/cali/policias-cambian-las-patrullas-por-munecos-para-llevar-mensajes-navidenos-y-prevencion-al-valle-del-cauca-gira-con-la-gobernadora-del-valle-3611821",
-      "fecha": "2026-12-24T20:25:03+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2de6f1877fd9093a",
-      "titulo": "Trump evaluará en las próximas semanas si ordena una intervención militar en Cuba",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/trump-evaluara-en-las-proximas-semanas-si-ordena-una-intervencion-militar-en-cuba-4554312",
-      "fecha": "2026-12-24T20:21:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d7377011022ce90d",
-      "titulo": "Sindicatos mexicanos negociarán en contratos colectivos el impacto de la IA ante vacío legal",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/sindicatos-mexicanos-negociaran-en-contratos-colectivos-el-impacto-de-la-ia-ante-vacio-legal-4554319",
-      "fecha": "2026-12-24T20:02:16+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "47467b8eac33424e",
-      "titulo": "Tasa de interés del Banco de la República pasó de 9,25 % a 12,5 % en 2026: por qué el Emisor la subió cinco veces",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/tasa-de-interes-del-banco-de-la-republica-paso-de-9-25-a-12-5-en-2026-por-que-el-emisor-la-subio-cinco-veces-509008",
-      "fecha": "2026-12-24T19:44:18+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e69e0f871ced6c50",
-      "titulo": "Grupo Sura lideró en Nochebuena, mientras Europa y Wall Street cerraron al alza",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/grupo-sura-lidero-en-nochebuena-mientras-europa-y-wall-street-cerraron-al-alza-4554234",
-      "fecha": "2026-12-24T19:32:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ad52572bd2ee437f",
-      "titulo": "IA en Prime Video: así cambia la experiencia",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/secciones/tecnologia/ia-en-prime-video/",
-      "fecha": "2026-12-24T19:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "841e3b27529889d0",
-      "titulo": "Capturan a estadounidense por atropellar y causar la muerte de motociclista en San Gil",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/estadounidense-detenido-por-atropellar-y-causar-la-muerte-motociclista-san-gil-santander-BG45253200",
-      "fecha": "2026-12-24T19:05:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f0c27e6d18bba763",
-      "titulo": "El botón de cerrar las puertas del ascensor lleva 30 años sin hacer nada en muchos edificios de Estados Unidos",
-      "categoria": "Internacional",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/historia-tecnologica/boton-cerrar-puertas-ascensor-lleva-30-anos-hacer-nada-muchos-edificios-estados-unidos",
-      "fecha": "2026-12-24T19:00:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9bdf4644bb228a3c",
-      "titulo": "Más de 7,7 millones de pasajeros se movilizarán por aeropuertos en fin de año",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/mas-de-7-7-millones-de-pasajeros-se-movilizaran-por-aeropuertos-en-fin-de-ano-4554281",
-      "fecha": "2026-12-24T18:57:57+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "80afc1b606a3da10",
-      "titulo": "GTA VI lidera las ventas de videojuegos durante 2026 con 61,8 millones de copias",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/gta-vi-lidera-las-ventas-de-videojuegos-en-2026-con-61-8-millones-de-copias-4554271",
-      "fecha": "2026-12-24T18:53:11+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2ae6321450fc2353",
-      "titulo": "Incendio forestal en Sopó: columna de humo alerta a la comunidad cerca de Alpina",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/incendio-forestal-sopo-alpina-cundinamarca-24-diciembre-421247",
-      "fecha": "2026-12-24T18:50:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "eb3f3de63bd367cb",
-      "titulo": "Tres futbolistas colombianos en el listado de los 100 mejores del año, según el ranking anual de 'The Guardian'",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/tres-futbolistas-colombianos-listado-100-mejores-mundo-anio-2026-421246",
-      "fecha": "2026-12-24T18:43:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1b32f2ddcc999cf6",
-      "titulo": "Turismo y gastronomía, claves para la economía de Cali en diciembre tras el terremoto",
-      "categoria": "Cali",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/cali/turismo-y-gastronomia-claves-economia-cali-diciembre-terremoto-24-12-2026/",
-      "fecha": "2026-12-24T18:38:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ece102d6ded36cdf",
-      "titulo": "Fin de la novela: Franco Fagúndez se queda en Santa Fe a cambio de una cifra histórica para el club",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/fin-novela-franco-fagundez-se-queda-en-santa-fe-historica-cifra-421245",
-      "fecha": "2026-12-24T18:34:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "efe1ef57b01dcb1a",
-      "titulo": "Trump rebaja las expectativas sobre una intervención en Cuba",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-24T18:34:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "eb60f7b0d0d110c0",
-      "titulo": "Carnaval, salsa y cultura: así se vivirá la Feria de Cali este 28 de diciembre",
-      "categoria": "Cali",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/cali/feria-cali-28-diciembre-24-12-2026/",
-      "fecha": "2026-12-24T18:27:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2682ac735d297b9b",
-      "titulo": "Bogotá habilita nuevo puente peatonal y de bicicletas sobre la avenida Boyacá: costó $47.000 millones",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/nuevo-puente-avenida-boyaca-bogota-421243",
-      "fecha": "2026-12-24T18:14:58+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "58b79e19212113f5",
-      "titulo": "Cómo organizar los pagos del primer trimestre de 2027 sin afectar el bolsillo",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/como-organizar-los-pagos-del-primer-trimestre-de-2027-sin-afectar-el-bolsillo-4554182",
-      "fecha": "2026-12-24T18:08:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "635c4d81c39a869a",
-      "titulo": "Mirtha Legrand, la diva que sentó a la mesa al poder argentino, se despide de la TV",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/mirtha-legrand-la-diva-que-sento-a-la-mesa-al-poder-argentino-se-despide-de-la-tv-4554225",
-      "fecha": "2026-12-24T18:06:30+00:00",
       "imagen": ""
     }
   ],
