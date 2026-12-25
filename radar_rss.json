@@ -1,13 +1,346 @@
 {
-  "ultima_actualizacion": "2026-12-25T16:34:38.648393+00:00",
+  "ultima_actualizacion": "2026-12-25T21:37:18.736510+00:00",
   "titulares_rss": [
+    {
+      "id": "caad7cc605aba019",
+      "titulo": "Clima en Colombia para el fin de semana: estas ciudades tendrán temperaturas de hasta 38 °C",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/clima-fin-de-semana-26-27-diciembre-colombia-temperaturas-38-gardos-421313",
+      "fecha": "2026-12-25T21:04:49+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "42c9dc081deb431a",
+      "titulo": "Ikea alerta por filtración de datos de clientes tras ciberataque a proveedor externo",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/ikea-alerta-por-filtracion-de-datos-de-clientes-tras-ciberataque-a-proveedor-externo-4554614",
+      "fecha": "2026-12-25T21:01:07+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7cb451f1fc6f6873",
+      "titulo": "¡Atención! Banco Caja Social y Colmena Seguros reportaron un ciberataque",
+      "categoria": "Economía",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/ciberataque-banco-caja-social-la-colmenta-seguros-afectados-GF45263063",
+      "fecha": "2026-12-25T20:28:58+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2593905eb83a73cc",
+      "titulo": "Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027",
+      "categoria": "Economía",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/altos-costos-de-endeudamiento-e-inflacion-encabezan-los-riesgos-economicos-para-2027-4554586",
+      "fecha": "2026-12-25T20:18:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9bee45846778db53",
+      "titulo": "Cuba activa preparativos militares en Guantánamo por aumento de tensión con EE.UU.",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/cuba-activa-preparativos-militares-en-guantanamo-por-aumento-de-tension-con-ee-uu-4554613",
+      "fecha": "2026-12-25T20:13:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9ab50112c54a5e8d",
+      "titulo": "Abelardo de la Espriella tendrá seis meses para reorganizar el Estado: estos son los cambios que podrá realizar",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-tendra-seis-meses-para-reorganizar-el-estado-estos-son-los-cambios-que-podra-realizar-509025",
+      "fecha": "2026-12-25T20:10:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f56b2a399dd2cd9e",
+      "titulo": "Homicidios en Colombia disminuyeron 22% durante Nochebuena, según el balance de seguridad de la Policía Nacional",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/regiones/homicidios-en-colombia-disminuyeron-22-durante-nochebuena-segun-el-balance-de-seguridad-de-la-policia-nacional-509024",
+      "fecha": "2026-12-25T19:56:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b7a7b4289205f8b6",
+      "titulo": "Ocho personas quemadas en Navidad: la pólvora no da tregua en Antioquia y mantiene en alerta a los hospitales",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/ocho-personas-quemadas-en-navidad-la-polvora-no-da-tregua-en-antioquia-y-mantiene-en-alerta-a-los-hospitales-3611914",
+      "fecha": "2026-12-25T19:51:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "882d6c6585e8ac3a",
+      "titulo": "Las autoridades colombianas controlan incendios forestales a las afueras de Bogotá y en Medellín",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-25/las-autoridades-colombianas-controlan-incendios-forestales-a-las-afueras-de-bogota-y-en-medellin.html",
+      "fecha": "2026-12-25T19:36:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c45108b96e73d4d1",
+      "titulo": "Perú aprueba medidas económicas para enfrentar El Niño hasta diciembre de 2027",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/peru-aprueba-medidas-economicas-para-enfrentar-el-nino-hasta-diciembre-de-2027-4554608",
+      "fecha": "2026-12-25T19:33:59+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "683d787985fa405c",
+      "titulo": "Gobierno destinará $295.202 millones para mejorar viviendas afectadas por el terremoto",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/gobierno-destinara-295-202-millones-para-mejorar-viviendas-afectadas-por-el-terremoto-de-agosto-4554607",
+      "fecha": "2026-12-25T19:23:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "eac6d0e675502b95",
+      "titulo": "Tregua de Navidad en Ucrania: “Es la primera vez que veo un árbol iluminado”",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html",
+      "fecha": "2026-12-25T19:16:10+00:00",
+      "imagen": ""
+    },
     {
       "id": "3e97e7b2788b5dc8",
       "titulo": "🔴EN VIVO | Terremoto hoy 25 de diciembre de 2026: Epicentro, profundidad y último reporte del sismo",
       "categoria": "Colombia",
       "fuente": "La FM Actualidad",
       "url": "https://www.lafm.com.co/actualidad/terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-421285",
-      "fecha": "2026-12-25T16:31:17+00:00",
+      "fecha": "2026-12-25T19:16:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3507b8b328a210f9",
+      "titulo": "El río Paraguay alcanza nivel histórico en Asunción e intensas lluvias dejan 28 fallecidos",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-rio-paraguay-alcanza-nivel-historico-en-asuncion-e-intensas-lluvias-dejan-28-fallecidos-4554595",
+      "fecha": "2026-12-25T19:13:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "098d7e1e86112853",
+      "titulo": "Así fue la tremenda fiesta de Dayro Moreno en Navidad: ¿Los vecinos el mandaron la policía al goleador de Once Caldas?",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/dayro-moreno-fiesta-navidad-policia-video-viral-421306",
+      "fecha": "2026-12-25T19:13:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b8f2bc4c8144f630",
+      "titulo": "¿Un parqueadero dentro de un humedal? Sellan predio que operaba en espacio protegido en Bogotá",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/humedal-espacio-protegido-predio-bogota-ambiente-421297",
+      "fecha": "2026-12-25T19:12:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "26ab559e36763c38",
+      "titulo": "Se posesionó el nuevo comandante de la División de Asalto Aéreo; este es el perfil del general Eduardo Arias",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/quien-es-nuevo-comandante-division-asalto-aereo-fuerzas-militares-DF45260443",
+      "fecha": "2026-12-25T19:07:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ae02bac02672a69f",
+      "titulo": "Nivel de los embalses de Chingaza cayó más de seis puntos porcentuales en 15 días",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/nivel-de-los-embalses-de-chingaza-cayo-mas-de-seis-puntos-porcentuales-en-15-dias-4554569",
+      "fecha": "2026-12-25T19:07:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9cc813994f39eeee",
+      "titulo": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
+      "fecha": "2026-12-25T19:00:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1b546632cd0a2f36",
+      "titulo": "No basta con que el Estado tenga presencia en el campo",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/red-de-expertos/red-rural/no-basta-con-que-el-estado-tenga-presencia-en-el-campo/",
+      "fecha": "2026-12-25T19:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a875ed1eca1e02a6",
+      "titulo": "Aumentaron los casos de quemados con pólvora durante la noche de Navidad en Norte de Santander",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/cucuta-alerta-sanitaria-atencion-quemados-421228",
+      "fecha": "2026-12-25T19:00:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "89776f5aded966e7",
+      "titulo": "Miles de viajeros viven una pesadilla en Navidad por tormenta que golpea los vuelos en Estados Unidos",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/vuelos-retrasados-cancelados-en-estados-unidos-navidad-421304",
+      "fecha": "2026-12-25T18:56:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7e2dd898815a299e",
+      "titulo": "Temblor en Colombia hoy 25 de diciembre de 2026: conozca epicentro, magnitud y más detalles",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/temblor-en-colombia-hoy-25-de-diciembre-de-2026-conozca-epicentro-magnitud-y-mas-detalles-3611910",
+      "fecha": "2026-12-25T18:55:20+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c481290345daa7e6",
+      "titulo": "Assist Card negocia alianzas con el sector financiero y el retail para acelerar expansión",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/assist-card-negocia-alianzas-con-el-sector-financiero-y-el-retail-para-acelerar-expansion-4554581",
+      "fecha": "2026-12-25T18:51:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6a4a2554b3f7b8c6",
+      "titulo": "Así golpeó la violencia a la Navidad en el Caribe: cinco personas asesinadas durante Nochebuena en Barranquilla, Santa Marta y Cartagena",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/asi-golpeo-la-violencia-a-la-navidad-en-el-caribe-cinco-personas-asesinadas-durante-nochebuena-en-barranquilla-santa-marta-y-cartagena-3611907",
+      "fecha": "2026-12-25T18:30:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "941879ed8a50ea46",
+      "titulo": "Clamor en el norte del Cauca por Abel Carabalí, quien lleva 13 días secuestrado: organizaciones y comunidades exigen su liberación",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/clamor-en-el-norte-del-cauca-por-abel-carabali-quien-lleva-13-dias-secuestrado-organizaciones-y-comunidades-exigen-su-liberacion-3611906",
+      "fecha": "2026-12-25T18:25:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8c2f44857e2f1d40",
+      "titulo": "Exministro de Bolsonaro enfrenta acusación por presunto fraude con criptomonedas",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/exministro-de-bolsonaro-enfrenta-acusacion-por-presunto-fraude-con-criptomonedas-4554576",
+      "fecha": "2026-12-25T18:23:11+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d44df4722cd58361",
+      "titulo": "Incendio forestal en Sopó está controlado, pero se mantiene alerta por altas temperaturas",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/incendio-forestal-sopo-cundimaraca-control-emergencia-DF45260641",
+      "fecha": "2026-12-25T18:00:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "711f33f8cd975b0d",
+      "titulo": "Banco Caja Social y Colmena Seguros reportaron un incidente de ciberseguridad",
+      "categoria": "Tecnología",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/banco-caja-social-y-colmena-seguros-reportaron-un-incidente-de-ciberseguridad-4554549",
+      "fecha": "2026-12-25T17:57:07+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bd79847e4c6c05c9",
+      "titulo": "¿Se acerca una intervención de Estados Unidos en Cuba? La isla activa preparativos militares",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/intervencion-estados-unidos-cuba-isla-activa-preparativos-militares-421300",
+      "fecha": "2026-12-25T17:47:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "03b0ed97225f429f",
+      "titulo": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
+      "categoria": "Colombia",
+      "fuente": "Xataka",
+      "url": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago",
+      "fecha": "2026-12-25T17:30:24+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "708f7073160bffcb",
+      "titulo": "Confirmado: desde esta fecha rige la reforma tributaria de De La Espriella; así queda el calendario de nuevos impuestos",
+      "categoria": "Economía",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/reforma-tributaria-nuevos-impuestos-calendario-cambios-abelardo-de-la-espriella-421299",
+      "fecha": "2026-12-25T17:21:52+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "01bff07cf00dab25",
+      "titulo": "Una caja con tres balas y una amenaza de muerte: el nuevo capítulo de la convulsionada vida política de Ingrid Aguirre en Santa Marta",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/una-caja-con-tres-balas-y-una-amenaza-de-muerte-el-nuevo-capitulo-de-la-convulsionada-vida-politica-de-ingrid-aguirre-en-santa-marta-3611904",
+      "fecha": "2026-12-25T17:20:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "de87e72bef209322",
+      "titulo": "Navidad tranquila en Cali: homicidios cayeron a la mitad y las riñas se desplomaron durante la celebración",
+      "categoria": "Cali",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/navidad-tranquila-en-cali-homicidios-cayeron-a-la-mitad-y-las-rinas-se-desplomaron-durante-la-celebracion-3611903",
+      "fecha": "2026-12-25T17:17:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cdef3d406c455cfb",
+      "titulo": "GEB destacó que tribunal reconoció incumplimientos de Guatemala pese a fallo adverso",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/geb-destaco-que-tribunal-reconocio-incumplimientos-de-guatemala-pese-a-fallo-adverso-4554558",
+      "fecha": "2026-12-25T17:11:28+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3956f89172926d0d",
+      "titulo": "Noche de Navidad en Medellín y el Valle de Aburrá: dos homicidios por intolerancia y más de 11.000 riñas atendidas",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/noche-de-navidad-en-medellin-y-el-valle-de-aburra-dos-homicidios-por-intolerancia-y-mas-de-11-000-rinas-atendidas-3611899",
+      "fecha": "2026-12-25T16:50:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "25db1d09d5887c83",
+      "titulo": "Hidroituango aportará $20.000 millones para reconstruir viviendas afectadas por sismo",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/hidroituango-financiara-un-tercio-de-un-proyecto-de-vivienda-rural-por-60-000-millones-4554548",
+      "fecha": "2026-12-25T16:37:56+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1adc525738c03f4a",
+      "titulo": "Torneo JAV entra en su etapa final",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/deportes/torneo-jav-entra-en-su-etapa-final/",
+      "fecha": "2026-12-25T16:33:11+00:00",
       "imagen": ""
     },
     {
@@ -38,6 +371,15 @@
       "imagen": ""
     },
     {
+      "id": "5b76d68ec5fef916",
+      "titulo": "‘Que no haya elecciones en 2027’: alcalde de Cartagena Dumek Turbay propone ampliar periodos de alcaldes y gobernadores hasta 2030",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/que-no-haya-elecciones-en-2027-alcalde-de-cartagena-dumek-turbay-propone-ampliar-periodos-de-alcaldes-y-gobernadores-hasta-3611902",
+      "fecha": "2026-12-25T16:01:00+00:00",
+      "imagen": ""
+    },
+    {
       "id": "79682c00032b453e",
       "titulo": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
       "categoria": "Colombia",
@@ -53,6 +395,15 @@
       "fuente": "La FM Actualidad",
       "url": "https://www.lafm.com.co/actualidad/bogota-homicidios-bajaron-nochebuena-policia-llamadas-orden-publico-421295",
       "fecha": "2026-12-25T15:59:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "19203a558d39acd6",
+      "titulo": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/mexico/2026-12-25/detenidos-cuatro-integrantes-de-los-mayos-en-sinaloa.html",
+      "fecha": "2026-12-25T15:47:54+00:00",
       "imagen": ""
     },
     {
@@ -89,15 +440,6 @@
       "fuente": "La FM Actualidad",
       "url": "https://www.lafm.com.co/actualidad/luto-en-santa-marta-murio-eduardo-davila-maximo-accionista-union-magdalena-421293",
       "fecha": "2026-12-25T15:23:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "deae35efd1567987",
-      "titulo": "Nueve incendios en un día ponen en alerta los cerros de Medellín en plena Navidad",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/nueve-incendios-en-un-dia-ponen-en-alerta-los-cerros-de-medellin-en-plena-navidad-3611883",
-      "fecha": "2026-12-25T15:22:58+00:00",
       "imagen": ""
     },
     {
@@ -192,353 +534,11 @@
     },
     {
       "id": "a2a6d706dff51011",
-      "titulo": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 300 vuelos en Navidad",
+      "titulo": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 400 vuelos en Navidad",
       "categoria": "Deportes",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html",
       "fecha": "2026-12-25T14:03:53+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1aeff404dd7ef503",
-      "titulo": "Balance de mercados globales en 2026",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/analisis/camilo-salah-2939294/balance-de-mercados-globales-en-2026-4554532",
-      "fecha": "2026-12-25T14:01:56+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e4225b0b3d074659",
-      "titulo": "Así es Belén hoy, la ciudad en la que nació Jesús y que está afectada por el conflicto bélico",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/belen-ciudad-nacio-jesus-como-es-hoy-conflicto-israel-palestina-421283",
-      "fecha": "2026-12-25T14:01:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "eaf2ccc7740834f3",
-      "titulo": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
-      "fecha": "2026-12-25T14:00:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7e2ac8b14b4c7769",
-      "titulo": "En diciembre van más de 720 vehículos retirados de las vías por incumplir normas de seguridad",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/en-diciembre-van-mas-de-720-vehiculos-retirados-de-las-vias-por-incumplir-normas-de-seguridad-CG45257445",
-      "fecha": "2026-12-25T13:59:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "70077d594afbb4c6",
-      "titulo": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-25T13:59:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ddc47fc5f0471ba7",
-      "titulo": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-25T13:58:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8daf62ff338baa0c",
-      "titulo": "China tiene previsto aumentar el gasto el próximo año para impulsar la economía",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/china-tiene-previsto-aumentar-el-gasto-el-proximo-ano-para-impulsar-la-economia-4554529",
-      "fecha": "2026-12-25T13:49:30+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "82cf204de5a624f8",
-      "titulo": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
-      "fecha": "2026-12-25T13:45:59+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f98e917e473a9213",
-      "titulo": "Feria de Cali 2026: este es el horario del salsódromo y otros eventos en el primer día",
-      "categoria": "Cali",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/feria-de-cali-horario-salsodromo-y-eventos-primer-dia-421277",
-      "fecha": "2026-12-25T13:30:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f492d9d61d904578",
-      "titulo": "Encuentran sin vida a la niña de 10 años desaparecida tras naufragio en López de Micay",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/encuentran-sin-vida-nina-desaparecida-naufragio-lopez-micay-421280",
-      "fecha": "2026-12-25T13:19:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0dd7dd9be9de4485",
-      "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
-      "fecha": "2026-12-25T13:00:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b292f900e309ddc1",
-      "titulo": "Trump confirmó que Rubio mantiene conversaciones con Cuba en medio de tensiones",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/trump-aseguro-que-cuba-esta-debilitada-y-confirmo-conversaciones-de-marco-rubio-con-la-isla-4554519",
-      "fecha": "2026-12-25T12:54:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2da5c0f8fcb5bb86",
-      "titulo": "El Papa León da la voz de alarma sobre la inteligencia artificial en su sermón de Navidad",
-      "categoria": "Tecnología",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/el-papa-leon-da-la-voz-de-alarma-sobre-la-inteligencia-artificial-en-su-sermon-de-navidad-4554516",
-      "fecha": "2026-12-25T12:46:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1f03df4f2170752d",
-      "titulo": "Barichara despedirá al maestro David Manzur con honores y prepara un homenaje a su legado artístico",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/barichara-despedira-a-david-manzur-con-honores-y-prepara-un-homenaje-a-su-legado-artistico-421276",
-      "fecha": "2026-12-25T12:45:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e37a5e0e61276481",
-      "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-25T12:31:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9a3da84bd51381f4",
-      "titulo": "Discord y Xbox están rehaciendo sus apps con el mismo lenguaje. En plena crisis de RAM, es una noticia fabulosa",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/aplicaciones/discord-xbox-estan-rehaciendo-sus-apps-lenguaje-plena-crisis-ram-noticia-fabulosa",
-      "fecha": "2026-12-25T12:30:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "df18dfa7cb2d80a1",
-      "titulo": "Andi alerta por aumento del 121 % en el precio del gas para producir acero en Colombia",
-      "categoria": "Colombia",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/importaciones-acero-asiatico-costos-energia-industria-colombiana-421274",
-      "fecha": "2026-12-25T12:29:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ac4e7515b4fed616",
-      "titulo": "Trump amenaza a Cuba: decidirá en dos semanas si ordena una operación militar contra la isla",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/donald-trump-da-dos-semanas-para-decidir-futuro-de-cuba-421273",
-      "fecha": "2026-12-25T12:21:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "355b953fb7ba3333",
-      "titulo": "El papa León XIV espera que la \"paz de la Navidad\" se expanda por el mundo",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/papa-xiv-mensaje-navidad-paz-expansion-mundo-421272",
-      "fecha": "2026-12-25T12:08:07+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cae4cf4f3e2f5748",
-      "titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-25T12:03:36+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b62a86a45d7ce3d7",
-      "titulo": "Temo convertirme en el padre que no deseo en Navidad",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/opinion/temo-convertirme-padre-que-no-deseo-navidad",
-      "fecha": "2026-12-25T12:00:28+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cb5a63b43515705b",
-      "titulo": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
-      "fecha": "2026-12-25T11:52:04+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "26a7ca0a67808e07",
-      "titulo": "Alguien ha calculado cuánto se está invirtiendo este año en ladrillo en España y se ha encontrado con un récord de 16.300 millones",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones",
-      "fecha": "2026-12-25T11:30:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "14e920fb74259842",
-      "titulo": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
-      "categoria": "Colombia",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/japón-gobierno-aprueba-presupuesto-récord-para-el-año-fiscal-2027/a-80295452?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-25T11:05:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f6d8d5a5d871b5c7",
-      "titulo": "Los oftalmólogos coinciden: “Las lesiones oculares por corcho de champán son poco comunes, pero pueden ser devastadores cuando ocurren”",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/oftalmologos-coinciden-lesiones-oculares-corcho-champan-poco-comunes-pueden-ser-devastadores-cuando-ocurren",
-      "fecha": "2026-12-25T11:00:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e86854249ca36424",
-      "titulo": "Ucrania vive su año más sangriento desde 2022 pese a la tregua navideña",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/internacional/2026-12-25/ucrania-vive-su-ano-mas-sangriento-desde-2022-pese-a-la-tregua-navidena.html",
-      "fecha": "2026-12-25T10:54:44+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5b6b8037feb61407",
-      "titulo": "Rusia reabre el puente de Crimea bajo un “esquema temporal”",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/rusia-reabre-el-puente-de-crimea-bajo-un-esquema-temporal/a-80295015?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-25T10:25:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b5a81cfb44e4ddb9",
-      "titulo": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-25T10:10:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "65daee3e914c589e",
-      "titulo": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\"",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
-      "fecha": "2026-12-25T10:00:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2648066d6b880567",
-      "titulo": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
-      "fecha": "2026-12-25T09:32:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "59139f78265e6cb1",
-      "titulo": "Los exguerrilleros de las FARC, tras el asesinato de más de 500 de sus compañeros: “No podemos pasar el pesimismo a nuestros niños”",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-12-25/los-exguerrilleros-de-las-farc-tras-el-asesinato-de-mas-de-500-de-sus-companeros-no-podemos-pasar-el-pesimismo-a-nuestros-ninos.html",
-      "fecha": "2026-12-25T09:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a144b25a53375cc2",
-      "titulo": "Inflación, embalses bajos y riesgo de dengue: se agudizan los efectos de ‘El Niño’ en Colombia",
-      "categoria": "Economía",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-12-25/inflacion-embalses-bajos-y-riesgo-de-dengue-se-agudizan-los-efectos-de-el-nino-en-colombia.html",
-      "fecha": "2026-12-25T09:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8d560307e6031d81",
-      "titulo": "Pascuas, perdón, penitencia, pecados presidenciales",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/us/2026-12-25/pascuas-perdon-penitencia-pecados-presidenciales.html",
-      "fecha": "2026-12-25T09:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "19e45d534a48d772",
-      "titulo": "“¿Santa me puede devolver a mi papá?”: la desolación de las familias que pasan esta Navidad separadas por el ICE",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/us/migracion/2026-12-25/santa-me-puede-devolver-a-mi-papa-la-desolacion-de-las-familias-que-pasan-esta-navidad-separadas-por-el-ice.html",
-      "fecha": "2026-12-25T09:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "dc5aac1e6d8e33fc",
-      "titulo": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/argentina/2026-12-25/javier-milei-busca-suavizar-su-discurso-tras-su-ano-mas-complicado-y-con-la-mirada-puesta-en-la-campana-de-2027.html",
-      "fecha": "2026-12-25T09:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "39d7bf4ecac35f3f",
-      "titulo": "Gildo Insfrán, el caudillo que lleva tres décadas gobernando un rincón de Argentina",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/argentina/2026-12-25/gildo-insfran-el-caudillo-que-lleva-tres-decadas-gobernando-un-rincon-de-argentina.html",
-      "fecha": "2026-12-25T09:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3596df2a9f950263",
-      "titulo": "Una escuela vacía en el corazón de Vaca Muerta por altas emisiones de metano",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-futura/2026-12-25/una-escuela-vacia-en-el-corazon-de-vaca-muerta-por-altas-emisiones-de-metano.html",
-      "fecha": "2026-12-25T09:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "82559772678979cf",
-      "titulo": "Sangría en Nochebuena: Las plataformas confirman 16 series canceladas en una sola noche",
-      "categoria": "Tendencias",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/television/series/2026-12-25/las-plataformas-confirman-16-series-canceladas-en-una-sola-noche.html",
-      "fecha": "2026-12-25T09:10:58+00:00",
       "imagen": ""
     }
   ],
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 9
+      "titulares": 8
     },
     {
       "nombre": "El Espectador",
@@ -590,7 +590,7 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 28
+      "titulares": 26
     },
     {
       "nombre": "DW Español",
@@ -620,7 +620,7 @@
       "nombre": "La FM Deportes",
       "url": "https://www.lafm.com.co/rss/deportes.xml",
       "estado": "correcto",
-      "titulares": 20
+      "titulares": 19
     },
     {
       "nombre": "La FM Economía",
@@ -651,21 +651,19 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 30
+      "titulares": 23
     },
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "error",
-      "titulares": 0,
-      "detalle": "El feed no contiene entradas."
+      "estado": "correcto",
+      "titulares": 35
     },
     {
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
-      "estado": "error",
-      "titulares": 0,
-      "detalle": "415 Client Error: Unsupported Media Type for url: https://choco7dias.com/feed/"
+      "estado": "correcto",
+      "titulares": 5
     },
     {
       "nombre": "La Patria — Caldas",
