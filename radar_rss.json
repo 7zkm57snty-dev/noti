@@ -1,6 +1,168 @@
 {
-  "ultima_actualizacion": "2026-12-25T21:37:18.736510+00:00",
+  "ultima_actualizacion": "2026-12-26T01:46:48.257069+00:00",
   "titulares_rss": [
+    {
+      "id": "f5df593562ab4bf2",
+      "titulo": "Extinguen por completo el incendio forestal en Sopó, confirmó el gobernador de Cundinamarca Jorge Emilio Rey",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/extinguen-por-completo-el-incendio-forestal-en-sopo-confirmo-el-gobernador-jorge-emilio-rey-3611947",
+      "fecha": "2026-12-26T01:13:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7d094e37806b888c",
+      "titulo": "Diez municipios de Colombia superaron los 36 °C en Navidad: Bolívar registró la temperatura más alta del país",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/diez-municipios-de-colombia-superaron-los-36-c-en-navidad-bolivar-registro-la-temperatura-mas-alta-del-pais-3611948",
+      "fecha": "2026-12-26T00:52:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e2b142cf77c29fd2",
+      "titulo": "Vinicius podría dejar el Real Madrid en enero: un gigante de la Premier League gestiona el fichaje",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/vinicius-podria-dejar-real-madrid-enero-fichaje-arsenal-421323",
+      "fecha": "2026-12-26T00:34:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "58166ebe4d625aa3",
+      "titulo": "Javier Milei pronostica el \"inevitable final\" de la inflación en Argentina: estas son sus razones",
+      "categoria": "Economía",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/javier-milei-pronostica-final-inflacion-argentina-421322",
+      "fecha": "2026-12-26T00:26:23+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3a532c15135e400d",
+      "titulo": "Explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/explosiones-en-ucrania-tras-fin-de-la-tregua-por-navidad-con-rusia/a-80296570?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-26T00:21:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f48a1a70c2ca94bc",
+      "titulo": "Fuertes explosiones en Kiev tras el fin de la tregua por Navidad entre Ucrania y Rusia",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/explosiones-kiev-fin-tregua-navidad-guerra-ucrania-rusia-421321",
+      "fecha": "2026-12-26T00:17:44+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "32a3c69261963962",
+      "titulo": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-26T00:01:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1fd62046ce98e633",
+      "titulo": "Terror en aguas del Pacífico: más de 40 personas quedaron a la deriva tras volcamiento de lancha; ellas eran las cinco víctimas que no sobrevivieron",
+      "categoria": "Cali",
+      "fuente": "El Tiempo Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/terror-en-aguas-del-pacifico-mas-de-40-personas-quedaron-a-la-deriva-tras-volcamiento-de-lancha-ellas-eran-las-cinco-victimas-que-no-sobrevivieron-3611720",
+      "fecha": "2026-12-25T23:52:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a39e0377252aed70",
+      "titulo": "Policías cambian las patrullas por muñecos para llevar mensajes navideños y prevención al Valle del Cauca: gira con la gobernadora del Valle",
+      "categoria": "Valle del Cauca",
+      "fuente": "El Tiempo Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/policias-cambian-las-patrullas-por-munecos-para-llevar-mensajes-navidenos-y-prevencion-al-valle-del-cauca-gira-con-la-gobernadora-del-valle-3611821",
+      "fecha": "2026-12-25T23:48:15+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ea799ec0eeba6beb",
+      "titulo": "Cali, lista para la Feria con proyección de $ 450.000 millones: empieza con el Salsódromo en un kilómetro de fiesta gratuita y más de 2.800 bailarines",
+      "categoria": "Cali",
+      "fuente": "El Tiempo Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/cali-lista-para-la-feria-con-proyeccion-de-450-000-millones-empieza-con-el-salsodromo-en-un-kilometro-de-fiesta-gratuita-y-mas-de-2-800-bailarines-3611788",
+      "fecha": "2026-12-25T23:41:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c3732b96e8112b85",
+      "titulo": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
+      "categoria": "Tendencias",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-25T22:28:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "68377f702f175186",
+      "titulo": "El posible nuevo equipo de Miguel Ángel 'Supermán' López cuando termine su sanción por dopaje",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/posible-nuevo-equipo-miguel-angel-lopez-termine-suspension-dopaje-421316",
+      "fecha": "2026-12-25T22:24:07+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2be7590cb4b9be6a",
+      "titulo": "Termina la tregua por Navidad entre Ucrania y Rusia",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/termina-la-tregua-por-navidad-entre-ucrania-y-rusia/a-80296506?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-25T22:16:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "70a19c546e42dfdb",
+      "titulo": "Nuevos impuestos comenzarán a regir desde enero de 2027 y este será su calendario",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628",
+      "fecha": "2026-12-25T22:10:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "8d64f0db3d59bf5f",
+      "titulo": "Disminuyeron un 22% los homicidios en Colombia durante Nochebuena",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/reduccion-homicidios-navidad-colombia-2026-GF45263014",
+      "fecha": "2026-12-25T21:59:45+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3e97e7b2788b5dc8",
+      "titulo": "🔴EN VIVO | Terremoto hoy 25 de diciembre de 2026: Epicentro, profundidad y último reporte del sismo",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-421285",
+      "fecha": "2026-12-25T21:59:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4c952ffb851610e6",
+      "titulo": "Gobierno cambia reglas para vivienda en zonas afectadas por el terremoto: se podrán levantar casas prefabricadas sin licencia",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/reglas-construccion-vivienda-terremoto-casas-prefabricadas-sin-licencia-LF45263585",
+      "fecha": "2026-12-25T21:42:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "82cf204de5a624f8",
+      "titulo": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html",
+      "fecha": "2026-12-25T21:35:47+00:00",
+      "imagen": ""
+    },
     {
       "id": "caad7cc605aba019",
       "titulo": "Clima en Colombia para el fin de semana: estas ciudades tendrán temperaturas de hasta 38 °C",
@@ -93,7 +255,7 @@
     },
     {
       "id": "683d787985fa405c",
-      "titulo": "Gobierno destinará $295.202 millones para mejorar viviendas afectadas por el terremoto",
+      "titulo": "Gobierno destinará $295.202 millones para mejorar afectaciones por el terremoto",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/economia/gobierno-destinara-295-202-millones-para-mejorar-viviendas-afectadas-por-el-terremoto-de-agosto-4554607",
@@ -107,15 +269,6 @@
       "fuente": "El País Colombia",
       "url": "https://elpais.com/internacional/2026-12-25/tregua-de-navidad-en-ucrania-es-la-primera-vez-que-veo-un-arbol-iluminado.html",
       "fecha": "2026-12-25T19:16:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3e97e7b2788b5dc8",
-      "titulo": "🔴EN VIVO | Terremoto hoy 25 de diciembre de 2026: Epicentro, profundidad y último reporte del sismo",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-421285",
-      "fecha": "2026-12-25T19:16:02+00:00",
       "imagen": ""
     },
     {
@@ -387,159 +540,6 @@
       "url": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
       "fecha": "2026-12-25T16:00:26+00:00",
       "imagen": ""
-    },
-    {
-      "id": "a1f0bfa6d421d6ef",
-      "titulo": "Bogotá: los homicidios bajaron un 45 % en Nochebuena y la Policía recibió más de 17.000 llamadas",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/bogota-homicidios-bajaron-nochebuena-policia-llamadas-orden-publico-421295",
-      "fecha": "2026-12-25T15:59:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "19203a558d39acd6",
-      "titulo": "Detenidos cuatro integrantes de Los Mayitos en Sinaloa",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/mexico/2026-12-25/detenidos-cuatro-integrantes-de-los-mayos-en-sinaloa.html",
-      "fecha": "2026-12-25T15:47:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d182cbdca5e53840",
-      "titulo": "La Costa Pacífica de Nariño está en alerta ante el aumento de las mareas: en Tumaco, operadores turísticos se preparan para enfrentar el fenómeno",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/la-costa-pacifica-de-narino-esta-en-alerta-ante-el-aumento-de-las-mareas-en-tumaco-operadores-turisticos-se-preparan-para-enfrentar-el-fenomeno-3611889",
-      "fecha": "2026-12-25T15:45:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "909cba3bb3e2c3c4",
-      "titulo": "Las sombras y controversias de Eduardo Dávila, el empresario de Santa Marta que dirigió al Unión Magdalena entre condenas, polémicas y descensos",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/las-sombras-y-controversias-de-eduardo-davila-el-empresario-de-santa-marta-que-dirigio-al-union-magdalena-entre-condenas-polemicas-y-descensos-3611887",
-      "fecha": "2026-12-25T15:35:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "21bb36a403d14691",
-      "titulo": "Sirvienta, muchacha y otras formas cobardes de nombrar el trabajo doméstico",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-social/sirvienta-muchacha-y-otras-formas-cobardes-de-nombrar-el-trabajo-domestico/",
-      "fecha": "2026-12-25T15:30:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "695fa3e6930f4671",
-      "titulo": "Murió Eduardo Dávila, máximo accionista del Unión Magdalena en Santa Marta",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/luto-en-santa-marta-murio-eduardo-davila-maximo-accionista-union-magdalena-421293",
-      "fecha": "2026-12-25T15:23:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e10a5ccd392be93c",
-      "titulo": "Los homicidios durante Nochebuena bajaron un 22% y ocho personas murieron en las vías de Colombia",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/seguridad-nochebuena-bajaron-homicidios-ocho-personas-murieron-vias-421292",
-      "fecha": "2026-12-25T15:19:38+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f5aa99c1ec3aac60",
-      "titulo": "Ban100 colocó más de $56.000 millones en titularización de cartera de libranza",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/ban100-coloco-mas-de-56-000-millones-en-titularizacion-de-cartera-de-libranza-4554541",
-      "fecha": "2026-12-25T15:09:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "dd905040e00b106a",
-      "titulo": "Pensionados que ganan más del mínimo recibirían este aumento en 2027",
-      "categoria": "Economía",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/mesada-pensional-2027-aumento-mas-del-salario-minimo-421287",
-      "fecha": "2026-12-25T15:09:02+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "60f04ed12dad1cc5",
-      "titulo": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
-      "fecha": "2026-12-25T15:00:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b1c24d50166eba4b",
-      "titulo": "Educar contra el miedo exige cambiar los colegios, no solo al alumno",
-      "categoria": "Colombia",
-      "fuente": "La Silla Vacía",
-      "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-educacion/educar-contra-el-miedo-exige-cambiar-los-colegios-no-solo-al-alumno/",
-      "fecha": "2026-12-25T15:00:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "849dddbb88e21d8d",
-      "titulo": "Reforma tributaria sancionada por De La Espriella: estos son los cambios en impuestos, salud y gasto público",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012",
-      "fecha": "2026-12-25T14:42:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "02e1e06ada9e7c08",
-      "titulo": "El PP y el PSOE cierran filas con el discurso del Rey",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
-      "fecha": "2026-12-25T14:37:56+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a6999d2786cefe54",
-      "titulo": "Eduardo Enrique Dávila Armenta",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/obituarios/eduardo-enrique-davila-armenta-n-1950-2026-4554537",
-      "fecha": "2026-12-25T14:29:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5e659772a0b8f42f",
-      "titulo": "Exministro venezolano de Industria e Hidrocarburos recibió casa por cárcel",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/exministro-venezolano-de-industria-e-hidrocarburos-recibio-casa-por-carcel-4554535",
-      "fecha": "2026-12-25T14:27:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b0e502b37761e3c5",
-      "titulo": "Incendio forestal en Sopó: Bomberos reportan reactivación de focos y esperan apoyo aéreo",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/incendio-forestal-en-sopo-nuevos-focos-y-apoyo-aereo-421284",
-      "fecha": "2026-12-25T14:05:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a2a6d706dff51011",
-      "titulo": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 400 vuelos en Navidad",
-      "categoria": "Deportes",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html",
-      "fecha": "2026-12-25T14:03:53+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -596,7 +596,7 @@
       "nombre": "DW Español",
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "estado": "correcto",
-      "titulares": 13
+      "titulares": 11
     },
     {
       "nombre": "Xataka",
@@ -620,7 +620,7 @@
       "nombre": "La FM Deportes",
       "url": "https://www.lafm.com.co/rss/deportes.xml",
       "estado": "correcto",
-      "titulares": 19
+      "titulares": 18
     },
     {
       "nombre": "La FM Economía",
@@ -651,7 +651,7 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 23
+      "titulares": 18
     },
     {
       "nombre": "El Diario — Pereira",
@@ -663,7 +663,7 @@
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
       "estado": "correcto",
-      "titulares": 5
+      "titulares": 1
     },
     {
       "nombre": "La Patria — Caldas",
