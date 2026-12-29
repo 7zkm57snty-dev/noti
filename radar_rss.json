@@ -1,13 +1,13 @@
 {
-  "ultima_actualizacion": "2026-12-28T18:59:35.360901+00:00",
+  "ultima_actualizacion": "2026-12-29T02:23:59.649291+00:00",
   "titulares_rss": [
     {
       "id": "fa1cff47aa220248",
-      "titulo": "Trump acusa a Cuba de tener un programa encubierto de armas y Díaz-Canel lo califica como un \"pretexto calumnioso y falso\"",
-      "categoria": "Cali",
+      "titulo": "Trump deja la puerta abierta a nuevos ataques y Cuba dice que no negociará bajo presión",
+      "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-28T18:59:35.360901+00:00",
+      "fecha": "2026-12-29T02:23:59.649291+00:00",
       "imagen": ""
     },
     {
@@ -16,43 +16,430 @@
       "categoria": "Internacional",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
-      "fecha": "2026-12-28T18:55:38+00:00",
+      "fecha": "2026-12-29T02:12:56+00:00",
       "imagen": ""
     },
     {
-      "id": "d05c4d79d5cb4254",
-      "titulo": "Ataques contra Cuba llevan a demócratas a tratar de poner coto a poderes de guerra de Trump",
+      "id": "f73a5b4b364a5798",
+      "titulo": "Nicolás Maduro habría liberado presos para que ingresen a Estados Unidos por la frontera mexicana: esto dice Donald Trump",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/trump-demanda-nicolas-maduro-liberar-presos-estados-unidos-frontera-mexico-421542",
+      "fecha": "2026-12-29T02:02:16+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0f4b03f120863995",
+      "titulo": "Henry Fiol llega a la feria de Cali para celebrar la esencia de la salsa",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tendencias/henry-fiol-en-tienda-vieja-feria-de-cali-2026/",
+      "fecha": "2026-12-29T01:59:15+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "eef57de3e079499a",
+      "titulo": "Colpensiones anuncia cambios en sus servicios para fin de año: estos trámites estarán suspendidos hasta enero de 2027",
+      "categoria": "Economía",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/colpensiones-servicios-suspenden-tramites-fin-dee-ano-fechas-inicio-421540",
+      "fecha": "2026-12-29T01:49:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "372cbb11630baa81",
+      "titulo": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cmj667eg620wo?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-29T01:47:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "dc085dcd6004b057",
+      "titulo": "¿Cuántos homicidios registra Cali en 2026? Las diferencias entre las cifras de Medicina Legal y la Alcaldía",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/cali/cifras-de-homicidios-en-cali-2026-personeria-observatorio-seguridad/",
+      "fecha": "2026-12-29T01:46:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a2dfee3602c92526",
+      "titulo": "'Disidentes obligaban a las comunidades a trabajar haciendo la carretera del Naya y deforestaron Farallones': gobernadora del Valle sobre bombardeo",
+      "categoria": "Deportes",
+      "fuente": "El Tiempo Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/disidentes-obligaban-a-las-comunidades-a-trabajar-haciendo-la-carretera-del-naya-y-deforestaron-farallones-gobernadora-del-valle-sobre-bombardeo-3612300",
+      "fecha": "2026-12-29T01:41:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "508735793d5587c3",
+      "titulo": "Emergencia en la costa de Nariño: avance del mar destruye 27 viviendas y deja más de mil afectadas; temor por las playas de Tumaco",
+      "categoria": "Cali",
+      "fuente": "El Tiempo Cali",
+      "url": "https://www.eltiempo.com/colombia/cali/emergencia-en-la-costa-de-narino-avance-del-mar-destruye-27-viviendas-y-deja-mas-de-mil-afectadas-temor-por-las-playas-de-tumaco-3612285",
+      "fecha": "2026-12-29T01:39:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3e3ca5e8f5255cf1",
+      "titulo": "EPM alerta por sequía histórica y riesgo de cortes en 2027 en Medellín: 'Nunca habíamos visto caudales tan bajitos'",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/epm-alerta-por-sequia-historica-y-riesgo-de-cortes-en-2027-en-medellin-nunca-habiamos-visto-caudales-tan-bajitos-3612366",
+      "fecha": "2026-12-29T01:37:18+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "13ccf97ddcf83744",
+      "titulo": "¿Cómo llegar al barrio Obrero durante la Feria de Cali 2026? Estas son las rutas y horarios del MIO",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/cali/ruta-especial-del-mio-barrio-obrero-feria-de-cali-2026/",
+      "fecha": "2026-12-29T01:27:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "64608610da50e889",
+      "titulo": "“Esos bandidos buscan nueva guarida”: De La Espriella alerta que jefes del ELN huirían de Cuba a Nicaragua",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/cabecillas-del-eln-huyen-de-cuba-a-nicaragua-alerta-abelardo-MA45325449",
+      "fecha": "2026-12-29T01:25:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ca9eb266a749d213",
+      "titulo": "Supersubsidio intervino a Comfenalco Santander por 12 meses",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/supersubsidio-intervino-a-comfenalco-santander-por-12-meses-4555688",
+      "fecha": "2026-12-29T01:20:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c4956e455efe3e22",
+      "titulo": "Millonarios ficharía a un reconocido volante argentino para reemplazar a Mackalister Silva",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/millonarios-ficharia-volante-argentino-para-reemplazar-mackalister-silva-421538",
+      "fecha": "2026-12-29T01:18:48+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "883503728e1d1039",
+      "titulo": "Lesionados por pólvora en el Valle del Cauca: Cali registra un aumento del 34,5 % y Colombia suma 946 casos",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/regionales/valle-del-cauca/lesionados-por-polvora-en-el-valle-del-cauca-ins-cali-2026/",
+      "fecha": "2026-12-29T01:18:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "5e55038c3d8b5422",
+      "titulo": "El presidente Abelardo de la Espriella pide investigar el uso de drones cubanos en Colombia",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-29/el-presidente-abelardo-de-la-espriella-pide-investigar-el-uso-de-drones-cubanos-en-colombia.html",
+      "fecha": "2026-12-29T00:55:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3d3607b0cd496c58",
+      "titulo": "Ataque saudí en puerto yemenita de Mocha deja al menos 10 muertos",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/ataque-saudí-en-puerto-yemenita-de-mocha-deja-al-menos-10-muertos/a-80311175?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-29T00:48:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "baee92578d7bc231",
+      "titulo": "Infivalle impulsa la recuperación empresarial del Valle del Cauca",
+      "categoria": "Valle del Cauca",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/regionales/valle-del-cauca/infivalle-reactivacion-terremoto-valle-9000-millones-fonder-valle/",
+      "fecha": "2026-12-29T00:45:30+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6e1381e2e18c24c9",
+      "titulo": "Miles de cubanos se manifiestan en La Habana para oponerse al ataque estadounidense",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/miles-de-cubanos-se-manifiestan-en-la-habana-nueva-york-y-turquia-para-oponerse-al-ataque-estadounidense-contra-cuba-4555620",
+      "fecha": "2026-12-29T00:28:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fc2e4f5ba0aac3da",
+      "titulo": "Tras ataques del presidente Donald Trump a Cuba, ¿Quién ejerce el poder en La Habana?",
       "categoria": "Internacional",
       "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/los-ataques-contra-cuba-llevan-a-democratas-a-tratar-de-poner-coto-a-poderes-de-guerra-de-trump-4555369",
-      "fecha": "2026-12-28T18:52:05+00:00",
+      "url": "https://www.larepublica.co/globoeconomia/tras-los-ataques-de-trump-a-cuba-quien-ejerce-el-poder-en-la-habana-4555570",
+      "fecha": "2026-12-29T00:27:42+00:00",
       "imagen": ""
     },
     {
-      "id": "69d614b019745404",
-      "titulo": "El dólar registró un incremento en torno a los $20 el primer día de la última semana del año",
+      "id": "79334bcee914a99c",
+      "titulo": "¿Por qué hay más infartos en la mañana? Cómo cuidar el corazón al despertar después de los 60",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/los-anos-al-tablero/infartos-en-la-manana-corazon-despues-de-los-60/",
+      "fecha": "2026-12-29T00:20:50+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a2858c14671a67b9",
+      "titulo": "Crisis en Cuba: habitante de La Habana revela cómo se vive tras el ataque de Estados Unidos",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/crisis-en-cuba-habitante-de-la-habana-revela-como-se-vive-tras-el-ataque-de-estados-unidos-421534",
+      "fecha": "2026-12-29T00:02:59+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "233c01558551ad44",
+      "titulo": "Top 10 de infracciones de tránsito con mayor número de comparendos",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/colombia/multas-de-transito-mas-frecuentes-en-colombia-el-top-10/",
+      "fecha": "2026-12-28T23:51:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e3dc7637f88c9ac5",
+      "titulo": "De la Espriella ordenó investigar si drones usados por grupos criminales en Colombia son de origen cubano",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/drones-origen-cuba-ataques-contra-colombia-investigacion-OA45321870",
+      "fecha": "2026-12-28T23:49:43+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "cd929fed5540b271",
+      "titulo": "¿Subirá el dólar en Colombia tras el ataque a Cuba? Esta sería la tendencia para diciembre y enero",
+      "categoria": "Economía",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/dolar-colombia-precio-proyeccion-tras-ataque-eeuu-cuba-421533",
+      "fecha": "2026-12-28T23:46:11+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0281fa6afbe237e8",
+      "titulo": "Altos mandos de la Policía llegan a Barranquilla para enfrentar ola de homicidios: esta será la intervención contra las estructuras criminales",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/altos-mandos-de-la-policia-llegan-a-barranquilla-para-enfrentar-ola-de-homicidios-esta-sera-la-intervencion-contra-las-estructuras-criminales-3612399",
+      "fecha": "2026-12-28T23:45:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3963f751fd82c592",
+      "titulo": "La Creg permitirá usar plantas de emergencia para bajar el consumo energético",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/la-creg-permitira-el-uso-de-plantas-de-emergencia-para-reducir-el-consumo-energetico-4555541",
+      "fecha": "2026-12-28T23:42:34+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2eaab85f3cbcb569",
+      "titulo": "¿Viajar por carretera en Año Nuevo?",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/colombia/restricciones-para-vehiculos-de-carga-en-ano-nuevo-y-reyes/",
+      "fecha": "2026-12-28T23:42:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b88f0982f3e0e112",
+      "titulo": "La región representa el 25% de la comunidad global de Cashi en su proceso de expansión",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/la-region-representa-para-cashi-25-de-su-comunidad-global-en-medio-de-su-expansion-4555596",
+      "fecha": "2026-12-28T23:39:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d76944445a065c8c",
+      "titulo": "Supersubsidio interviene a Comfenalco Santander por inconsistencias contables y fallas de control",
       "categoria": "Economía",
       "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/el-dolar-registro-un-incremento-en-torno-a-los-20-el-primer-dia-de-la-ultima-semana-del-ano-509149",
-      "fecha": "2026-12-28T18:43:57+00:00",
+      "url": "https://www.portafolio.co/economia/gobierno/supersubsidio-interviene-a-comfenalco-santander-por-inconsistencias-contables-y-fallas-de-control-509173",
+      "fecha": "2026-12-28T23:37:02+00:00",
       "imagen": ""
     },
     {
-      "id": "d47d5a2e736384d6",
-      "titulo": "Iván Duque respalda ataque de Estados Unidos contra Cuba y pide el fin del régimen",
+      "id": "a1d64ed516ba0680",
+      "titulo": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
       "categoria": "Internacional",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/actualidad/ivan-duque-respalda-ataque-de-estados-unidos-contra-cuba-y-pide-el-fin-del-regimen/",
-      "fecha": "2026-12-28T18:34:12+00:00",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+      "fecha": "2026-12-28T23:22:41+00:00",
       "imagen": ""
     },
     {
-      "id": "9a6be6da51d9d52a",
-      "titulo": "¿Cuál es el 11 titular más valioso de la Liga colombiana tras finalizar todos los torneos de 2026?",
-      "categoria": "Deportes",
+      "id": "8178f406ab511199",
+      "titulo": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+      "fecha": "2026-12-28T23:15:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "77ca08a3636a8974",
+      "titulo": "Carnaval de Cali Viejo 2026: así se vivió el desfile gratuito que reunió a más de 2.200 artistas en la calle 25",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/cali/carnaval-de-cali-viejo-2026-41-comparsas-en-la-calle-25/",
+      "fecha": "2026-12-28T23:07:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "82b1d37af2a290f6",
+      "titulo": "Tragedia en el Atlántico: niña de apenas un año de edad murió por inmersión tras ser hallada dentro de un tanque con agua en Soledad",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/tragedia-en-el-atlantico-nina-de-apenas-un-ano-de-edad-murio-por-inmersion-tras-ser-hallada-dentro-de-un-tanque-con-agua-en-soledad-3612394",
+      "fecha": "2026-12-28T23:00:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "dd7681f3ea6b36d3",
+      "titulo": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-28T22:58:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "42a4adeb306faa45",
+      "titulo": "¿Qué hacer en la Feria de Cali este 29 de diciembre? Estos son los eventos gratuitos, artistas y lugares",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/cali/programacion-de-la-feria-de-cali-2026-agenda-del-29-de-diciembre/",
+      "fecha": "2026-12-28T22:52:47+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c5f442e57b136214",
+      "titulo": "Operativo de la Policía saca casi una tonelada de pólvora de las calles en el suroccidente del país: sigue la alerta en el Valle por 78 quemados",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/operativo-de-la-policia-saca-casi-una-tonelada-de-polvora-de-las-calles-en-el-suroccidente-del-pais-sigue-la-alerta-en-el-valle-por-63-quemados-3612374",
+      "fecha": "2026-12-28T22:44:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6e707b5aa126890a",
+      "titulo": "Que este 31 de diciembre no sea solamente un cambio de calendario, sino un verdadero cierre de ciclo",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tendencias/despedir-el-ano-2026-ritual-y-guia-emocional-del-31/",
+      "fecha": "2026-12-28T22:41:41+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9ca7f967291c3725",
+      "titulo": "Arroz en Colombia: Gobierno y gremios acuerdan hoja de ruta para bajar los costos de producción",
+      "categoria": "Colombia",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/agro/arroz-en-colombia-gobierno-y-gremios-acuerdan-hoja-de-ruta-para-bajar-los-costos-de-produccion-509171",
+      "fecha": "2026-12-28T22:37:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "507a7d15ed29d94c",
+      "titulo": "Las inocentadas del 2026",
+      "categoria": "Colombia",
+      "fuente": "La Silla Vacía",
+      "url": "https://www.lasillavacia.com/silla-nacional/las-inocentadas-del-2026/",
+      "fecha": "2026-12-28T22:36:53+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9ca969b3b51f17a3",
+      "titulo": "Bombardeo a vía del Naya habría dejado incomunicadas a cerca de 10.000 personas",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/bombardeo-via-naya-incomunicados-a-diez-mil-personas-421532",
+      "fecha": "2026-12-28T22:35:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "20bdca55c5e38d50",
+      "titulo": "Murió Ana Gabriela Amato, esposa de Julián Quiñones: así fue su relación",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/murio-ana-gabriela-amato-esposa-de-julian-quinones-asi-se-confirmo-en-mexico-421531",
+      "fecha": "2026-12-28T22:29:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1ffb87ab4114e428",
+      "titulo": "El corazón de la capital del Valle del Cauca, en la calle 25, revivió la historia de la ciudad en el Carnaval de Cali Viejo durante la Feria",
+      "categoria": "Cali",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/el-corazon-de-la-capital-del-valle-del-cauca-en-la-calle-25-revivio-la-historia-de-la-ciudad-en-el-carnaval-de-cali-viejo-durante-la-feria-3612387",
+      "fecha": "2026-12-28T22:26:23+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e7af8c4b59b163d5",
+      "titulo": "De la Espriella pidió investigar si drones usados contra el país tienen origen en Cuba",
+      "categoria": "Colombia",
       "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/cual-es-el-11-titular-mas-valioso-de-la-liga-colombiana-tras-finalizar-todos-los-torneos-de-2026-4555341",
-      "fecha": "2026-12-28T18:29:02+00:00",
+      "url": "https://www.larepublica.co/economia/de-la-espriella-pidio-investigar-si-drones-usados-contra-el-pais-tienen-origen-en-cuba-4555535",
+      "fecha": "2026-12-28T22:24:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "94d0b469df02ac84",
+      "titulo": "Cayó presunto feminicida en Belén: cámaras habrían grabado el traslado del cuerpo de la víctima en un costal",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/medellin/cayo-presunto-feminicida-en-belen-camaras-habrian-grabado-el-traslado-del-cuerpo-de-la-victima-en-un-costal-3612386",
+      "fecha": "2026-12-28T22:09:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6bac7421919b51b1",
+      "titulo": "Ataque a Cuba: ¿en qué se parece a la intervención de Estados Unidos en Venezuela?",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/ataque-a-cuba-en-que-se-parece-a-la-intervencion-de-estados-unidos-en-venezuela-421529",
+      "fecha": "2026-12-28T22:08:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9eed1689ab5477ee",
+      "titulo": "Fallece esposa del delantero colombo-mexicano Julián Quiñones: ¿qué sucedió?",
+      "categoria": "Valle del Cauca",
+      "fuente": "90 Minutos",
+      "url": "https://90minutos.co/deportes/futbol-de-luto-fallece-esposa-del-delantero-julian-quinones-28-12-2026/",
+      "fecha": "2026-12-28T22:08:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "79dee8ea6d17f0ee",
+      "titulo": "Colombia pide a las democracias del mundo sumarse al respaldo a Estados Unidos frente a acciones militares en Cuba",
+      "categoria": "Internacional",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/colombia-pide-a-las-democracias-del-mundo-sumarse-al-respaldo-a-estados-unidos-frente-a-acciones-militares-en-cuba-509170",
+      "fecha": "2026-12-28T22:05:26+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b3d1906bae869abe",
+      "titulo": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
+      "fecha": "2026-12-28T21:51:30+00:00",
       "imagen": ""
     },
     {
@@ -61,484 +448,97 @@
       "categoria": "Internacional",
       "fuente": "El País Colombia",
       "url": "https://elpais.com/us/2026-12-28/el-gobierno-de-delcy-rodriguez-guarda-silencio-tras-el-ataque-de-estados-unidos-a-cuba.html",
-      "fecha": "2026-12-28T18:21:37+00:00",
+      "fecha": "2026-12-28T21:48:43+00:00",
       "imagen": ""
     },
     {
-      "id": "4890938af437828d",
-      "titulo": "Canacol renegoció 80% del gas contratado, pero no logró acuerdo con Corex y Petromil",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/canacol-renegocio-80-del-gas-contratado-pero-no-logro-acuerdo-con-corex-y-petromil-4555290",
-      "fecha": "2026-12-28T18:19:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d931d9cb91b3ba5f",
-      "titulo": "Berlín pone en duda la legalidad del ataque de Trump contra Cuba",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/berlín-pone-en-duda-la-legalidad-del-ataque-de-trump-contra-cuba/a-80309521?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-28T18:18:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "55b0d53f3c1d60fb",
-      "titulo": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-28T18:14:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a2dfee3602c92526",
-      "titulo": "'Disidentes obligaban a las comunidades a trabajar haciendo la carretera del Naya y deforestaron Farallones': gobernadora del Valle sobre bombardeo",
-      "categoria": "Deportes",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/disidentes-obligaban-a-las-comunidades-a-trabajar-haciendo-la-carretera-del-naya-y-deforestaron-farallones-gobernadora-del-valle-sobre-bombardeo-3612300",
-      "fecha": "2026-12-28T18:14:09+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4104ea65a98ec6bc",
-      "titulo": "Polymarket recibió apuestas de los ataques antes de que ocurrieran",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/polymarket-recibio-apuestas-de-ataques-contra-cuba-antes-de-que-ocurrieran-4555294",
-      "fecha": "2026-12-28T18:12:18+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "291b1baa546b9006",
-      "titulo": "Video | Esta es la carretera bombardeada del Naya, entre Jamundí y el Cauca: polémica vía por castigos forzados de disidentes y defensa de campesinos",
+      "id": "a742a0bf8718d88e",
+      "titulo": "Feria Deportiva de Cali: Deportes de combate, esports y disciplinas paralímpicas",
       "categoria": "Cali",
-      "fuente": "El Tiempo Cali",
-      "url": "https://www.eltiempo.com/colombia/cali/video-esta-es-la-carretera-bombardeada-del-naya-entre-jamundi-y-el-cauca-polemica-via-por-castigos-forzados-de-disidentes-y-defensa-de-campesinos-3612221",
-      "fecha": "2026-12-28T18:12:05+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "91da57395721212d",
-      "titulo": "Producción de petróleo y gas caerá en 2026 y Acipet pide acelerar la exploración en 2027",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/produccion-de-petroleo-y-gas-caera-en-2026-y-acipet-pide-acelerar-la-exploracion-en-2027-4555234",
-      "fecha": "2026-12-28T18:00:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "aed16db030e8d377",
-      "titulo": "🔴EN VIVO | Terremoto hoy 28 de diciembre de 2026: Epicentro, profundidad y último reporte del sismo",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-421441",
-      "fecha": "2026-12-28T17:57:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "91db9285365041b7",
-      "titulo": "Yamandú Orsi llama a desescalar las tensiones tras el ataque de EE.UU. contra Cuba",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/yamandu-orsi-llama-a-desescalar-las-tensiones-tras-el-ataque-de-ee-uu-contra-cuba-4555306",
-      "fecha": "2026-12-28T17:56:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "05b297c80cf80c16",
-      "titulo": "¿Quién es Manuel Cuesta Morúa? El opositor cubano detenido tras ataque de EE.UU.",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/manuel-cuesta-morua-opositor-cubano-ataque-estados-unidos-421496",
-      "fecha": "2026-12-28T17:55:54+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f3f6a2178184bdb1",
-      "titulo": "Macabro hallazgo en Barranquilla: esto es todo lo que se sabe del cuerpo desmembrado que encontraron en una canaleta de Las Cayenas",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/macabro-hallazgo-en-barranquilla-esto-es-todo-lo-que-se-sabe-del-cuerpo-desmembrado-que-encontraron-en-una-canaleta-de-las-cayenas-3612324",
-      "fecha": "2026-12-28T17:55:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e1537bfa438b3418",
-      "titulo": "Bolsa de Colombia cerró semana de Navidad al alza: acciones ganaron hasta 8,85 %",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/bolsa-de-colombia-cerro-semana-de-navidad-al-alza-acciones-ganaron-hasta-8-509147",
-      "fecha": "2026-12-28T17:52:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b8b39f0c56e2543e",
-      "titulo": "Grupo Nutresa reiteró prohibiciones para garantizar igualdad en la Asamblea",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/grupo-nutresa-reitero-prohibiciones-para-garantizar-igualdad-en-asamblea-de-accionistas-4555206",
-      "fecha": "2026-12-28T17:51:02+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e72194836427b362",
-      "titulo": "Corantioquia otorgó a la Concesión La Pintada la categoría AAA en Sostenibilidad 2026",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/sostenibilidad-de-la-concesion-la-pintada-4555282",
-      "fecha": "2026-12-28T17:48:58+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "7e1f626ab1320094",
-      "titulo": "Defensora del Pueblo cuestiona operación militar en la vía del Naya",
-      "categoria": "Valle del Cauca",
       "fuente": "90 Minutos",
-      "url": "https://90minutos.co/colombia/defensora-pueblo-cuestiona-operacion-via-naya-28-12-2026/",
-      "fecha": "2026-12-28T17:47:00+00:00",
+      "url": "https://90minutos.co/deportes/feria-deportiva-cali-deportes-28-12-2026/",
+      "fecha": "2026-12-28T21:44:41+00:00",
       "imagen": ""
     },
     {
-      "id": "d43a43ac3f609e92",
-      "titulo": "Los gusanos de arena de “Dune” ya tienen su versión real: un robot suizo que excava mientras analiza el suelo",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/gusanos-arena-dune-tienen-su-version-real-robot-suizo-que-excava-analiza-suelo",
-      "fecha": "2026-12-28T17:46:51+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "318fab14ce9b77e0",
-      "titulo": "Sheinbaum rechaza ataque de EE.UU. a Cuba y promete mantener ayuda humanitaria",
-      "categoria": "Deportes",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/sheinbaum-rechaza-ataque-de-ee-uu-a-cuba-y-promete-mantener-ayuda-humanitaria-4555297",
-      "fecha": "2026-12-28T17:46:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0c3e80d297cdb9f8",
-      "titulo": "Putin promete que no se repetirá un incidente como el de Finlandia",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-28T17:44:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e32c3a3c942bfb8a",
-      "titulo": "La IA aumenta la productividad, pero los trabajadores jóvenes reciben salarios hasta 7% más bajos en promedio",
+      "id": "49792774e7121d58",
+      "titulo": "Atlético Nacional sacude el mercado: Marlos Moreno se iría a Argentina y llegarían dos refuerzos",
       "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/la-ia-aumenta-la-productividad-pero-los-trabajadores-jovenes-reciben-salarios-hasta-7-mas-bajos-en-promedio-509145",
-      "fecha": "2026-12-28T17:43:42+00:00",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/nacional-sacude-mercado-marlos-moreno-argentina-llegan-dos-refuerzos-421525",
+      "fecha": "2026-12-28T21:42:52+00:00",
       "imagen": ""
     },
     {
-      "id": "994358c5a39501f3",
-      "titulo": "Cuba rompe relaciones con EE.UU., suspende devolución de migrantes",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/cuba-rompe-relaciones-con-ee-uu-suspende-de-vuelos-y-devolucion-de-migrantes-4555144",
-      "fecha": "2026-12-28T17:42:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bfa14b9b3c2fdbe0",
-      "titulo": "Las EPS que más multas recibieron de Supersalud en 2026 por incumpirle a pacientes",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/top-eps-mayores-multas-supersalud-incumplimientos-barreras-acceso-servicios-2026-OC45304486",
-      "fecha": "2026-12-28T17:41:30+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3afd25c2adb3690d",
-      "titulo": "Panamá ofrece su territorio para un encuentro entre EE.UU. y Cuba",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/panama-ofrece-su-territorio-para-un-encuentro-entre-estados-unidos-y-cuba-4555283",
-      "fecha": "2026-12-28T17:40:30+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5679f1ba3b8c0899",
-      "titulo": "Nequi recomienda reforzar las acciones de seguridad durante las compras de fin de año",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/nequi-recomienda-reforzar-las-acciones-de-seguridad-durante-las-compras-de-fin-de-ano-4555267",
-      "fecha": "2026-12-28T17:39:01+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3afa33ae0e66017b",
-      "titulo": "Cuba rompe relaciones diplomáticas con EE. UU. tras el ataque militar en La Habana",
-      "categoria": "Valle del Cauca",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/mundo/cuba-rompe-relaciones-diplomaticas-eeuu-28-12-2026/",
-      "fecha": "2026-12-28T17:36:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8d493eb15d727314",
-      "titulo": "Arturo Calle amplía su negocio y anuncia nueva línea de ropa premium: ¿de qué se trata?",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/arturo-calle-amplia-su-negocio-con-maravela-su-nueva-linea-de-ropa-premium-para-vacaciones-509140",
-      "fecha": "2026-12-28T17:35:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "879bf4b7ad6dd3fa",
-      "titulo": "Yahir Acuña, alcalde de Sincelejo, vuelve al hospital por fuertes dolores lumbares antes de reanudarse la audiencia sobre su posible envío a la cárcel",
+      "id": "8391122ced19334c",
+      "titulo": "'Hay que vivirlo para entenderlo': una cubana en Barranquilla habla sobre los ataques de EE. UU., su familia en la isla y el futuro de su país",
       "categoria": "Colombia",
       "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/yahir-acuna-alcalde-de-sincelejo-vuelve-al-hospital-por-fuertes-dolores-lumbares-antes-de-reanudarse-la-audiencia-sobre-su-posible-envio-a-la-carcel-3612304",
-      "fecha": "2026-12-28T17:34:36+00:00",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/hay-que-vivirlo-para-entenderlo-una-cubana-en-barranquilla-habla-sobre-los-ataques-de-ee-uu-su-familia-en-la-isla-y-el-futuro-de-su-pais-3612380",
+      "fecha": "2026-12-28T21:40:00+00:00",
       "imagen": ""
     },
     {
-      "id": "91c53bb0ea863ef8",
-      "titulo": "Fabricato pedirá a la Supersociedades suspender por un tiempo su reorganización",
+      "id": "23207b2865abcafc",
+      "titulo": "SuperSociedades frena a Canacol: no podrá terminar dos contratos clave de gas en Colombia",
       "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/fabricato-pedira-a-supersociedades-suspender-temporalmente-su-proceso-de-reorganizacion-4555241",
-      "fecha": "2026-12-28T17:28:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5084091c65fac0c5",
-      "titulo": "Cuba y la ley del más fuerte",
-      "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/internacional/2026-12-28/cuba-y-la-ley-del-mas-fuerte.html",
-      "fecha": "2026-12-28T17:23:48+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fcae63880e4559c1",
-      "titulo": "Por un “dolor de espalda”, vuelven a trasladar a un hospital al alcalde de Sincelejo Yahir Acuña",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/traslado-alcalde-de-sincelejo-yahir-acuna-dolor-espalda-DC45307488",
-      "fecha": "2026-12-28T17:20:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bfaa2d998fadc92b",
-      "titulo": "Índices bursátiles reaccionan a la baja tras la ofensiva de Estados Unidos contra Cuba",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/asi-reaccionan-las-bolsas-tras-la-ofensiva-de-estados-unidos-contra-cuba-4555231",
-      "fecha": "2026-12-28T17:19:43+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a6aedf37244e15dc",
-      "titulo": "Red Nacional de Agroindustrialización: estos son los 16 tipos de plantas que el Gobierno busca promover en Colombia",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/red-nacional-de-agroindustrializacion-estos-son-los-16-tipos-de-plantas-que-el-gobierno-busca-promover-en-colombia-509141",
-      "fecha": "2026-12-28T17:15:11+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ff613140d03acaab",
-      "titulo": "Hoteles de tierra caliente le ganan a Cartagena en la proyección de ocupación para enero, en plena temporada alta",
-      "categoria": "Cali",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/hoteles-de-tierra-caliente-le-ganan-a-cartagena-en-la-proyeccion-de-ocupacion-para-enero-en-plena-temporada-alta-509132",
-      "fecha": "2026-12-28T17:15:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "77184851092445b6",
-      "titulo": "Río Paraguay alcanza un nuevo récord histórico al llegar a 9,23 metros en Asunción",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/rio-paraguay-alcanza-un-nuevo-record-historico-al-llegar-a-9-23-metros-en-asuncion-4555251",
-      "fecha": "2026-12-28T17:13:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2223a2dfcd81e16a",
-      "titulo": "Las grietas que no se ven",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/salud-mental-en-cali-las-grietas-que-no-se-ven/",
-      "fecha": "2026-12-28T17:10:55+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5847b9810d68b6ac",
-      "titulo": "Disidente cubana afirma que Cuba está a las puertas del cambio tras el ataque de EE.UU.",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/disidente-cubana-afirma-que-cuba-esta-a-las-puertas-del-cambio-tras-el-ataque-de-ee-uu-4555243",
-      "fecha": "2026-12-28T17:07:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e68d59a74189cdc9",
-      "titulo": "Estaba con sus amigos en un estadero de Malambo cuando otros dos hombres empezaron a pelear; una bala perdida mató al dueño de un conocido restaurante",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/estaba-con-sus-amigos-en-un-estadero-de-malambo-cuando-otros-dos-hombres-empezaron-a-pelear-una-bala-perdida-mato-al-dueno-de-un-conocido-restaurante-3612302",
-      "fecha": "2026-12-28T17:02:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d1ec1cb6a809b2dd",
-      "titulo": "¿Cuánto podría subir el pasaje de bus en Barranquilla para 2027? Transportadores proponen hasta $4.000 y otros piden mantener la tarifa",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/cuanto-podria-subir-el-pasaje-de-bus-en-barranquilla-para-2027-transportadores-proponen-hasta-4-000-y-otros-piden-mantener-la-tarifa-3612303",
-      "fecha": "2026-12-28T17:00:59+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "59d26c689fb8912a",
-      "titulo": "Cali no puede seguir sin morgue",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/editorial/cali-no-puede-seguir-sin-morgue/",
-      "fecha": "2026-12-28T17:00:58+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "db0cfd762610c39c",
-      "titulo": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
-      "categoria": "Tecnología",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
-      "fecha": "2026-12-28T17:00:47+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e71840e0bfe6c0cf",
-      "titulo": "Trump ataca Cuba: así es la reconstrucción visual del bombardeo a la isla mientras la mayoría dormía",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/videos/2026-12-28/trump-ataca-cuba-asi-es-la-reconstruccion-visual-del-bombardeo-a-la-isla-mientras-la-mayoria-dormia.html",
-      "fecha": "2026-12-28T16:59:01+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a8b69d0ad70ea4a9",
-      "titulo": "Milei viajará a EE.UU. para participar en encuentro convocado por Donald Trump",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/milei-viajara-a-ee-uu-para-participar-en-encuentro-convocado-por-donald-trump-4555232",
-      "fecha": "2026-12-28T16:57:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cbc5163fe5d94841",
-      "titulo": "¿Quién es quién en la cúpula del régimen cubano?",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/dirigentes-cupula-castrista-cuba-la-habana-raul-castro-421478",
-      "fecha": "2026-12-28T16:53:56+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e263cc694a3efd51",
-      "titulo": "Satena hizo alianza con Lazos de Oro para llevar la aviación a menores de edad en Colombia",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/satena-hizo-alianza-con-lazos-de-oro-4555212",
-      "fecha": "2026-12-28T16:49:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8f36f11d75786932",
-      "titulo": "Cambios en los gremios empresariales: José Francisco Zúñiga anuncia su salida de Asbama",
-      "categoria": "Economía",
       "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/jose-francisco-zuniga-sale-presidencia-asbama-421491",
-      "fecha": "2026-12-28T16:47:17+00:00",
+      "url": "https://www.lafm.com.co/economia/canacol-contratos-gas-corex-petromil-supersociedades-421523",
+      "fecha": "2026-12-28T21:31:18+00:00",
       "imagen": ""
     },
     {
-      "id": "86e3bacc501aa720",
-      "titulo": "Calendario lunar de enero de 2027: fechas de Luna llena y días para cortarse el cabello",
-      "categoria": "Valle del Cauca",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/vida-moderna/ciencia-y-tecnologia/fases-de-la-luna-enero-2027-satelite-cielo-28-12-2026/",
-      "fecha": "2026-12-28T16:43:12+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9644d9a971aa50c5",
-      "titulo": "Otra tormenta amenaza al noreste de Estados Unidos con inundaciones, fuertes vientos y nieve",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/us/2026-12-28/otra-tormenta-amenaza-al-noreste-de-estados-unidos-con-inundaciones-fuertes-vientos-y-nieve.html",
-      "fecha": "2026-12-28T16:42:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3336c725c3da3c07",
-      "titulo": "Las lluvias amenazan Lima, pero solo son 246.000 las viviendas aseguradas",
+      "id": "5f75d7ec144ce10f",
+      "titulo": "Frustración en plena temporada decembrina: denuncian cancelación de vuelos chárter entre Miami y Armenia sin devolución de dinero",
       "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/las-lluvias-e-inundaciones-amenazan-lima-pero-solo-son-246-000-las-viviendas-aseguradas-4555200",
-      "fecha": "2026-12-28T16:42:26+00:00",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/frustracion-en-plena-temporada-decembrina-denuncian-cancelacion-de-vuelos-charter-entre-miami-y-armenia-sin-devolucion-de-dinero-3612378",
+      "fecha": "2026-12-28T21:31:16+00:00",
       "imagen": ""
     },
     {
-      "id": "ada3d5ece487cdca",
-      "titulo": "Gobierno creará banco de hojas de vida para funcionarios que salgan del sector público",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/gobierno-creara-banco-de-hojas-de-vida-para-funcionarios-que-salgan-del-sector-publico-4555181",
-      "fecha": "2026-12-28T16:40:37+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "074792660087afc5",
-      "titulo": "El 2027 en la era del Tigre",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/el-2027-en-la-era-del-tigre/",
-      "fecha": "2026-12-28T16:38:23+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d2a3d374a8b85d34",
-      "titulo": "¡Nos estamos matando!",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/nos-estamos-matando/",
-      "fecha": "2026-12-28T16:36:59+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "1ee847d63b14fd20",
-      "titulo": "Euro sigue cayendo y mantiene la tendencia de diciembre: así cotiza la moneda europea hoy",
+      "id": "3b9ceb631d2a3cfb",
+      "titulo": "¿Debe trabajar este 1 de enero? Así quedó el día festivo con el aumento del salario mínimo para 2027",
       "categoria": "Economía",
       "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/euro-sigue-cayendo-y-mantiene-la-tendencia-de-diciembre-asi-cotiza-la-moneda-europea-hoy-509133",
-      "fecha": "2026-12-28T16:31:24+00:00",
+      "url": "https://www.portafolio.co/economia/finanzas/debe-trabajar-este-1-de-enero-asi-quedo-el-dia-festivo-con-el-aumento-del-salario-minimo-para-509168",
+      "fecha": "2026-12-28T21:23:33+00:00",
       "imagen": ""
     },
     {
-      "id": "4ef942e88735155b",
-      "titulo": "Latam implementó software que ahorra siete millones de galones de combustible al año",
-      "categoria": "Tecnología",
+      "id": "12cfd3d18ed14f3c",
+      "titulo": "Podcast | Ya está al aire la tercera temporada completa de Revelaciones del Bajo Mundo. ¡Atrévase a mirarla!",
+      "categoria": "Internacional",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/revelaciones-del-bajo-mundo-podcast-lista-tercera-temporada-completa-playlist-BD45315657",
+      "fecha": "2026-12-28T21:17:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "817b80e910dbd2ca",
+      "titulo": "Protesta en favor a Cuba ante la embajada de EE. UU. en Bogotá fue dispersada por disturbios",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/protesta-frente-embajad-ee-uu-bogota-tras-ataque-a-cuba-dispersada-esmad-MD45317865",
+      "fecha": "2026-12-28T21:15:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e34f19a428456d58",
+      "titulo": "Reforma del Estado: gremios empresariales ofrecen su experiencia para optimizar procesos y reducir trámites",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/reforma-del-estado-gremios-empresariales-ofrecen-su-experiencia-para-optimizar-procesos-y-reducir-tramites-509167",
+      "fecha": "2026-12-28T21:13:56+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "83e73e80a742cbdb",
+      "titulo": "Reportan afectación de 12 millones de litros de agua en el suministro de Santa Marta",
+      "categoria": "Colombia",
       "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/nuevo-software-en-flota-de-aviones-de-latam-4555202",
-      "fecha": "2026-12-28T16:31:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ab14400c2ebbc4ef",
-      "titulo": "BookedOS quiere arreglar Android en pantallas de tinta electrónica: un sistema basado en Android 17 y sin Google",
-      "categoria": "Tecnología",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/libros-electronicos/bookedos-quiere-arreglar-android-pantallas-tinta-electronica-sistema-basado-android-17-google",
-      "fecha": "2026-12-28T16:30:49+00:00",
+      "url": "https://www.larepublica.co/economia/reportan-afectacion-de-12-millones-de-litros-de-agua-en-el-suministro-de-santa-marta-por-menos-agua-en-los-rios-y-caudales-4555368",
+      "fecha": "2026-12-28T21:06:34+00:00",
       "imagen": ""
     }
   ],
@@ -620,13 +620,13 @@
       "nombre": "La FM Deportes",
       "url": "https://www.lafm.com.co/rss/deportes.xml",
       "estado": "correcto",
-      "titulares": 17
+      "titulares": 19
     },
     {
       "nombre": "La FM Economía",
       "url": "https://www.lafm.com.co/rss/economia.xml",
       "estado": "correcto",
-      "titulares": 12
+      "titulares": 17
     },
     {
       "nombre": "La FM Internacional",
@@ -651,13 +651,14 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 28
+      "titulares": 26
     },
     {
       "nombre": "El Diario — Pereira",
       "url": "https://www.eldiario.com.co/feed/",
-      "estado": "correcto",
-      "titulares": 35
+      "estado": "error",
+      "titulares": 0,
+      "detalle": "HTTPSConnectionPool(host='www.eldiario.com.co', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eldiario.com.co', port=443) at 0x7f5acce77d90>, 'Connection to www.eldiario.com.co ti"
     },
     {
       "nombre": "Chocó 7 días",
