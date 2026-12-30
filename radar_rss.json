@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-29T23:35:37.419000+00:00",
+  "ultima_actualizacion": "2026-12-30T03:44:17.154783+00:00",
   "titulares_rss": [
     {
       "id": "fa1cff47aa220248",
@@ -7,7 +7,322 @@
       "categoria": "Internacional",
       "fuente": "BBC Mundo",
       "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-29T23:35:37.419000+00:00",
+      "fecha": "2026-12-30T03:44:17.154783+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "12fc43f09918add2",
+      "titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-30T03:14:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "03135a846841ff6c",
+      "titulo": "Video | Emergencia por incendio en Manizales dejó varias familias afectadas y graves daños en viviendas que fueron alcanzadas por la conflagración",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/video-emergencia-por-incendio-en-manizales-dejo-varias-familias-afectadas-y-graves-danos-en-viviendas-que-fueron-alcanzadas-por-la-conflagracion-3612436",
+      "fecha": "2026-12-30T03:12:19+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d60f2b8e82aacf27",
+      "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su ataque contra Cuba",
+      "categoria": "Internacional",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+      "fecha": "2026-12-30T02:10:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2192f8db66df8e25",
+      "titulo": "EEUU tiene conversaciones extremadamente buenas con Cuba, según Trump",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/eeuu-tiene-conversaciones-extremadamente-buenas-con-cuba-según-trump/a-80317760?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-30T02:09:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "74d1f338d8e6ef53",
+      "titulo": "Seis cabecillas de las disidencias de Farc deberán responder por el magnicidio de Miguel Uribe",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/miguel-uribe-magnicidio-cabecillas-disidencias-farc-AG45349797",
+      "fecha": "2026-12-30T01:57:04+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "26e9a6e3ec6af112",
+      "titulo": "Portero brasileño está desaparecido tras accidente de lancha en Brasil",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/portero-del-santos-diogenes-desaparece-tras-accidente-de-lancha-en-brasil-421658",
+      "fecha": "2026-12-30T01:25:45+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "54e6e3765dcac7c0",
+      "titulo": "El empleo formal, el gran desafío de 2027",
+      "categoria": "Economía",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/opinion/columnistas/el-empleo-formal-el-gran-desafio-de-2027/",
+      "fecha": "2026-12-30T01:16:59+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "d3b49d6bd154785d",
+      "titulo": "Colombianos aceptarían jornadas más largas a cambio de trabajar cuatro días a la semana",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/alta-gerencia/colombianos-aceptarian-jornadas-mas-largas-a-cambio-de-trabajar-cuatro-dias-a-la-semana-4556368",
+      "fecha": "2026-12-30T01:12:10+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6f814c6f746aa995",
+      "titulo": "Rusia lanza un nuevo ataque con misiles contra Kiev horas antes de la tregua de Año Nuevo",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/rusia-bombardea-kiev-antes-de-tregua-de-ano-nuevo-zelenski-advirtio-ataque-421651",
+      "fecha": "2026-12-30T01:07:42+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4f4136586809f5f7",
+      "titulo": "Fondo Nacional de Garantías recibe la máxima calificación crediticia AAA de S&P tras superar su meta anual de 2026",
+      "categoria": "Cali",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/fondo-nacional-de-garantias-recibe-la-maxima-calificacion-crediticia-aaa-de-s-p-tras-superar-su-meta-anual-de-509249",
+      "fecha": "2026-12-30T01:06:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4225d74ab875fe9c",
+      "titulo": "Dos cazas F-16 se incendian tras chocar en aeropuerto de Arizona",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/dos-cazas-f-16-se-incendian-tras-chocar-en-aeropuerto-de-arizona/a-80317755?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-30T00:58:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4e44e98e57734fcf",
+      "titulo": "Jorman Campuzano niega pelea con Cardona y Lucas González en Nacional; pero sí quiso golpear a Efraín Juárez",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/jorman-campuzano-niega-pelea-cardona-lucas-gonzalez-en-nacional-421654",
+      "fecha": "2026-12-30T00:55:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "bb52a7fa367ecd30",
+      "titulo": "El jefe de IA de Meta afirmó que la tecnología terminará desplazando a los humanos",
+      "categoria": "Tecnología",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/el-jefe-de-inteligencia-artificial-de-meta-afirmo-que-la-tecnologia-terminara-desplazando-a-los-humanos-4556358",
+      "fecha": "2026-12-30T00:52:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7d14a835e30e9523",
+      "titulo": "Gobernación del Valle gana el Premio Nacional Colombia Participa 2026",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/regionales/valle-del-cauca/premio-nacional-colombia-participa-2026-valle-del-cauca/",
+      "fecha": "2026-12-30T00:50:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1b4b641092676e18",
+      "titulo": "De 1927 a 2027: la nueva conquista de las mujeres es tecnológica",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/opinion/columnistas/de-1927-a-2027-la-nueva-conquista-de-las-mujeres-es-tecnologica/",
+      "fecha": "2026-12-30T00:37:54+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e70472f630f6fb47",
+      "titulo": "Dos aviones militares F-16 chocaron en tierra y se incendiaron en un aeropuerto de Estados Unidos",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/aviones-militares-f-16-chocaron-y-se-incendiaron-en-aeropuerto-de-arizona-estados-unidos-421650",
+      "fecha": "2026-12-30T00:35:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c2cc0de70b14d19a",
+      "titulo": "Matías de los Santos vuelve a un grande del fútbol colombiano tras su recordado paso por Millonarios",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/matias-de-los-santos-vuelve-al-futbol-colombiano-con-independiente-medellin-421649",
+      "fecha": "2026-12-30T00:29:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "95159e5831938a43",
+      "titulo": "México consideraría ofrecer refugio a funcionarios cubanos tras ataque estadounidense",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/mexico-consideraria-ofrecer-refugio-a-funcionarios-cubanos-tras-ataque-estadounidense-4556338",
+      "fecha": "2026-12-30T00:27:53+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2991a9f51695c503",
+      "titulo": "¿Se salió de control la rumba en el barrio Obrero? Riñas y heridos empañan la Feria de Cali",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/cali/hechos-de-intolerancia-feria-de-cali-2026-rinas-convivencia/",
+      "fecha": "2026-12-30T00:24:30+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "f7e764f236b8de35",
+      "titulo": "Siniestros viales en el Valle del Cauca dejan cinco accidentes y una persona fallecida: conozca el balance",
+      "categoria": "Valle del Cauca",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/regionales/valle-del-cauca/siniestros-viales-valle-del-cauca-navidad-2026/",
+      "fecha": "2026-12-30T00:19:22+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4a26d7fd58399e62",
+      "titulo": "Corea del Norte robó USD 7.000 millones en criptomonedas a empresas extranjeras en 2026, según inteligencia surcoreana",
+      "categoria": "Economía",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/corea-del-sur-acusa-a-corea-del-norte-de-robar-millones-de-criptomonedas-421648",
+      "fecha": "2026-12-30T00:19:12+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c3570d803e2e766e",
+      "titulo": "EE.UU. enfrenta rechazo en la ONU por Cuba y solo Colombia lo respalda sin reservas",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/ee-uu-enfrenta-amplio-rechazo-en-la-onu-por-cuba-y-solo-colombia-lo-respalda-sin-reservas-4556322",
+      "fecha": "2026-12-30T00:17:39+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e01e85485051f61e",
+      "titulo": "La Cruz Roja Colombiana atendió a casi 200.000 personas a lo largo de 2026",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/la-cruz-roja-colombiana-atendio-a-casi-200-000-personas-durante-las-emergencias-de-2026-en-colombia-y-venezuela-4556293",
+      "fecha": "2026-12-30T00:12:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1cfe6bb57a15641e",
+      "titulo": "Incautan más de 21.750 elementos de pólvora en Cali, Valle del Cauca, Cauca y Nariño: conozca el balance",
+      "categoria": "Cali",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/regionales/valle-del-cauca/incautacion-de-polvora-en-cali-y-suroccidente-754-kg/",
+      "fecha": "2026-12-30T00:12:36+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "9316ade71e615ea6",
+      "titulo": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/rusia-lanza-misiles-contra-kiev-horas-antes-de-tregua-de-año-nuevo/a-80317754?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-30T00:12:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "0f07503e5a91271e",
+      "titulo": "Santa Fe tiene cerca su segundo refuerzo: un experimentado volante, amigo de Franco Fagúndez",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/santa-fe-ficharia-rodrigo-saravia-amigo-franco-fagundez-421647",
+      "fecha": "2026-12-30T00:06:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b4005e35c462282b",
+      "titulo": "San José del Palmar: destruyen en la vereda El Barro taller del ELN donde fabricaban granadas",
+      "categoria": "Colombia",
+      "fuente": "Chocó 7 días",
+      "url": "https://choco7dias.com/san-jose-del-palmar-destruyen-en-la-vereda-el-barro-taller-del-eln-donde-fabricaban-granadas/",
+      "fecha": "2026-12-29T23:52:08+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "20a3e21e8f4399ca",
+      "titulo": "Diputado del Cauca denunció ataque armado cuando se movilizaba por la vía Panamericana: viajaba con su esposa y esquema de seguridad",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/diputado-del-cauca-denuncio-ataque-armado-cuando-se-movilizaba-por-la-via-panamericana-viajaba-con-su-esposa-y-esquema-de-seguridad-3612598",
+      "fecha": "2026-12-29T23:51:05+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "aed16db030e8d377",
+      "titulo": "🔴EN VIVO | Terremoto hoy 29 de diciembre de 2026: Epicentro, profundidad y último reporte del sismo",
+      "categoria": "Colombia",
+      "fuente": "La FM Actualidad",
+      "url": "https://www.lafm.com.co/actualidad/terremoto-sismo-temblor-hoy-colombia-epicentro-magnitud-421441",
+      "fecha": "2026-12-29T23:49:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ca513690ff3d0232",
+      "titulo": "¿Qué viene para Nariño tras la declaratoria de calamidad pública por el avance del mar en la costa Pacífica de la región? Las acciones por la erosión",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/cali/que-viene-para-narino-tras-la-declaratoria-de-calamidad-publica-por-el-avance-del-mar-en-la-costa-pacifica-de-la-region-las-acciones-por-la-erosion-3612640",
+      "fecha": "2026-12-29T23:49:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3acb46ec9ee88910",
+      "titulo": "Dapre destinará hasta $33.471 millones del Presupuesto General de la Nación a reforzar la seguridad presidencial",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/gobierno/dapre-destinara-hasta-33-471-millones-del-presupuesto-general-de-la-nacion-a-reforzar-la-seguridad-presidencial-509247",
+      "fecha": "2026-12-29T23:42:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e320ccecd413e7e8",
+      "titulo": "Amenaza de bomba evacúa un avión de Frontier Airlines en aeropuerto de Nueva York",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/amenaza-de-bomba-provoca-evacuacion-de-un-avion-de-frontier-airlines-en-un-aeropuerto-de-nueva-york-4556294",
+      "fecha": "2026-12-29T23:40:47+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "82e05242915448f0",
+      "titulo": "¿Quién es Max? Conozca la historia del cachorro que llegó al Vaticano como regalo para el papa León XIV",
+      "categoria": "Colombia",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/secciones/tendencias/max-cachorro-papa-leon-xiv-vaticano/",
+      "fecha": "2026-12-29T23:39:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b0b9bfdf0abd364b",
+      "titulo": "La Ley de Rescate Económico cambió condiciones sobre el funcionamiento de los CDT",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/finanzas/la-ley-de-rescate-economico-cambio-condiciones-sobre-el-funcionamiento-de-los-cdt-4556250",
+      "fecha": "2026-12-29T23:35:04+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "eb952d5d6ad0a68f",
+      "titulo": "2026: un año en el que el turismo impulsó la economía y abrió nuevas oportunidades para el Valle del Cauca",
+      "categoria": "Valle del Cauca",
+      "fuente": "Diario Occidente",
+      "url": "https://occidente.co/regionales/valle-del-cauca/propositos-juridicos-para-2027-5-claves-legales-2/",
+      "fecha": "2026-12-29T23:27:47+00:00",
       "imagen": ""
     },
     {
@@ -30,7 +345,7 @@
     },
     {
       "id": "ca59250096725918",
-      "titulo": "Terpel cerró la compra de Parque Solar Gualanday y sumó su tercera planta fotovoltaica",
+      "titulo": "Terpel compra el Parque Solar Gualanday y sumó su tercera planta fotovoltaica",
       "categoria": "Colombia",
       "fuente": "La República",
       "url": "https://www.larepublica.co/empresas/terpel-cerro-la-compra-de-parque-solar-gualanday-y-sumo-su-tercera-planta-fotovoltaica-4556229",
@@ -83,12 +398,12 @@
       "imagen": ""
     },
     {
-      "id": "a53e106d4eb34d65",
-      "titulo": "Feria Rural y Comunera 2026: así se vive la Feria de Cali en los barrios y corregimientos",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/feria-rural-comunera-2026-musica-y-comercio-en-cali/",
-      "fecha": "2026-12-29T22:38:36+00:00",
+      "id": "858a536472d2002c",
+      "titulo": "Los cubanos frente a una posible intervención de EE. UU.: ¿qué piensan dentro y fuera de la isla?",
+      "categoria": "Internacional",
+      "fuente": "La FM Internacional",
+      "url": "https://www.lafm.com.co/internacional/los-cubanos-estan-de-acuerdo-con-una-intervencion-de-estados-unidos-en-cuba-421642",
+      "fecha": "2026-12-29T22:42:18+00:00",
       "imagen": ""
     },
     {
@@ -98,15 +413,6 @@
       "fuente": "El Tiempo",
       "url": "https://www.eltiempo.com/colombia/santander/panachi-busca-convertir-su-teleferico-en-el-primero-del-mundo-en-funcionar-100-con-energia-solar-son-2-570-paneles-solares-instalados-3612624",
       "fecha": "2026-12-29T22:36:57+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "86dec18728e69c7a",
-      "titulo": "¿Qué hacer el último día de la Feria de Cali 2026? Estos son los eventos gratuitos",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/ultimo-dia-de-la-feria-de-cali-2026-cierre-y-horarios/",
-      "fecha": "2026-12-29T22:28:55+00:00",
       "imagen": ""
     },
     {
@@ -146,30 +452,12 @@
       "imagen": ""
     },
     {
-      "id": "ed72ec0ae90fe2d9",
-      "titulo": "Fenómeno de El Niño 2026-2027: Colombia se prepara para sequías, incendios forestales y escasez de agua",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/colombia/fenomeno-de-el-nino-en-colombia-32-000-unidades-activas/",
-      "fecha": "2026-12-29T22:07:56+00:00",
-      "imagen": ""
-    },
-    {
       "id": "7b4a5908ec1ef847",
       "titulo": "Así fue el último vals de Julián Quiñones y su esposa: conmovedor video tras la muerte de Ana Gabriela Amato",
       "categoria": "Deportes",
       "fuente": "La FM Deportes",
       "url": "https://www.lafm.com.co/deportes/asi-fue-ultimo-vals-julian-quinones-esposa-video-ana-gabriela-amato-421639",
       "fecha": "2026-12-29T22:03:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "91ebb04a9ff75736",
-      "titulo": "Impuesto vehicular en el Valle: estas son las fechas límite para pagar",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/regionales/valle-del-cauca/impuesto-vehicular-en-el-valle-del-cauca-100-dto-hasta-el-31/",
-      "fecha": "2026-12-29T21:56:19+00:00",
       "imagen": ""
     },
     {
@@ -236,15 +524,6 @@
       "imagen": ""
     },
     {
-      "id": "b69123e27397d4bb",
-      "titulo": "Cali inicia entrega de 21 viviendas temporales a familias afectadas por el terremoto del 10 de agosto: conozca las condiciones",
-      "categoria": "Cali",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/cali/viviendas-temporales-en-cali-21-familias-reciben-llaves/",
-      "fecha": "2026-12-29T21:41:47+00:00",
-      "imagen": ""
-    },
-    {
       "id": "ccaa1c87a49e804f",
       "titulo": "Metro de Medellín pide disculpas por retrasos en obras de accesibilidad y anuncia nuevo contratista para instalar 27 ascensores en 10 estaciones",
       "categoria": "Colombia",
@@ -261,285 +540,6 @@
       "url": "https://www.larepublica.co/empresas/sic-puso-la-lupa-sobre-booking-por-irregularidades-en-12-559-anuncios-de-alojamientos-4556206",
       "fecha": "2026-12-29T21:39:50+00:00",
       "imagen": ""
-    },
-    {
-      "id": "beba2750674babe6",
-      "titulo": "Aunque la UVT aumenta 6,3 %, el límite de ingresos para no declarar renta cae más de 21 % por la Ley de Rescate",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/impuestos/aunque-la-uvt-aumenta-6-3-el-limite-de-ingresos-para-no-declarar-renta-cae-mas-de-21-por-la-ley-de-rescate-509240",
-      "fecha": "2026-12-29T21:26:47+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "547619583f328d2a",
-      "titulo": "Más vale un amigo que plata",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/mas-vale-un-amigo-que-plata/",
-      "fecha": "2026-12-29T21:21:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "47db2eba4efb1ace",
-      "titulo": "Un nuevo rumbo para que la justicia llegue a tiempo",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/reforma-del-estado-justicia/",
-      "fecha": "2026-12-29T21:11:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9d3d1ba1c28ec325",
-      "titulo": "Diputado del Cauca denunció ataque armado cuando se movilizaba por la vía Panamericana: viajaba con su esposa y esquema de seguridad",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/diputado-del-cauca-denuncio-ataque-armado-cuando-se-movilizaba-por-la-via-panamericana-viajaba-con-su-esposa-y-esquema-de-seguridad-3612598",
-      "fecha": "2026-12-29T21:11:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f704986a16567f5a",
-      "titulo": "Semana laboral de cuatro días en Colombia: qué estarían dispuestos a negociar los trabajadores",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/semana-laboral-de-cuatro-dias-en-colombia-que-estarian-dispuestos-a-negociar-los-trabajadores-509242",
-      "fecha": "2026-12-29T21:03:06+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a6eaab9a228860b9",
-      "titulo": "¿De qué te arrepientes?",
-      "categoria": "Colombia",
-      "fuente": "Diario Occidente",
-      "url": "https://occidente.co/opinion/columnistas/de-que-te-arrepientes/",
-      "fecha": "2026-12-29T21:02:20+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ee992bd6c516cf80",
-      "titulo": "Falsos policías, un despacho parroquial y 10 capturados: el expediente que acorrala al clan ‘Dinastía’ en Villavicencio",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/falsos-policias-un-despacho-parroquial-y-10-capturados-el-expediente-que-acorrala-al-clan-dinastia-en-villavicencio-3612596",
-      "fecha": "2026-12-29T20:58:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "35ca4fca5490f938",
-      "titulo": "Disputa territorial entre Barranquilla y Puerto Colombia: Ana María Aljure plantea los argumentos jurídicos que respaldarían al Distrito en el pleito",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/barranquilla/disputa-territorial-entre-barranquilla-y-puerto-colombia-ana-maria-aljure-plantea-los-argumentos-juridicos-que-respaldarian-al-distrito-en-el-pleito-3612601",
-      "fecha": "2026-12-29T20:55:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e26aa762394c3c11",
-      "titulo": "David González no va más en América de Cali: estas son las razones de su salida",
-      "categoria": "Cali",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/david-gonzalez-no-va-mas-en-america-de-cali-2027-421630",
-      "fecha": "2026-12-29T20:51:41+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bf3a84274b429045",
-      "titulo": "Conociendo a Kevin Tejada, el referente de la paranatación que ganó doble medalla en Mundial",
-      "categoria": "Deportes",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/deportes/conociendo-a-kevin-tejada-el-referente-de-la-paranatacion-29-12-2026/",
-      "fecha": "2026-12-29T20:44:22+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "513394d2e046f49d",
-      "titulo": "El escándalo de los ‘sexocontratos’ de Petro llegó al New York Times y el expresidente respondió",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/escandalo-sexocontratos-petro-new-york-times-deicy-jimenez-HG45340755",
-      "fecha": "2026-12-29T20:42:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2c45c713623bf65a",
-      "titulo": "Se reporta nuevo sismo en Colombia: El epicentro fue Chocó y SGC alertó con boletín",
-      "categoria": "Colombia",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/colombia/se-reporta-nuevo-sismo-en-colombia-el-epicentro-fue-choco-29-12-2026/",
-      "fecha": "2026-12-29T20:41:39+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ec0de13d267f5d08",
-      "titulo": "Inflación en Colombia podría alcanzar el 7,5% en 2027: ¿qué presionaría los precios?",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/finanzas/inflacion-en-colombia-podria-alcanzar-el-7-5-en-2027-que-presionaria-los-precios-509238",
-      "fecha": "2026-12-29T20:41:33+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "4f34f4718dfa8d99",
-      "titulo": "UVT 2027 en Colombia: qué es, para qué sirve y cuáles son los indicadores y tarifas que cambiarán con el ajuste",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/uvt-2027-en-colombia-que-es-para-que-sirve-y-cuales-son-los-indicadores-y-tarifas-que-cambiaran-con-el-ajuste-509237",
-      "fecha": "2026-12-29T20:39:10+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9e53c036944bcccf",
-      "titulo": "Banxico pierde a su principal defensor de las tasas altas en plena presión inflacionaria",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/banxico-pierde-a-su-principal-defensor-de-las-tasas-altas-en-plena-presion-inflacionaria-4556173",
-      "fecha": "2026-12-29T20:37:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8aa0dd0e53e1f5d0",
-      "titulo": "Fuerza Aérea trasladó de urgencia a una mujer embarazada desde Chocó hasta Medellín",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/traslado-humanitario-medellin-fuerza-aerea-choco-antioquia-mujer-embarazo-421628",
-      "fecha": "2026-12-29T20:34:19+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "169fc3d793daa7a6",
-      "titulo": "El Gobierno cubano aumenta la vigilancia domiciliaria y las detenciones de activistas y opositores tras el ataque de Estados Unidos",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
-      "fecha": "2026-12-29T20:32:58+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "a77a21c6377833a6",
-      "titulo": "Trazan hoja de ruta para que el sector avícola busque más mercados y se simplifiquen trámites",
-      "categoria": "Economía",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/regiones/trazan-hoja-de-ruta-para-que-el-sector-avicola-busque-mas-mercados-y-se-simplifiquen-tramites-509236",
-      "fecha": "2026-12-29T20:30:35+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f1cdee472358ef7e",
-      "titulo": "Dian fijó la UVT en $55.673 para 2027, tras un incremento de 6,3% por la inflación",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/dian-fijo-la-uvt-en-55-673-para-2027-tras-un-incremento-de-6-3-por-la-inflacion-4556150",
-      "fecha": "2026-12-29T20:21:46+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "07fa4d10b68ea064",
-      "titulo": "Guterres pide proteger a los cubanos de las consecuencias de la escalada con EE. UU.",
-      "categoria": "Valle del Cauca",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/mundo/guterres-pide-proteger-cubanos-consecuencias-escalada-eeuu-29-12-2026/",
-      "fecha": "2026-12-29T20:14:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "51b89702d77cfbf7",
-      "titulo": "Ingresos, patrimonio y movimientos bancarios: los valores que cambian con la nueva UVT de $55.673 en Colombia",
-      "categoria": "Colombia",
-      "fuente": "Portafolio",
-      "url": "https://www.portafolio.co/economia/con-la-nueva-uvt-de-55-673-se-actualizan-los-valores-que-definen-quien-debe-declarar-renta-en-colombia-509232",
-      "fecha": "2026-12-29T20:10:34+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "b2c1468b9a4ba22e",
-      "titulo": "¡Atención! Club colombiano notifica la renuncia de su presidente, ¿qué sucedió?",
-      "categoria": "Colombia",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/deportes/dim-notifica-cambio-de-presidente-29-12-2026/",
-      "fecha": "2026-12-29T20:09:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d0d5e3c4e2bee509",
-      "titulo": "Cuba negó ante la ONU tener armas ofensivas para atacar a Estados Unidos",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/cuba-nego-ante-la-onu-tener-armas-ofensivas-para-atacar-a-estados-unidos-4556155",
-      "fecha": "2026-12-29T20:08:58+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "35f51508f5a524db",
-      "titulo": "Ofrecen hasta $60 millones de recompensa por responsables de la masacre en Quinchía",
-      "categoria": "Colombia",
-      "fuente": "El Diario — Pereira",
-      "url": "https://www.eldiario.com.co/actualidad/ofrecen-hasta-60-millones-de-recompensa-por-responsables-de-la-masacre-en-quinchia/",
-      "fecha": "2026-12-29T20:08:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "413aa800dd9db2b7",
-      "titulo": "La lista de países que EE. UU. ha atacado desde la Segunda Guerra Mundial",
-      "categoria": "Deportes",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/la-lista-de-paises-que-estados-unidos-ha-atacado-desde-1945-421623",
-      "fecha": "2026-12-29T20:07:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "af9f005218e012b6",
-      "titulo": "Fuertes críticas en la ONU al ataque de Estados Unidos contra Cuba",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/fuertes-críticas-en-la-onu-al-ataque-de-estados-unidos-contra-cuba/a-80317445?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-29T20:07:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "94a1f19f8067bde4",
-      "titulo": "Chile busca calmar la inquietud por la contaminación causada por Anglo American",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/chile-busca-calmar-la-inquietud-por-la-contaminacion-causada-por-anglo-american-4556154",
-      "fecha": "2026-12-29T20:06:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0bbe81ba55cc27a0",
-      "titulo": "Colombia superó los 54 millones de pasajeros aéreos en 2026: así creció el sector",
-      "categoria": "Colombia",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/colombia-movio-mas-de-54-millones-de-pasajeros-aereos-en-2026-421622",
-      "fecha": "2026-12-29T20:06:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "328178697512657c",
-      "titulo": "Yerry Mina saldrá de Cagliari tras enemistarse con los directivos: este sería su nuevo destino en 2027",
-      "categoria": "Deportes",
-      "fuente": "La FM Deportes",
-      "url": "https://www.lafm.com.co/deportes/yerry-mina-problemas-cagliari-tendra-nuevo-equipo-temporada-2027-421621",
-      "fecha": "2026-12-29T20:05:52+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "8457a18ee860ea13",
-      "titulo": "Aerolíneas cancelan y modifican vuelos hacia Cuba tras restricciones al espacio aéreo",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/aerolineas-cancelan-y-modifican-vuelos-hacia-cuba-tras-restricciones-al-espacio-aereo-4556071",
-      "fecha": "2026-12-29T20:01:37+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "dd73eae68fcfc0ae",
-      "titulo": "Oficial: esto pagarán los independientes por salud y pensión desde el 1 de enero tras la reforma",
-      "categoria": "Economía",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/pago-salud-pension-independientes-confirmado-2027-ley-2646-de-2026-reforma-tributaria-421618",
-      "fecha": "2026-12-29T19:54:58+00:00",
-      "imagen": ""
     }
   ],
   "estado_fuentes": [
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 10
+      "titulares": 8
     },
     {
       "nombre": "El Espectador",
@@ -663,7 +663,7 @@
       "nombre": "Chocó 7 días",
       "url": "https://choco7dias.com/feed/",
       "estado": "correcto",
-      "titulares": 3
+      "titulares": 4
     },
     {
       "nombre": "La Patria — Caldas",
