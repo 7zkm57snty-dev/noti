@@ -1,6 +1,285 @@
 {
-  "ultima_actualizacion": "2026-12-31T21:23:34.728290+00:00",
+  "ultima_actualizacion": "2027-01-01T02:09:42.299206+00:00",
   "titulares_rss": [
+    {
+      "id": "a8783d7e165e8060",
+      "titulo": "Acuerdo arancelario",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/opinion/acuerdo-arancelario/",
+      "fecha": "2027-01-01T01:47:15+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e20f2a58b4b93242",
+      "titulo": "El joven estudiante de Medicina al que asesinaron para robarle una manilla de oro frente a una joyería en Valledupar, Cesar: así ocurrió el crimen",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/el-joven-estudiante-de-medicina-al-que-asesinaron-para-robarle-una-manilla-de-oro-frente-a-una-joyeria-en-valledupar-cesar-asi-ocurrio-el-crimen-3613095",
+      "fecha": "2027-01-01T01:44:32+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6938bb0e5fd09152",
+      "titulo": "Murió el elefante Pirinolo del bioparque Ukumarí de Pereira, tenía 44 años",
+      "categoria": "Colombia",
+      "fuente": "El Diario — Pereira",
+      "url": "https://www.eldiario.com.co/actualidad/murio-el-elefante-pirinolo-de-ukumari-tenia-44-anos/",
+      "fecha": "2027-01-01T01:24:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "221a410a46e4ee8f",
+      "titulo": "Trump invoca ley para perseguir a simpatizantes del gobierno de Cuba",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/trump-invoca-ley-para-perseguir-a-simpatizantes-del-gobierno-de-cuba/a-80329006?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2027-01-01T01:22:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6b35cf6c70a81a36",
+      "titulo": "En el Tolima secuestraron a cuatro trabajadores de una empresa contratista de Celsia: hombres armados los interceptaron en el municipio de Rioblanco",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/en-el-tolima-secuestraron-a-cuatro-trabajadores-de-una-empresa-contratista-de-celsia-hombres-armados-los-interceptaron-en-el-municipio-de-rioblanco-3613092",
+      "fecha": "2027-01-01T00:42:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "100b67c3372a04fc",
+      "titulo": "Gobernadora del Tolima denuncia nuevo hostigamiento contra base militar de Rioblanco este 31 de diciembre: les lanzaron granadas desde drones",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/gobernadora-del-tolima-denuncia-hostigamiento-con-drones-contra-base-militar-de-rioblanco-les-lanzaron-granadas-este-31-de-diciembre-3613089",
+      "fecha": "2027-01-01T00:36:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "adb132fbd3d17b14",
+      "titulo": "Estados Unidos elevó los aranceles a los automóviles canadienses a 35%",
+      "categoria": "Internacional",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/estados-unidos-elevo-los-aranceles-a-los-automoviles-canadienses-a-35-4557549",
+      "fecha": "2027-01-01T00:28:02+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "e8de144644490576",
+      "titulo": "Murió el elefante africano ‘Pirinolo’ de Ukumarí: fue uno de los animales que trajo el extinto narcotraficante Pablo Escobar a la hacienda Nápoles",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/murio-el-elefante-africano-pirinolo-de-ukumari-fue-uno-de-los-animales-que-trajo-el-extinto-narcotraficante-pablo-escobar-a-la-hacienda-napoles-3613082",
+      "fecha": "2027-01-01T00:25:38+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "524f39bc6ee6764c",
+      "titulo": "Los Ángeles Lakers, muy cerca de ser vendidos por USD 12.500 millones",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/los-angeles-lakers-serian-vendidos-por-15500-millones-de-dolares-421819",
+      "fecha": "2027-01-01T00:08:21+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "7cbe68ddcbdcc84e",
+      "titulo": "El desalojo policial de un comedor comunitario en la Universidad Nacional eleva la tensión entre De la Espriella y los estudiantes",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-31/el-desalojo-policial-de-un-comedor-comunitario-en-la-universidad-nacional-eleva-la-tension-entre-de-la-espriella-y-los-estudiantes.html",
+      "fecha": "2026-12-31T23:53:01+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "ba35d296ace588eb",
+      "titulo": "EE.UU. subirá a 35% aranceles adicionales a automóviles de Canadá",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/ee-uu-subirá-a-35-aranceles-adicionales-a-automóviles-de-canadá/a-80328728?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-31T23:45:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3049a25fdb831c37",
+      "titulo": "El Gobierno de De la Espriella sube 10,8% el precio de la gasolina a partir de 2027",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america-colombia/2026-12-31/el-gobierno-de-de-la-espriella-sube-108-el-precio-de-la-gasolina-a-partir-de-2027.html",
+      "fecha": "2026-12-31T23:33:14+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "c369ac4333b220b9",
+      "titulo": "Opticalia proyecta su expansión en 2027 y alerta sobre retos de rentabilidad en el sector",
+      "categoria": "Cali",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/empresas/opticalia-proyecta-su-expansion-en-2027-y-alerta-sobre-retos-de-rentabilidad-en-el-sector-4557518",
+      "fecha": "2026-12-31T23:32:57+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "eb4243cb36342f4d",
+      "titulo": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-31T23:32:27+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "4a5417acad252137",
+      "titulo": "Bucaramanga moderniza sus cámaras de seguridad tras 10 años sin inversión y se golpearon 21 estructuras: así cerraron las cifras de delitos en 2026",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/santander/bucaramanga-moderniza-sus-camaras-de-seguridad-tras-10-anos-sin-inversion-y-se-golpearon-21-estructuras-asi-cerraron-las-cifras-de-delitos-en-3613088",
+      "fecha": "2026-12-31T23:27:37+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fe53a00da97b9460",
+      "titulo": "El Hospital Internacional de Colombia alerta por sobreocupación del 400 % en urgencias de Piedecuesta en pleno cierre de fin de año",
+      "categoria": "Internacional",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/santander/el-hospital-internacional-de-colombia-alerta-por-sobreocupacion-del-400-en-urgencias-de-piedecuesta-en-pleno-cierre-de-fin-de-ano-3613085",
+      "fecha": "2026-12-31T23:15:06+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "fbbad3d9e1f47c7a",
+      "titulo": "Murió el ex Atlético Nacional Jorge Jiménez Ortíz: ¿Quién era y de qué murió?",
+      "categoria": "Deportes",
+      "fuente": "La FM Deportes",
+      "url": "https://www.lafm.com.co/deportes/murio-jorge-jimenez-ortiz-ex-jugador-de-atletico-nacional-421817",
+      "fecha": "2026-12-31T22:48:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "809a51f627d56b58",
+      "titulo": "Gobierno anunció que gasolina subirá $1.770 y Acpm $329 por galón a partir de mañana",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/economia/gasolina-subira-1-770-y-acpm-329-por-galon-desde-el-1-de-enero-de-2027-4557474",
+      "fecha": "2026-12-31T22:44:17+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "59d1539936c42571",
+      "titulo": "Atención: Gasolina sube $1.770 y ACPM $329 desde este 1 de enero de 2027",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/aumento-gasolina-acpm-enero-2027-impuestos-ley-rescate-NL45390951",
+      "fecha": "2026-12-31T22:40:33+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "3603817bc9048784",
+      "titulo": "Colombia comienza 2027 con más deuda y mayor necesidad de refinanciamiento",
+      "categoria": "Colombia",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/colombia-comienza-2027-con-mas-deuda-y-necesidades-de-refinanciamiento-421816",
+      "fecha": "2026-12-31T22:35:30+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "a64804c9ee0644ff",
+      "titulo": "Sucre inicia el 2027 en vilo por el ‘Bombergate sabanero’, el escándalo por presunta corrupción que involucra al alcalde de Sincelejo Yahir Acuña",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/sucre-inicia-el-2027-en-vilo-por-el-bombergate-sabanero-el-escandalo-por-presunta-corrupcion-que-involucra-al-alcalde-de-sincelejo-yahir-acuna-3613068",
+      "fecha": "2026-12-31T22:34:55+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "55ee04875da7ead2",
+      "titulo": "Hogares de Barranquilla y Atlántico que consuman más de 16 metros cúbicos de agua al mes pagarán un cobro adicional en la factura de Triple A",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/barranquilla/hogares-de-barranquilla-y-atlantico-que-consuman-mas-de-16-metros-cubicos-de-agua-al-mes-pagaran-un-cobro-adicional-en-la-factura-de-triple-a-3613074",
+      "fecha": "2026-12-31T22:05:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b2eb3a40d63ce164",
+      "titulo": "Alemania celebra la llegada del Año Nuevo 2027",
+      "categoria": "Internacional",
+      "fuente": "DW Español",
+      "url": "https://www.dw.com/es/alemania-celebra-la-llegada-del-año-nuevo-2027/a-80328337?maca=spa-rss-sp-all-1122-rdf",
+      "fecha": "2026-12-31T22:05:00+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "98fc59d8dfdfd924",
+      "titulo": "Abelardo de la Espriella envía mensaje de fin de año y promete un mejor 2027",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/abelardo-de-la-espriella-mensaje-fin-de-ano-promete-mejor-2027-AL45390541",
+      "fecha": "2026-12-31T22:04:29+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "6bd7842a77408c71",
+      "titulo": "Desde el 1 de enero de 2027 suben la gasolina y el ACPM en Colombia: estos son los incrementos",
+      "categoria": "Colombia",
+      "fuente": "La FM Economía",
+      "url": "https://www.lafm.com.co/economia/combustible-colombia-incremento-gobierno-gasolina-acpm-enero-2027-421815",
+      "fecha": "2026-12-31T22:04:09+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "44a08020e5d49bac",
+      "titulo": "Emergencia en Guapi, Cauca, por dos lanchas que se volcaron debido al fuerte oleaje: Armada rescató a 15 personas, entre ellas cuatro menores",
+      "categoria": "Colombia",
+      "fuente": "El Tiempo",
+      "url": "https://www.eltiempo.com/colombia/otras-ciudades/volcamiento-de-dos-lanchas-en-guapi-cauca-dejo-15-personas-rescatadas-fuerte-oleaje-obligo-a-la-armada-a-llegar-al-lugar-e-intervenir-3613073",
+      "fecha": "2026-12-31T22:02:25+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "1783aa4a51dda4f0",
+      "titulo": "Las tormentas provocadas por El Niño aumentan la amenaza de deslizamientos de tierra en Los Ángeles",
+      "categoria": "Colombia",
+      "fuente": "La República",
+      "url": "https://www.larepublica.co/globoeconomia/las-tormentas-provocadas-por-el-nino-aumentan-la-amenaza-de-deslizamientos-de-tierra-en-los-angeles-4557455",
+      "fecha": "2026-12-31T21:55:47+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "aad32caff0c62368",
+      "titulo": "Cayó en Cúcuta alias Cárdenas, presunto cerebro financiero del Tren de Aragua: lo buscaba Estados Unidos",
+      "categoria": "Internacional",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/detenido-cucuta-alias-cardenas-cabecilla-financiero-tren-de-aragua-interpol-fbi-estados-unidos-FK45389914",
+      "fecha": "2026-12-31T21:49:35+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "aa6beb61e326534e",
+      "titulo": "Video | Investigan presunto descenso de pasajera y su mascota de un avión de LATAM",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/supertransporte-investiga-caso-pasajera-mascota-avion-latam-BL45390067",
+      "fecha": "2026-12-31T21:47:28+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "2b81afac4e6bce5d",
+      "titulo": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+      "categoria": "Internacional",
+      "fuente": "BBC Mundo",
+      "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-31T21:27:31+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "b93eec91fac9a951",
+      "titulo": "Coljuegos cierra 2026 con la incautación de 121 elementos de apuestas ilegales en ocho establecimientos de Medellín",
+      "categoria": "Economía",
+      "fuente": "Portafolio",
+      "url": "https://www.portafolio.co/economia/regiones/coljuegos-cierra-2026-con-la-incautacion-de-121-elementos-de-apuestas-ilegales-en-ocho-establecimientos-de-medellin-509391",
+      "fecha": "2026-12-31T21:21:58+00:00",
+      "imagen": ""
+    },
     {
       "id": "a84ff1cd805da663",
       "titulo": "Rusia y Ucrania mantienen una tregua de Año Nuevo",
@@ -38,6 +317,24 @@
       "imagen": ""
     },
     {
+      "id": "ea0ddd93559ce62e",
+      "titulo": "Contraloría intensificará vigilancia sobre los recursos del FOMAG en 2027: revisará pagos y contratos de salud",
+      "categoria": "Colombia",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/contraloria-vigilara-recursos-fomag-pagos-contratos-salud-2027-DK45388308",
+      "fecha": "2026-12-31T20:47:51+00:00",
+      "imagen": ""
+    },
+    {
+      "id": "468688a2056fd291",
+      "titulo": "Maduro iba a destituir a Delcy Rodríguez dos días después del ataque que lo sacó del poder",
+      "categoria": "Colombia",
+      "fuente": "El País Colombia",
+      "url": "https://elpais.com/america/2026-12-31/maduro-iba-a-destituir-a-delcy-rodriguez-dos-dias-despues-del-ataque-que-lo-saco-del-poder.html",
+      "fecha": "2026-12-31T20:42:03+00:00",
+      "imagen": ""
+    },
+    {
       "id": "8c79eaf54ea78707",
       "titulo": "Alerta en Antioquia: se agotan las reservas de sangre y el Hospital San Vicente Fundación lanza llamado de urgencia para salvar vidas",
       "categoria": "Colombia",
@@ -47,12 +344,12 @@
       "imagen": ""
     },
     {
-      "id": "7cbe68ddcbdcc84e",
-      "titulo": "El desalojo policial de un comedor comunitario en la Universidad Nacional eleva la tensión entre De la Espriella y los estudiantes",
+      "id": "27cb177825b7aeaa",
+      "titulo": "Detectan en Colombia nueva variante de covid-19 PJ.2.1: esto se sabe sobre sus riesgos",
       "categoria": "Colombia",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-12-31/el-desalojo-policial-de-un-comedor-comunitario-en-la-universidad-nacional-eleva-la-tension-entre-de-la-espriella-y-los-estudiantes.html",
-      "fecha": "2026-12-31T20:33:31+00:00",
+      "fuente": "El Colombiano — Colombia",
+      "url": "https://www.elcolombiano.com/colombia/covid-nueva-variante-pj21-colombia-influenza-virus-respiratorios-ins-AK45387711",
+      "fecha": "2026-12-31T20:37:00+00:00",
       "imagen": ""
     },
     {
@@ -66,20 +363,11 @@
     },
     {
       "id": "6fbf9dfbe1acd701",
-      "titulo": "El “Wrapped” de Caputo: Rigi, superávit, dólares y lo que omitió en balance 2026",
+      "titulo": "El “Wrapped” de Caputo: Rigi, superávit, dólares y lo que omitió para el balance 2026",
       "categoria": "Economía",
       "fuente": "La República",
       "url": "https://www.larepublica.co/globoeconomia/el-wrapped-de-caputo-rigi-superavit-dolares-y-lo-que-omitio-en-balance-2026-4557409",
       "fecha": "2026-12-31T20:22:31+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f3207adddbf3c7ba",
-      "titulo": "Servicio Geológico identificó más de 35.000 temblores en 2026 en Colombia y registró en promedio 97 sismos al día; estas fueron las zonas más activas",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/otras-ciudades/servicio-geologico-registro-mas-de-35-000-temblores-en-2026-en-colombia-y-reporto-en-promedio-97-sismos-al-dia-estas-fueron-las-zonas-mas-activas-3613050",
-      "fecha": "2026-12-31T20:19:52+00:00",
       "imagen": ""
     },
     {
@@ -164,24 +452,6 @@
       "imagen": ""
     },
     {
-      "id": "c43ffb844df0840b",
-      "titulo": "Fotos del apartamento que habría ocupado el hermano de Daniel Quintero y que recuperó la SAE en Medellín: estas son las medidas cautelares que tenía",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/fotos-del-apartamento-que-habria-ocupado-el-hermano-de-daniel-quintero-y-que-recupero-la-sae-en-medellin-estas-son-las-medidas-cautelares-que-tenia-3613052",
-      "fecha": "2026-12-31T19:53:15+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0b23ffea971a9432",
-      "titulo": "Año Nuevo 2027: las fiestas y celebraciones alrededor del mundo, en imágenes",
-      "categoria": "Internacional",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/internacional/2026-12-31/ano-nuevo-las-celebraciones-y-fiestas-alrededor-del-mundo-en-imagenes.html",
-      "fecha": "2026-12-31T19:48:09+00:00",
-      "imagen": ""
-    },
-    {
       "id": "e67da290ec78f276",
       "titulo": "Los cubanos despiden el año con el temor de nuevos ataques de EE.UU.",
       "categoria": "Internacional",
@@ -238,8 +508,8 @@
     {
       "id": "978e9447035a31e7",
       "titulo": "Disidencias atacan con drones explosivos una base militar en el casco urbano de Miranda, Cauca: hay seis soldados heridos",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
+      "categoria": "Cali",
+      "fuente": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/colombia/cali/atacan-con-drones-explosivos-una-base-militar-en-el-casco-urbano-en-miranda-cauca-hay-soldados-heridos-3613006",
       "fecha": "2026-12-31T18:45:49+00:00",
       "imagen": ""
@@ -254,11 +524,11 @@
       "imagen": ""
     },
     {
-      "id": "37d6b387e242499e",
-      "titulo": "Así cierran los mercados globales en 2026 entre IA, tasas, bonos y cautela geopolítica",
-      "categoria": "Economía",
+      "id": "5fc4c8fba69fa9a2",
+      "titulo": "Wall Street cierra en baja por cuarta sesión consecutiva en el último día del año",
+      "categoria": "Colombia",
       "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/asi-cierran-los-mercados-globales-en-2026-entre-ia-tasas-bonos-y-cautela-geopolitica-4557313",
+      "url": "https://www.larepublica.co/finanzas/wall-street-cierra-en-baja-por-cuarta-sesion-consecutiva-en-el-ultimo-dia-del-ano-4557313",
       "fecha": "2026-12-31T18:41:15+00:00",
       "imagen": ""
     },
@@ -269,276 +539,6 @@
       "fuente": "90 Minutos",
       "url": "https://90minutos.co/cali/damnificados-altos-santa-elena-reciben-2027-31-12-2026/",
       "fecha": "2026-12-31T18:39:24+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "41d8c3464efaece0",
-      "titulo": "Miguel Díaz-Canel abre la puerta a un diálogo con Estados Unidos en medio de tensiones con Cuba",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/presidente-de-cuba-miguel-diaz-canel-abre-dialogos-con-estados-unidos-421802",
-      "fecha": "2026-12-31T18:37:58+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "5305aa60e5dc5c0e",
-      "titulo": "Videos | Habitantes del Cauca graban la guerra desde las ventanas: el alto riesgo para población por el ataque de disidentes con drones en fin de año",
-      "categoria": "Internacional",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/cali/videos-habitantes-del-cauca-graban-la-guerra-desde-las-ventanas-el-alto-riesgo-para-poblacion-por-el-ataque-de-disidentes-con-drones-en-fin-de-ano-3613035",
-      "fecha": "2026-12-31T18:34:29+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c9a6f0f330c2c83a",
-      "titulo": "CIA concluye que drones cubanos no podían alcanzar el territorio de Estados Unidos",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/cia-concluye-que-drones-cubanos-no-podian-alcanzar-el-territorio-de-ee-uu-4557354",
-      "fecha": "2026-12-31T18:33:56+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "2e7b570cbfcd7626",
-      "titulo": "La electricidad en Europa cierra 2026 en su nivel más caro desde la crisis energética",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
-      "fecha": "2026-12-31T18:30:50+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "fb00db86f7693982",
-      "titulo": "Gobierno proyecta invertir $2,97 billones en modernización del Programa de Alimentación Escolar",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/gobierno-proyecta-invertir-2-97-billones-en-modernizacion-del-programa-de-alimentacion-escolar-4557328",
-      "fecha": "2026-12-31T18:29:39+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "f55f7e6504a5ce80",
-      "titulo": "​​​​​​​Guterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/​​​​​​​guterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-31T18:27:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "60dbe30ce5975986",
-      "titulo": "FDN financiará cinco proyectos solares de Erco Energía con hasta $300.000 millones",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/fdn-financiara-cinco-proyectos-solares-de-erco-energia-con-hasta-300-000-millones-4557297",
-      "fecha": "2026-12-31T18:23:07+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "0f6c107237522b02",
-      "titulo": "Desempleo en Colombia subió a 8,2% en noviembre: DANE reportó caída en la ocupación",
-      "categoria": "Economía",
-      "fuente": "La FM Economía",
-      "url": "https://www.lafm.com.co/economia/dane-desempleo-colombia-noviembre-2026-8-2-por-ciento-421799",
-      "fecha": "2026-12-31T18:12:27+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "11e8629688e172d9",
-      "titulo": "Las aerolíneas que estrenarán rutas y reforzarán sus vuelos internacionales en 2027",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/empresas/las-aerolineas-que-estrenaran-rutas-y-reforzaran-sus-vuelos-internacionales-en-2027-4557083",
-      "fecha": "2026-12-31T18:10:48+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3236551761861887",
-      "titulo": "Movilidad en Bogotá este 31 de diciembre, se reporta congestión en las salidas",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/economia/movilidad-en-bogota-este-31-de-diciembre-se-reporta-congestion-en-las-salidas-de-la-ciudad-4557287",
-      "fecha": "2026-12-31T18:09:13+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "47a2a98cd608d3ec",
-      "titulo": "Tesla resiste empuje de BYD y retiene el trono del coche eléctrico en España",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/tesla-resiste-empuje-de-byd-y-retiene-el-trono-del-coche-electrico-en-espana-4557310",
-      "fecha": "2026-12-31T18:02:57+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "51070b514449eaec",
-      "titulo": "Así quedaron las nuevas tarifas del Soat que entran en vigencia desde el 1 de enero",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/las-nuevas-tarifas-del-soat-que-entran-en-vigencia-desde-el-1-de-enero-de-2027-4557118",
-      "fecha": "2026-12-31T18:01:40+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "672e55a1b7f690d9",
-      "titulo": "Qué quería decir Zhuangzi: \"El árbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
-      "fecha": "2026-12-31T18:00:53+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "833b2dce9425a856",
-      "titulo": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
-      "categoria": "Internacional",
-      "fuente": "BBC Mundo",
-      "url": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-31T17:59:52+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "235a649f2f53f334",
-      "titulo": "Video | Atentado con explosivos dejó en ruinas la sede de la Fiscalía en Putumayo y obligó a trasladarla a Mocoa",
-      "categoria": "Colombia",
-      "fuente": "El Colombiano — Colombia",
-      "url": "https://www.elcolombiano.com/colombia/video-atentado-explosivos-sede-fiscalia-putumayo-villagarzon-traslado-mocoa-CK45385315",
-      "fecha": "2026-12-31T17:57:53+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "bf508d4335066c78",
-      "titulo": "Trump sacude mercados de metales con arancel de 15% al cobre refinado",
-      "categoria": "Economía",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/trump-sacude-mercados-de-metales-con-arancel-de-15-al-cobre-refinado-4557226",
-      "fecha": "2026-12-31T17:49:59+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6569bddce5a80cef",
-      "titulo": "Violento cierre de año en el Nordeste de Antioquia: tres militares muertos y cuatro heridos en dos ataques con drones en menos de 48 horas",
-      "categoria": "Colombia",
-      "fuente": "El Tiempo",
-      "url": "https://www.eltiempo.com/colombia/medellin/violento-cierre-de-ano-en-el-nordeste-de-antioquia-tres-militares-muertos-y-cuatro-heridos-en-dos-ataques-con-drones-en-menos-de-48-horas-3613040",
-      "fecha": "2026-12-31T17:46:36+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "e8c415c71ed15851",
-      "titulo": "Así apoyó Cuba a la formación de miembros del M-19, según Navarro Wolff",
-      "categoria": "Internacional",
-      "fuente": "La FM Internacional",
-      "url": "https://www.lafm.com.co/internacional/cuba-apoyo-al-m-19-en-la-formacion-de-guerrilleros-asi-lo-conto-navarro-wolff-421797",
-      "fecha": "2026-12-31T17:43:32+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6336655092537e74",
-      "titulo": "Conozca los seis destilados de lujo para brindar y despedir 2026 con exclusividad",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/conozca-los-seis-destilados-de-lujo-para-brindar-y-despedir-2026-con-exclusividad-4557068",
-      "fecha": "2026-12-31T17:42:48+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "30de65a1adee31d0",
-      "titulo": "Nintendo Switch 2 lideró las ventas mundiales de consolas de videojuegos durante2026",
-      "categoria": "Deportes",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/nintendo-switch-2-lidero-las-ventas-de-consolas-de-videojuegos-en-2026-4557267",
-      "fecha": "2026-12-31T17:40:57+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "9c5bea485d2f6a44",
-      "titulo": "El desempleo en Colombia aumenta a 8,2% en noviembre",
-      "categoria": "Economía",
-      "fuente": "El País Colombia",
-      "url": "https://elpais.com/america-colombia/2026-12-31/el-desempleo-en-colombia-aumenta-a-82-en-noviembre.html",
-      "fecha": "2026-12-31T17:40:04+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "69ebd395d6c9e12d",
-      "titulo": "Uruguay ofrece a migrantes residencia mientras vecinos soportan fronteras",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/uruguay-ofrece-a-migrantes-residencia-mientras-vecinos-soportan-fronteras-4557271",
-      "fecha": "2026-12-31T17:38:25+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "ffb9add15412b3c9",
-      "titulo": "Las ciudades pueden tener miles de pequeñas centrales eléctricas repartidas sin construir una sola nueva",
-      "categoria": "Colombia",
-      "fuente": "Xataka",
-      "url": "https://www.xataka.com/energia/ciudades-pueden-tener-miles-pequenas-centrales-electricas-repartidas-construir-sola-nueva",
-      "fecha": "2026-12-31T17:30:52+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "d1ec8281e8153320",
-      "titulo": "Chile muestra preocupación por nuevos aranceles al cobre refinado de EE.UU.",
-      "categoria": "Internacional",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/chile-muestra-preocupacion-por-nuevos-aranceles-al-cobre-refinado-de-ee-uu-4557263",
-      "fecha": "2026-12-31T17:30:42+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "33d71af356320d61",
-      "titulo": "¿Cómo le fue a Cali en la Feria? Estas son las cifras que dejó la celebración",
-      "categoria": "Cali",
-      "fuente": "90 Minutos",
-      "url": "https://90minutos.co/cali/feria-cali-cifras-dejo-celebracion-31-12-2026/",
-      "fecha": "2026-12-31T17:30:17+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "c7564b3f51b67d85",
-      "titulo": "Farex regresa a Cartagena con artesanías, moda y gastronomía",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/ocio/farex-regresa-a-cartagena-con-artesanias-moda-y-gastronomia-en-su-edicion-27-4557231",
-      "fecha": "2026-12-31T17:27:14+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "3a91480814dfd8ac",
-      "titulo": "\"Alemania se mantiene unida\", dice Merz en su discurso de Año Nuevo",
-      "categoria": "Internacional",
-      "fuente": "DW Español",
-      "url": "https://www.dw.com/es/alemania-se-mantiene-unida-dice-merz-en-su-discurso-de-año-nuevo/a-80327174?maca=spa-rss-sp-all-1122-rdf",
-      "fecha": "2026-12-31T17:25:00+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "800f92a136f82afc",
-      "titulo": "Avalancha de nieve deja saldo inicial de 65 muertos en la Cachemira india",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/globoeconomia/avalancha-de-nieve-deja-saldo-inicial-de-65-muertos-en-la-cachemira-india-4557256",
-      "fecha": "2026-12-31T17:22:49+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "6f74c7cc797b262a",
-      "titulo": "“Mi deseo para el 2027 es que Nancy regrese a casa”: alcalde de Uribia pide mantener los esfuerzos para encontrarla",
-      "categoria": "Colombia",
-      "fuente": "La FM Actualidad",
-      "url": "https://www.lafm.com.co/actualidad/uribia-guajira-secuestro-nancy-gomez-alcalde-libertad-421796",
-      "fecha": "2026-12-31T17:21:21+00:00",
-      "imagen": ""
-    },
-    {
-      "id": "cc978211079d56c6",
-      "titulo": "Tasa de usura cerró 2026 en 29,27%, pero iniciará 2027 con caída de 87 puntos básicos",
-      "categoria": "Colombia",
-      "fuente": "La República",
-      "url": "https://www.larepublica.co/finanzas/tasa-de-usura-cerro-2026-en-29-27-pero-iniciara-2027-con-caida-de-87-puntos-basicos-4557225",
-      "fecha": "2026-12-31T17:15:41+00:00",
       "imagen": ""
     }
   ],
@@ -553,7 +553,7 @@
       "nombre": "El Tiempo Cali",
       "url": "https://www.eltiempo.com/rss/colombia_cali.xml",
       "estado": "correcto",
-      "titulares": 7
+      "titulares": 10
     },
     {
       "nombre": "El Espectador",
@@ -590,7 +590,7 @@
       "nombre": "BBC Mundo",
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "estado": "correcto",
-      "titulares": 22
+      "titulares": 23
     },
     {
       "nombre": "DW Español",
@@ -651,7 +651,7 @@
       "nombre": "El Colombiano — Colombia",
       "url": "https://www.elcolombiano.com/rss/Colombia.xml",
       "estado": "correcto",
-      "titulares": 29
+      "titulares": 28
     },
     {
       "nombre": "El Diario — Pereira",
